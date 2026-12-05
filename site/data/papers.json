@@ -1,12 +1,28 @@
 {
- "updated_at": "2026-12-04T11:09:40+00:00",
- "count": 3155,
+ "updated_at": "2026-12-05T03:30:57+00:00",
+ "count": 3115,
  "note": "本文件由 pipeline build 自动生成，请勿手工编辑。",
  "papers": [
   {
    "doi": "10.1038/s41565-026-02322-x",
    "title": "Reaction-encoded structural plasticity in peptide nanofibrils for adaptive supramolecular catalysis",
-   "authors": [],
+   "authors": [
+    "Maximilian Schuler",
+    "Albin Lahu",
+    "Francesca Mazzotta",
+    "Julian Link",
+    "Jiaqi Xing",
+    "Ayan Chatterjee",
+    "Suffana Tuncer",
+    "Selina A. Nachtmann",
+    "Christopher V. Synatschke",
+    "Dominik Schauenburg",
+    "Ingo Lieberwirth",
+    "Katharina Landfester",
+    "Aysenur Iscen",
+    "David Y. W. Ng",
+    "Tanja Weil"
+   ],
    "journal": "Nature Nanotechnology",
    "tier": "A",
    "publication_date": "2026-12-04",
@@ -19,6 +35,153 @@
    "url_doi": "https://doi.org/10.1038/s41565-026-02322-x",
    "url_pubmed": null,
    "abstract": "Nature Nanotechnology, Published online: 04 December 2026; doi:10.1038/s41565-026-02322-x Peptide nanofibrils adapt as they assemble, causing reaction-driven structural changes to unlock new molecular order and catalytic activity. The access to the full order/disorder spectrum is key to build dynamic enzyme-like supramolecular catalysts.",
+   "abstract_source": "rss",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "rss"
+  },
+  {
+   "doi": "10.1038/s41551-026-01851-z",
+   "title": "Acoustic tumour paint for real-time imaging, surgical guidance and recurrence monitoring of brain tumours with ultrasound",
+   "authors": [
+    "George H. Daghlian",
+    "Claire Rabut",
+    "Pierina Barturen-Larrea",
+    "Hongyi Richard Li",
+    "Ruth Vorder Bruegge",
+    "Ann Liu",
+    "Rebecca M. Jones-Sinnott",
+    "Dina Malounda",
+    "Haein An",
+    "Trevor Fochtman",
+    "Gianmarco F. Pinton",
+    "Mikhail G. Shapiro"
+   ],
+   "journal": "Nature Biomedical Engineering",
+   "tier": "A",
+   "publication_date": "2026-12-04",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 5,
+   "url": "https://doi.org/10.1038/s41551-026-01851-z",
+   "url_doi": "https://doi.org/10.1038/s41551-026-01851-z",
+   "url_pubmed": null,
+   "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>The rapid growth, invasiveness and resistance to treatment of glioblastoma multiforme (GBM) underscore the urgent need for improved diagnostics and therapies. Current surgical practice is limited by challenges with intraoperative imaging, while recurrence monitoring requires highly sensitive and accurate but expensive magnetic resonance or nuclear imaging scans. Here we introduce ‘acoustic tumour paint’, an approach to labelling brain tumours for imaging using ultrasound, a widely accessible, real-time and cost-effective imaging modality. We show that gas vesicles (GVs)—natural air-filled protein nanostructures—preferentially accumulate in brain tumours following systemic administration in syngeneic and xenograft mouse models of GBM. This enables real-time tumour visualization during surgery and postoperative monitoring of recurrence. We characterize GV uptake and clearance within tumours and support clinical translatability by documenting non-toxic repeated administration. We also demonstrate the potential for postoperative monitoring in humans by imaging GVs through both an intact human skull segment and a skull prosthesis approved by the US Food and Drug Administration. Acoustic tumour paint has the potential to enhance diagnostic accuracy, improve surgical outcomes and expand access to postoperative monitoring, ultimately contributing to extended survival in patients with GBM.</jats:p>",
+   "abstract_source": "crossref",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1016/j.nantod.2026.103245",
+   "title": "Aptamer-engineered artificial antigen-presenting cells with adhesive mimicry potentiate the activation of T cells for cancer immunotherapy",
+   "authors": [
+    "Cao Zhang",
+    "Fan Yang",
+    "Hui He",
+    "Zi Huang",
+    "Qianqian Zhang",
+    "Qiaoling Liu",
+    "Weihong Tan"
+   ],
+   "journal": "Nano Today",
+   "tier": "C",
+   "publication_date": "2026-12-04",
+   "date_precision": "approx",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 6,
+   "url": "https://doi.org/10.1016/j.nantod.2026.103245",
+   "url_doi": "https://doi.org/10.1016/j.nantod.2026.103245",
+   "url_pubmed": null,
+   "abstract": null,
+   "abstract_source": null,
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1038/s41467-026-80573-x",
+   "title": "Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant",
+   "authors": [],
+   "journal": "Nature Communications",
+   "tier": "A",
+   "publication_date": "2026-12-04",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 12,
+   "url": "https://www.nature.com/articles/s41467-026-80573-x",
+   "url_doi": "https://doi.org/10.1038/s41467-026-80573-x",
+   "url_pubmed": null,
+   "abstract": "Nature Communications, Published online: 04 December 2026; doi:10.1038/s41467-026-80573-x Tumor-derived extracellular vesicles (EVs) have potential in assisting the design of personalized tumor vaccine approach. Here, the authors develop a personalized nanovaccine platform using EVs deriving from chemotherapy treated autologous immunogenic tumor cell, further coated with CpG DNA adjuvants, demonstrating enhanced tumor antigen presentation for cancer immunotherapy.",
+   "abstract_source": "rss",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "rss"
+  },
+  {
+   "doi": "10.1126/sciadv.aeg4713?af=R",
+   "title": "Inhibiting nucleotide metabolism boosts CD8+ T cell fitness and potentiates immunotherapy response",
+   "authors": [],
+   "journal": "Science Advances",
+   "tier": "B",
+   "publication_date": "2026-12-04",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 3,
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg4713?af=R",
+   "url_doi": "https://doi.org/10.1126/sciadv.aeg4713?af=R",
+   "url_pubmed": null,
+   "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
+   "abstract_source": "rss",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "rss"
+  },
+  {
+   "doi": "10.1126/sciadv.aeh4394?af=R",
+   "title": "Bioengineered nanovesicles potentiate CAR-T therapy in myeloma via antigen reinforcement, TIGIT blockade, and STING activation",
+   "authors": [],
+   "journal": "Science Advances",
+   "tier": "B",
+   "publication_date": "2026-12-04",
+   "date_precision": "day",
+   "directions": [
+    "细胞疗法"
+   ],
+   "relevance_score": 6,
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4394?af=R",
+   "url_doi": "https://doi.org/10.1126/sciadv.aeh4394?af=R",
+   "url_pubmed": null,
+   "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
+   "abstract_source": "rss",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "rss"
+  },
+  {
+   "doi": "10.1126/sciadv.aei4559?af=R",
+   "title": "Autoreactive T cell engagers: A precision immunotherapy for antigen-specific elimination of pathogenic T cells in type 1 diabetes",
+   "authors": [],
+   "journal": "Science Advances",
+   "tier": "B",
+   "publication_date": "2026-12-04",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 3,
+   "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei4559?af=R",
+   "url_doi": "https://doi.org/10.1126/sciadv.aei4559?af=R",
+   "url_pubmed": null,
+   "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
    "abstract_source": "rss",
    "summary_status": "pending",
    "summary": null,
@@ -3503,6 +3666,34 @@
    "source": "openalex"
   },
   {
+   "doi": "10.1016/j.ijpharm.2026.127743",
+   "title": "Capsule-like osmotic pumps for prolonged release of drugs: Rapid prototyping via Free-D molding",
+   "authors": [
+    "Marco Uboldi",
+    "Daniel Franz Treffer",
+    "Alice Borsi",
+    "Michael Scotti",
+    "Alice Melocchi",
+    "Lucia Zema"
+   ],
+   "journal": "International Journal of Pharmaceutics",
+   "tier": "C",
+   "publication_date": "2026-12-01",
+   "date_precision": "day",
+   "directions": [
+    "药物递送系统"
+   ],
+   "relevance_score": 2,
+   "url": "https://doi.org/10.1016/j.ijpharm.2026.127743",
+   "url_doi": "https://doi.org/10.1016/j.ijpharm.2026.127743",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43132329/",
+   "abstract": "Osmotic pumps (OPs) provide robust prolonged release upon oral administration, as their performance is largely independent of gastrointestinal conditions, including pH fluctuations and peristaltic activity. However, their manufacturing is inherently complex and typically relies on multi-step processes, involving tableting, coating, and laser drilling, which hinder rapid iteration and small-scale prototyping. Here, we developed a capsule-like OP by decoupling the drug-containing core from the semipermeable membrane. The membrane was re-engineered into a self-operating shell to be filled extemporaneously with the desired formulation. System feasibility was preliminarily assessed using Free-D vacuum compression molding (VCM), a tooling-light process in which gram-scale amounts of material are heated to flow into silicone molds previously cast around 3D-printed masters, then cooled to obtain free-form parts. The molding workflow enabled production of capsule components with reproducible mass and geometry after a simple calibration step. Shells were prepared from Eudragit™ RL-based formulations, while metformin and caffeine served as highly and moderately soluble model drugs, respectively. Filling formulations mimicking the core of elementary and push-pull OPs were tested. The impact of shell and filling composition (e.g. osmotic agent load, amount and molecular weight of hydrophilic polymers) on device performance was systematically investigated. Overall, the capsule-like OPs allowed shell permeability, osmotic driving force and filling composition to be tuned independently. Free-D molding proved a versatile and effective technology for prototyping intricate geometries from minimal material quantities. More broadly, this approach could help identify key quality attributes, related to design and composition, streamlining development and scale-up of advanced oral delivery systems.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
    "doi": "10.1016/j.ymthe.2026.09.003",
    "title": "AAV-mediated CBLN1 replacement rescues hereditary ataxia caused by bi-allelic CBLN1 variants",
    "authors": [
@@ -3531,6 +3722,89 @@
    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42687380/",
    "abstract": "Cbln1 is a secreted synaptic organizer required for parallel fiber-Purkinje cell (PF-PC) synapse integrity, climbing fiber (CF) refinement, and cerebellar motor learning but has not previously been implicated in human disease. We identified bi-allelic CBLN1 missense variants (A63P and Y112C) in two unrelated families with early-onset cerebellar ataxia accompanied by oculomotor abnormalities, cerebellar atrophy, and variable cognitive delay. In heterologous cells, both variants showed reduced steady-state protein abundance, impaired maturation through the early secretory pathway, and little or no detectable secretion, resulting in markedly reduced extracellular CBLN1 availability. Consistently, cerebellar granule cells expressing CBLN1-Y112C failed to induce excitatory synapses onto glutamate receptor δ2 (GluD2)-expressing cells in vitro. A knockin mouse harboring Y112C lacked synaptic Cbln1 and recapitulated key features of Cbln1 deficiency, including disrupted PF-PC synapse organization, persistent CF multi-innervation, impaired PF-PC transmission, and long-term depression, and deficits in motor coordination and oculomotor learning. Notably, systemic delivery of an astrocyte-targeted adeno-associated virus expressing wild-type CBLN1 in adult mutant mice restored synaptic CBLN1 localization, cerebellar synaptic function, plasticity, and behavior. These findings establish CBLN1 deficiency as a cause of hereditary ataxia and identify extracellular CBLN1 replacement as a therapeutic strategy for a reversible cerebellar synaptopathy.",
    "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1016/j.cell.2026.11.016",
+   "title": "A compendium of influenza virus host-dependency factors revealed by parallel CRISPR screening",
+   "authors": [
+    "Vishwas N. Rao",
+    "Joseph D. Trimarco",
+    "Rebecca A. Leonard",
+    "M. Ariel Spurrier",
+    "Samantha Skavicus",
+    "Steven L. Beruvides",
+    "Zhaochen Luo",
+    "Meisam Yousefi",
+    "Yaw Shin Ooi",
+    "Liuyang Wang",
+    "Dennis C. Ko",
+    "Nicholas S. Heaton"
+   ],
+   "journal": "Cell",
+   "tier": "S",
+   "publication_date": "2026-12-01",
+   "date_precision": "month",
+   "directions": [
+    "基因治疗"
+   ],
+   "relevance_score": 3,
+   "url": "https://doi.org/10.1016/j.cell.2026.11.016",
+   "url_doi": "https://doi.org/10.1016/j.cell.2026.11.016",
+   "url_pubmed": null,
+   "abstract": null,
+   "abstract_source": null,
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1016/j.addr.2026.115960",
+   "title": "Engineering peptide-drug conjugates for targeted cancer therapy: design principle, theranostic imaging, and translational challenges",
+   "authors": [
+    "Amit Kumar",
+    "Rajeev Sharma",
+    "Awesh K. Yadav"
+   ],
+   "journal": "Advanced Drug Delivery Reviews",
+   "tier": "C",
+   "publication_date": "2026-12-01",
+   "date_precision": "month",
+   "directions": [
+    "自组装多肽",
+    "肿瘤治疗"
+   ],
+   "relevance_score": 13,
+   "url": "https://doi.org/10.1016/j.addr.2026.115960",
+   "url_doi": "https://doi.org/10.1016/j.addr.2026.115960",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42674319/",
+   "abstract": "Peptide-drug conjugates (PDCs) are emerging as a next-generation class of targeted therapeutics designed to overcome key limitations associated with conventional chemotherapy and antibody-drug conjugates (ADCs). By integrating a tumor-homing peptide, a cleavable or stimuli-responsive linker, and a potent cytotoxic payload, PDCs offer enhanced tumor selectivity while maintaining structural simplicity and synthetic flexibility. Compared to bulky monoclonal antibody-based systems, PDCs possess significantly smaller molecular size, enabling improved tumor penetration, rapid tissue diffusion, and reduced immunogenicity. Recent advances in peptide engineering have facilitated the development of ligands targeting integrins, G protein-coupled receptors, and other tumor-overexpressed biomarkers, promoting receptor-mediated internalization and intracellular drug release. Linker chemistry plays a pivotal role in therapeutic performance, with enzyme-sensitive, redox-responsive, and pH-cleavable linkers enabling site-specific drug activation within the tumor microenvironment. Despite their promise, PDCs face challenges including rapid renal clearance, proteolytic degradation, and limited circulation half-life. Strategies such as cyclization, PEGylation, and albumin-binding modification have been explored to enhance stability and pharmacokinetics. Furthermore, emerging theranostic PDC platforms incorporate imaging moieties or radiolabels, enabling real-time visualization of tumor targeting, biodistribution, and treatment response. Such dual-functional systems facilitate biomarker-guided patient stratification and image-guided precision therapy. This review comprehensively discusses the structural design principles, delivery barriers, pharmacokinetic considerations, applications, imaging advancements, and current clinical landscape of PDCs, highlighting their advantages over ADCs and outlining future directions for precision oncology. Collectively, PDCs represent a promising and versatile platform poised to redefine targeted cytotoxic delivery in cancer therapy.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1016/j.ymthe.2026.11.040",
+   "title": "Mosaic hemagglutinin mRNA vaccines advance toward a universal influenza B vaccine",
+   "authors": [
+    "Takayuki Matsumura"
+   ],
+   "journal": "Molecular Therapy",
+   "tier": "C",
+   "publication_date": "2026-12-01",
+   "date_precision": "month",
+   "directions": [
+    "基因治疗"
+   ],
+   "relevance_score": 3,
+   "url": "https://doi.org/10.1016/j.ymthe.2026.11.040",
+   "url_doi": "https://doi.org/10.1016/j.ymthe.2026.11.040",
+   "url_pubmed": null,
+   "abstract": null,
+   "abstract_source": null,
    "summary_status": "pending",
    "summary": null,
    "source": "crossref"
@@ -108446,47 +108720,6 @@
    "source": "openalex"
   },
   {
-   "doi": "10.1038/s41467-026-77247-z",
-   "title": "Selectively intraparticle oxygen dissociation and metalloid mineralization for long-term groundwater remediation",
-   "authors": [
-    "C.P. Chen",
-    "Zhongyuan Guo",
-    "Qianhai Zhou",
-    "Du Chen",
-    "Minjie Chen",
-    "Kaijian Sang",
-    "Chen Miao",
-    "Jie Hou",
-    "Yong Wang",
-    "Kun Yang",
-    "Daohui Lin",
-    "Lizhong Zhu",
-    "Jiang Xu"
-   ],
-   "journal": "Nature Communications",
-   "tier": "A",
-   "publication_date": "2026-09-05",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 2,
-   "url": "https://www.nature.com/articles/s41467-026-77247-z",
-   "url_doi": "https://doi.org/10.1038/s41467-026-77247-z",
-   "url_pubmed": null,
-   "abstract": "Nature Communications, Published online: 05 September 2026; doi:10.1038/s41467-026-77247-z Toxic arsenic, antimony and selenium in groundwater are mineralized inside lattice-modified iron nanoparticles with a 98-fold greater stability during long-term aging in groundwater, offering an economic in-situ remediation strategy.",
-   "abstract_source": "rss",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "利用晶格改性铁纳米颗粒内部选择性解离氧并矿化类金属，实现地下水中砷锑硒长效稳定修复。",
-    "innovation": "实现颗粒内选择性氧解离与类金属矿化；显著提升铁纳米颗粒在地下水长期老化中的稳定性达98倍；提供经济可行的原位修复策略。",
-    "significance": "该技术可长效固定地下水中的有毒砷、锑和硒，显著降低修复成本与维护频率。其高稳定性特性适用于长期原位地下水治理，具有广阔的工程应用前景。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:47+00:00"
-   },
-   "source": "rss"
-  },
-  {
    "doi": "10.1038/s41467-026-77155-2",
    "title": "PRMT7 restricts CD8+ T cells expansion via the NF-ΚB pathway",
    "authors": [
@@ -108669,1253 +108902,6 @@
    "source": "rss"
   },
   {
-   "doi": "10.1038/s41467-026-76382-x",
-   "title": "Multimodal radiopathomics model predicts postoperative metachronous liver metastasis in gastric cancer",
-   "authors": [
-    "Ping’an Ding",
-    "Jiaxuan Yang",
-    "Honghai Guo",
-    "Sheng Chen",
-    "Yueping Liu",
-    "Xiao Han",
-    "Songpu Li",
-    "Jiaxiang Wu",
-    "Li Yang",
-    "Haotian Wu",
-    "Ning Meng",
-    "Xiaolong Li",
-    "Renjun Gu",
-    "Yuan Tian",
-    "Lilong Zhang",
-    "Zhenjiang Guo",
-    "Le Lü",
-    "Sen Yang",
-    "Lingjiao Meng",
-    "Qun Zhao"
-   ],
-   "journal": "Nature Communications",
-   "tier": "A",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗"
-   ],
-   "relevance_score": 9,
-   "url": "https://doi.org/10.1038/s41467-026-76382-x",
-   "url_doi": "https://doi.org/10.1038/s41467-026-76382-x",
-   "url_pubmed": null,
-   "abstract": "In locally advanced gastric cancer, a substantial number of patients relapse with liver metastasis months after an apparently curative operation, and standard tumor staging offers little warning of who is at risk. Here, we develop the Radiopathomics-Clinical Stratification Assessment (RCSA), an interpretable model that integrates three complementary sources of information: radiomic features from preoperative computed tomography, pathomic features from routine hematoxylin and eosin tumor slides, and conventional clinical features. Trained on patients from one hospital and then tested on separate internal, external, public, and prospective trial groups (NCT02555358), RCSA consistently separates high- and low-risk patients, with area under the curves between 0.862 and 0.909. Tumors it labels low-risk carry a notably more active immune environment, indicating that these patients are the ones most likely to gain from added immunotherapy. RCSA therefore turns existing hospital data into individualized guidance for postoperative follow-up and treatment. Accurate prediction of metachronous liver metastasis (MLM) after curative surgery for locally advanced gastric cancer (LAGC) remains challenging. Here, the authors develop a multimodal model to predict MLM in LAGC patients by integrating clinical, imaging, and pathology data across multi-centre cohorts, also revealing patients who could be more responsive to adjuvant immunotherapy.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发整合影像、病理与临床特征的多模态模型RCSA，精准预测局部进展期胃癌术后异时性肝转移风险。",
-    "innovation": "首次将影像组学、病理组学与临床特征整合为可解释的RCSA模型；跨内部、外部、公共及前瞻性试验队列验证，AUC达0.862-0.909；识别低风险肿瘤具有活跃免疫微环境，提示免疫治疗获益人群。",
-    "significance": "该模型可充分利用现有医院数据，为术后随访和个体化治疗提供决策依据。通过识别可能对辅助免疫治疗敏感的患者，有助于优化治疗分层，改善局部进展期胃癌预后管理。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:53+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1038/s41467-026-77428-w",
-   "title": "HDAC inhibition via suberoylanilide hydroxamic acid ameliorates doxorubicin-induced cardiotoxicity",
-   "authors": [
-    "Benay Eksi",
-    "Daniel Finke",
-    "Synje Michel",
-    "Jannek Brauer",
-    "Markus Heckmann",
-    "Mohsen Valadan",
-    "Leonard M. Schanze",
-    "Vighnesh Sunder",
-    "Kevin Steimel",
-    "Jürgen Burhenne",
-    "Timon Seeger",
-    "Hugo A. Katus",
-    "Norbert Frey",
-    "Johannes Backs",
-    "Lorenz Lehmann"
-   ],
-   "journal": "Nature Communications",
-   "tier": "A",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1038/s41467-026-77428-w",
-   "url_doi": "https://doi.org/10.1038/s41467-026-77428-w",
-   "url_pubmed": null,
-   "abstract": "Abstract Anthracycline-induced cardiotoxicity remains a major limitation of cancer therapy, and effective preventive strategies are lacking. Topoisomerase IIb has been implicated as a central driver of this toxicity, suggesting that epigenetic regulators may interfere with the pathological cardiac response. Here, we show that doxorubicin promotes topoisomerase IIb accumulation at cardiomyocyte-specific gene promoters (e.g., Actc1, Myl2 , and Myh7) overlapping myocyte enhancer factor 2 binding sites and enhances myocyte enhancer factor 2 -dependent transcription. This response is attenuated by the pan-histone deacetylase inhibitor suberoylanilide hydroxamic acid. Suberoylanilide hydroxamic acid -mediated cardioprotection requires class IIa histone deacetylases, as genetic loss of HDAC4 abolishes its effect. Mechanistically, suberoylanilide hydroxamic acid induces acetylation of the chaperone 14-3-3, disrupting its interaction with HDAC4/5, promoting their nuclear accumulation, and repressing myocyte enhancer factor 2 - driven transcription. In vivo, suberoylanilide hydroxamic acid mitigates doxorubicin-induced cardiotoxicity. These findings identify histone deacetylase inhibition as a cardioprotective repurposing strategy and reveal a mechanistic link between epigenetic regulation and anthracycline-associated cardiotoxicity.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "研究发现HDAC抑制剂SAHA通过调节表观遗传抑制MEF2转录，减轻阿霉素心脏毒性，提供心脏保护新策略。",
-    "innovation": "揭示阿霉素促进拓扑异构酶IIb在心肌基因启动子富集并增强MEF2依赖性转录的毒性新机制；发现SAHA经class IIa HDAC及14-3-3乙酰化调控核转位实现心脏保护；提出HDAC抑制作为心脏保护药物重定位策略。",
-    "significance": "为蒽环类抗肿瘤药物所致心脏毒性提供预防性治疗新靶点和候选药物，推动表观遗传调控与心脏毒性机制的交叉研究，具有临床转化潜力。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:53+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1038/s41467-026-77467-3",
-   "title": "Cadonilimab plus lenvatinib in advanced endometrial cancer: the multicenter single-arm phase II CLEAR-EC trial",
-   "authors": [
-    "Lin Zhou",
-    "Jing Zhao",
-    "Sijian Li",
-    "Haixi Liang",
-    "Dongqin Zhu",
-    "Yin Wang",
-    "Xiaoliu Wu",
-    "Hongying Yang",
-    "Qiaoxian Yin",
-    "Wenyan Wang",
-    "Xielan Yang",
-    "Xin Huang",
-    "Chunyan Lan"
-   ],
-   "journal": "Nature Communications",
-   "tier": "A",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗"
-   ],
-   "relevance_score": 6,
-   "url": "https://doi.org/10.1038/s41467-026-77467-3",
-   "url_doi": "https://doi.org/10.1038/s41467-026-77467-3",
-   "url_pubmed": null,
-   "abstract": "Treatment options are limited for women with advanced endometrial cancer after platinum-based chemotherapy. In this single-arm, multicenter phase II CLEAR-EC trial with a safety run-in, we evaluated cadonilimab, a bispecific antibody targeting PD-1 and CTLA-4, plus lenvatinib as second-line or later therapy (ClinicalTrials.gov: NCT05824481). Three patients were enrolled in the safety run-in, followed by 29 additional patients after the recommended phase II dose was established. The primary endpoint was objective response rate; secondary endpoints included progression-free survival, overall survival, duration of response, disease control rate, and safety. Prespecified exploratory analyses assessed circulating tumor DNA in relation to efficacy, with additional post-hoc biomarker analyses. No dose-limiting toxicities occurred, establishing lenvatinib 16 mg once daily plus cadonilimab 10 mg/kg every three weeks as the recommended phase II dose. The trial met its prespecified primary endpoint, with an objective response rate of 40.6% (95% confidence interval, 23.7–59.4). Disease control rate was 81.3% (95% confidence interval, 63.6–92.8), median progression-free survival was 13.8 months, and median overall survival was not reached. Grade ≥3 treatment-related adverse events occurred in 40.6% of patients. Early on-treatment circulating tumor DNA levels were associated with progression-free and overall survival. Immune checkpoint blockade has emerged as a therapeutic option for patients with endometrial cancer. Here the authors report the results of a phase II trial of cadonilimab (a bispecific antibody targeting PD-1 and CTLA-4) combined with lenvatinib in advanced endometrial cancer.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "卡度尼单抗联合仑伐替尼治疗晚期子宫内膜癌的II期试验，客观缓解率40.6%，中位无进展生存期13.8个月。",
-    "innovation": "首创PD-1/CTLA-4双特异性抗体联合仑伐替尼方案治疗晚期子宫内膜癌；通过安全导入期确定推荐II期剂量（仑伐替尼16mg qd+卡度尼单抗10mg/kg q3w）；探索循环肿瘤DNA早期变化与疗效的关联。",
-    "significance": "为铂类化疗后的晚期子宫内膜癌患者提供了新的有效治疗选择，客观缓解率达40.6%且安全性可控。该联合策略有望拓展至其他瘤种，ctDNA动态监测可能指导个体化治疗。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:53+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1038/s41467-026-76853-1",
-   "title": "Therapy induced senescence promotes immunogenicity in acute myeloid Leukemia through reduced EZH2 activity",
-   "authors": [
-    "Diego Gilioli",
-    "Simona Fusco",
-    "Teresa Tavella",
-    "Tatiana Volpari",
-    "Antonella Santoro",
-    "Martin Schönlein",
-    "Kety Giannetti",
-    "Edoardo Carsana",
-    "Nicolò Gualandi",
-    "Roberta Noberini",
-    "Chiara Brombin",
-    "Salvatore Russo",
-    "Sara Feola",
-    "Yvonne Giannoula",
-    "Rui M.M. Branca",
-    "Janne Lehtiö",
-    "Tiina Sikanen",
-    "Markus Haapala",
-    "Laura Passerini",
-    "Angela Andrisani"
-   ],
-   "journal": "Nature Communications",
-   "tier": "A",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "自组装多肽",
-    "肿瘤治疗"
-   ],
-   "relevance_score": 4,
-   "url": "https://doi.org/10.1038/s41467-026-76853-1",
-   "url_doi": "https://doi.org/10.1038/s41467-026-76853-1",
-   "url_pubmed": null,
-   "abstract": "Abstract Chemotherapy resistance and disease relapse are major determinants of treatment failure in acute myeloid leukemia (AML). Therapy-induced senescence (TIS) is one outcome of chemotherapy, but its immunological consequences in AML remain unclear. Here we show that ex vivo chemotherapy induces senescence in a subset of therapy-naïve AML samples. TIS is marked by elevated interferon signaling, upregulation of human leukocyte antigen (HLA) class I and II molecules, and increased presentation of leukemia- and senescence-associated peptides, conferring AML cells antigen-presenting cell-like features. These changes enhance autologous CD4 + and CD8 + T cell responses against AML, both ex vivo and in patient-derived xenograft models. TIS also restores AML sensitivity to immune checkpoint blockade therapy. Mechanistically, we identify reduced Polycomb Repressive Complex 2 (PRC2) activity as central to TIS induction and its immunogenicity. PRC2 inhibition reactivates senescence-related genes and HLA expression in non-senescent AML cells, enabling T cell activation. These findings uncover a senescence-driven immune mechanism with potential to improve therapy outcomes in AML.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "研究发现化疗诱导的衰老通过降低EZH2活性增强AML免疫原性，提升T细胞应答与免疫治疗敏感性。",
-    "innovation": "揭示TIS赋予AML细胞抗原呈递样特性并增强CD4/CD8 T细胞反应；机制上首次证明PRC2/EZH2活性降低是TIS免疫原性的核心驱动；发现PRC2抑制可恢复非衰老AML细胞免疫原性并协同免疫检查点阻断。",
-    "significance": "该发现阐明了衰老驱动的免疫机制，为AML化疗联合免疫治疗提供新策略；EZH2抑制剂有望作为增敏剂逆转AML免疫逃逸，改善耐药与复发患者的预后。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:55+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1126/sciadv.aec3372",
-   "title": "Glycemic and bodyweight effects of GIPR coding variation reflect differences in surface expression and intrinsic functional impairment",
-   "authors": [
-    "Yusman Manchanda",
-    "R Desoki",
-    "Eugene J. Gardner",
-    "John R. B. Perry",
-    "David B. Wainscott",
-    "Cynthia Stutsman",
-    "Claudia Langenberg",
-    "Matthew P. Coghlan",
-    "Pallav Bhatnagar",
-    "Joseph D. Ho",
-    "Michael Yonkunas",
-    "Kyle W. Sloop",
-    "Ken K. Ong",
-    "Nicholas J. Wareham",
-    "Alejandra Tomás",
-    "Ben Jones"
-   ],
-   "journal": "Science Advances",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "自组装多肽"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1126/sciadv.aec3372",
-   "url_doi": "https://doi.org/10.1126/sciadv.aec3372",
-   "url_pubmed": null,
-   "abstract": "The glucose-dependent insulinotropic polypeptide receptor (GIPR) is a major therapeutic target in type 2 diabetes and obesity. Missense variation in GIPR could confer phenotypic effects through alterations to constitutive activity or functional responses to GIP or pharmacological agonists. In this study, we aimed to provide a deep understanding of the molecular mechanisms that underpin the cellular and physiological impacts of GIPR coding variation by studying 30 GIPR coding variants in cellular models and pancreatic islets. Many variants showed impaired GIP-induced cyclic adenosine monophosphate responses, and population-based association analysis highlighted that these loss-of-function variants decrease body mass index but increase glycemia. In many cases, reduced function was partly driven by reduced expression at the cell surface due to impaired stability and redirection toward proteasomal degradation. Molecular dynamics simulations suggest distinct variant-induced perturbations in inter- and intrahelical interactions, which interfere with receptor stability. This study highlights the mechanisms and consequences of GIPR coding variation, which may have implications for the therapeutic targeting of this receptor.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "研究30种GIPR编码变异体，揭示其功能缺失通过降低细胞表面表达影响体重与血糖的机制。",
-    "innovation": "结合细胞模型与胰岛实验系统评估30种GIPR变异体的功能；发现功能缺失变异体降低体重但升高血糖，并揭示蛋白稳定性受损及蛋白酶体降解机制；利用分子动力学模拟阐明受体跨膜螺旋间相互作用扰动。",
-    "significance": "该研究深化了对GIPR编码变异影响代谢表型的分子机制理解，为基于GIPR的2型糖尿病和肥胖治疗策略提供精准医学依据。未来可指导个体化用药及新型稳定GIPR激动剂的开发。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:55+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1126/sciadv.aee2120",
-   "title": "Supramolecular immunomodulatory hydrogelator potentiates CAR-T therapy with long-lasting endogenous immunity toward solid tumor eradication",
-   "authors": [
-    "Chenwei Jiang",
-    "Minglu Tang",
-    "Mingmei Guo",
-    "Qi Shang",
-    "Qi Chen",
-    "Xiaoran An",
-    "Junjie Xie",
-    "Kangqi Zheng",
-    "Bing Feng",
-    "Feihu Wang"
-   ],
-   "journal": "Science Advances",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗",
-    "细胞疗法"
-   ],
-   "relevance_score": 15,
-   "url": "https://doi.org/10.1126/sciadv.aee2120",
-   "url_doi": "https://doi.org/10.1126/sciadv.aee2120",
-   "url_pubmed": null,
-   "abstract": "The success of chimeric antigen receptor (CAR)-T cell therapy in hematologic malignancies has not been translated to solid tumors, primarily due to inadequate T cell infiltration and an immunosuppressive tumor microenvironment that drives T cell exhaustion. To address these challenges, we developed a tailored immunomodulatory drug-drug conjugate-based hydrogelator for the localized delivery of CAR-T cells targeting solid tumors. This hydrogel forms an in situ scaffold that serves as a sustained-release reservoir, enabling continuous co-delivery of CAR-T cells along with immunomodulatory agents—NLG919 (an IDO-1 inhibitor) and D PPA-1 (a PD-L1 antagonistic peptide)—to synergistically remodel the immunosuppressive tumor microenvironment and promote robust tumor recognition and elimination. Notably, this approach significantly enhances CAR-T cell infiltration and persistence, stimulates a potent endogenous tumor-specific immune response, while also establishing long-lasting immunological memory. In murine models of aggressive melanoma, metastatic breast cancer, and postoperative glioma, a single local administration of the hydrogel resulted in significant suppression of tumor growth, rechallenge, metastasis and recurrence. By integrating localized CAR-T cell delivery with in situ immune reprogramming, this system represents a versatile and clinically translatable platform that substantially improves the efficacy of CAR-T cell therapy against solid tumors.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "设计免疫调控水凝胶共递送CAR-T细胞与IDO/PD-L1抑制剂，重塑肿瘤微环境，实现实体瘤长效消除。",
-    "innovation": "构建药物-药物偶联水凝胶原位支架，实现CAR-T与免疫调节剂持续共释放；协同IDO-1抑制与PD-L1拮抗，逆转免疫抑制微环境并增强T细胞浸润与持久性；单次局部注射即可激发长期内源性抗肿瘤免疫记忆。",
-    "significance": "该平台解决了CAR-T治疗实体瘤中浸润不足与T细胞耗竭的关键瓶颈，在黑色素瘤、转移性乳腺癌及术后胶质瘤模型中显著抑制生长、复发与转移。其温和局部递送与免疫微环境重塑策略为临床转化提供通用方案，有望提升CAR-T对实体瘤的根治效果。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:55+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1126/sciadv.aeh9215",
-   "title": "Messenger RNA delivery of a dual CD25/CD122 affinity-tuned IL-2 variant prolongs exposure and potentiates antitumor T cell immunity",
-   "authors": [
-    "Mathias Vormehr",
-    "Lena M. Kranz",
-    "Alexander Muik",
-    "Sina Fellermeier-Kopf",
-    "Jan D. Beck",
-    "David Eisel",
-    "Nadja Salomon",
-    "Bonny Gaby Lui",
-    "Jan Diekmann",
-    "Özlem Türeci",
-    "Uğur Şahin"
-   ],
-   "journal": "Science Advances",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物",
-    "肿瘤治疗",
-    "基因治疗"
-   ],
-   "relevance_score": 13,
-   "url": "https://doi.org/10.1126/sciadv.aeh9215",
-   "url_doi": "https://doi.org/10.1126/sciadv.aeh9215",
-   "url_pubmed": null,
-   "abstract": "The therapeutic potential of interleukin-2 (IL-2) in cancer treatment is limited by toxicity challenges, partly due to an unfavorable pharmacokinetic profile and unintended activation of regulatory T (T reg ) cells alongside the desired activation of CD8 + effector T cells. To selectively stimulate CD8 + T cells over T reg cells, we engineered an IL-2 variant (IL-2var) with a dual-tuned affinity profile that features reduced binding to IL-2Rα (CD25) and enhanced binding to IL-2Rβ (CD122). To optimize its pharmacokinetics and facilitate tumor enrichment, the variant is fused to albumin and delivered as an mRNA encapsulated in a lipid nanoparticle (Alb–IL-2var RNA-LNP), enabling sustained systemic exposure from hepatic production upon intravenous administration. We show that Alb–IL-2var has a favorable pharmacokinetic profile and is tolerated at biologically active doses in immunocompetent mice and cynomolgus monkeys. Selective enhancement of CD8 + T cell responses over T reg cells is demonstrated in vitro in human peripheral blood mononuclear cells and in vivo in mice and cynomolgus monkeys. When combined with an mRNA cancer vaccine in syngeneic subcutaneous mouse tumor models, Alb–IL-2var RNA-LNP stimulates the expansion of tumor-infiltrating and circulating tumor antigen–specific CD8 + T cells, but not T reg cells. In advanced and cold syngeneic tumor models, it enhances the efficacy of radiotherapy, checkpoint inhibitors, and cancer vaccines. Combination with checkpoint inhibitors and vaccine induces profound proinflammatory conversion of cold tumors. These preclinical results validate a rational design approach to overcome the limitations of IL-2 therapy and support the clinical evaluation of Alb–IL-2var RNA-LNP for solid cancers.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "通过mRNA脂质纳米颗粒递送白蛋白融合的亲和力调谐IL-2变体，选择性激活CD8+T细胞并延长暴露，增强抗肿瘤免疫。",
-    "innovation": "设计双亲和力调谐IL-2变体，降低CD25结合并增强CD122结合，选择性扩增CD8+T细胞而非Treg；融合白蛋白并经肝脏表达实现长效缓释，采用mRNA-LNP递送改善药代动力学和肿瘤富集；与疫苗、放疗及检查点抑制剂联用可转化冷肿瘤为炎症性肿瘤。",
-    "significance": "该策略克服了IL-2疗法的毒性及Treg活化限制，在多种肿瘤模型中展现协同疗效，为实体瘤免疫治疗提供了可临床转化的联合方案，具有广阔应用前景。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:55+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1126/sciadv.aef6020",
-   "title": "A designer pore-blocking peptide reveals an electrostatic complementation mechanism for the inhibition-resistant Kv1.5 channel",
-   "authors": [
-    "Ruiming Zhao",
-    "Mahasweta Nayak",
-    "Rong Shen",
-    "Hui Dai",
-    "Punyanuch Sophanpanichkul",
-    "Eduardo Perozo",
-    "Steven A. Goldstein"
-   ],
-   "journal": "Science Advances",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "自组装多肽"
-   ],
-   "relevance_score": 5,
-   "url": "https://doi.org/10.1126/sciadv.aef6020",
-   "url_doi": "https://doi.org/10.1126/sciadv.aef6020",
-   "url_pubmed": null,
-   "abstract": "Most voltage-gated potassium (Kv) channels are inhibited by peptide neurotoxins that occlude the pore with a positively-charged lysine. Kv1.5 repels these toxins electrostatically via four arginines (R487), one on each pore-forming subunit. Here, we describe chimera toxin (CmTx), a potent and selective blocker that prefers the slow-inactivated Kv1.5 conformation promoted by rapid firing and acidosis ( K i = 127 nM), conditions associated with atrial fibrillation and ischemia. CmTx was isolated by cell-based, phage-display library panning of de novo peptides engineered on a SAK1 scaffold and shows minimal inhibition of seven other Kv subtypes. Scanning mutagenesis identified CmTx and Kv1.5 residues essential to binding. AlphaFold modeling shows how acidic CmTx residues can neutralize the channel arginines, enabling one peptide to plug the Kv1.5 pore. These findings present an electrostatic pore-blocking mechanism driven by complementary charge interactions and offer CmTx as a tool to probe Kv1.5 physiology and a potential therapeutic lead.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "设计孔堵塞肽CmTx通过静电互补机制选择性抑制Kv1.5通道，揭示抗抑制的结构基础并潜在地治疗房颤。",
-    "innovation": "利用噬菌体展示文库从SAK1支架筛选出嵌合毒素CmTx，选择性阻断慢失活态Kv1.5；阐明酸性残基中和通道四个精氨酸的静电互补成孔机制；AlphaFold建模揭示肽-通道结合的关键残基及构象选择性。",
-    "significance": "该研究为攻克电压门控钾通道的抗抑制性提供了新策略，加深对Kv1.5生理与病理状态的理解。CmTx有望成为研究Kv1.5功能的分子工具，并在房颤和缺血性心律失常中展现治疗潜力。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:58+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1126/sciadv.aei1190",
-   "title": "Synthetic long peptide and DNA personalized cancer vaccines induce robust neoantigen-specific T cell responses in pancreatic cancer",
-   "authors": [
-    "Felicia Zhang Perkins",
-    "Xiuli Zhang",
-    "Yik Y. L. Yu",
-    "Yilin Yang",
-    "Darren Cullinan",
-    "Kartik Singhal",
-    "Carlos Parra-López",
-    "Christopher A. Miller",
-    "Binghan Yan",
-    "Julia W. Angkeow",
-    "J. Li",
-    "Nancy B. Myers",
-    "Tammi Vickery",
-    "John M. Herndon",
-    "Rashmi Mishra",
-    "Stephanie Myles",
-    "Dominic Sanford",
-    "Elizabeth M. Jaffee",
-    "Daniel A. Laheru",
-    "Andrea Wang‐Gillam"
-   ],
-   "journal": "Science Advances",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "自组装多肽",
-    "肿瘤治疗"
-   ],
-   "relevance_score": 10,
-   "url": "https://doi.org/10.1126/sciadv.aei1190",
-   "url_doi": "https://doi.org/10.1126/sciadv.aei1190",
-   "url_pubmed": null,
-   "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is unresponsive to standard immunotherapies despite harboring cancer neoantigens capable of eliciting T cell responses. We completed two phase 1 clinical trials (NCT03956056 and NCT03122106) evaluating safety and immunogenicity of synthetic long peptide (SLP) and DNA personalized cancer vaccines (PCVs). PCVs were administered after resection and adjuvant chemotherapy. Tumor/normal whole-exome sequencing, RNA sequencing, and pVACtools were used to identify and prioritize candidate PCV neoantigens. PCVs were well tolerated without any grade ≥3 adverse events. Neoantigen-specific responses were demonstrated by interferon-γ enzyme-linked immunospot and intracellular cytokine staining. Expanded T cell receptor clonotypes were sequenced and transduced into autologous peripheral blood mononuclear cells to confirm neoantigen specificity. When compared with a contemporaneous institutional propensity-matched cohort, PCV patients demonstrated a trend toward prolonged median overall survival (4.4 versus 3.5 years, log-rank P = 0.23). Overall, PDAC PCVs are safe and feasible and elicit polyclonal T cell responses, linking prioritized cancer neoantigens to functional antitumor immunity.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "两种个性化癌症疫苗在胰腺癌中诱导新生抗原特异性T细胞应答，安全性良好并显现生存获益趋势。",
-    "innovation": "首次在胰腺癌中对比SLP与DNA两种个性化疫苗方案；利用全外显子测序与pVACtools系统筛选优先新生抗原；通过TCR克隆转导验证疫苗诱导的T细胞特异性。",
-    "significance": "证明胰腺癌个性化疫苗安全可行，能激发功能性抗肿瘤免疫，为免疫治疗不敏感的PDAC提供新策略。其生存获益趋势支持更大规模疗效验证，助力精准免疫治疗临床转化。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:58+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1126/sciadv.aeg1621",
-   "title": "Superoxide formation upon photochemical aging of secondary organic aerosols derived from biomass burning precursors",
-   "authors": [
-    "Lena Gerritz",
-    "Meredith Schervish",
-    "Pascale S. J. Lakey",
-    "Sergey A. Nizkorodov",
-    "Manabu Shiraiwa"
-   ],
-   "journal": "Science Advances",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "肺部靶向"
-   ],
-   "relevance_score": 4,
-   "url": "https://doi.org/10.1126/sciadv.aeg1621",
-   "url_doi": "https://doi.org/10.1126/sciadv.aeg1621",
-   "url_pubmed": null,
-   "abstract": "Photochemical oxidation in the aqueous phase is critical for chemical evolution of secondary organic aerosols (SOA), but it represents one of the most uncertain processes in aerosols and clouds. Here, we show that photoirradiation of SOA derived from biomass burning precursors leads to substantial formation of superoxide. The combination of laboratory measurements and kinetic modeling reveals that superoxide generation is driven by photosensitization reactions in aromatic SOA, while the dominant source of superoxide in biogenic SOA is photoinduced decomposition of carbonyls with minor contributions from peroxide decomposition. These processes serve as a substantial source of reactive oxygen species (ROS) including hydrogen peroxide and hydroxyl radical in cloud droplets and deliquesced particles, competing with traditional sources such as uptake from the gas phase. This previously unrecognized source of ROS will enhance the impact of aqueous-phase processing on composition and properties of aerosols and clouds.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "研究发现生物质燃烧源二次有机气溶胶光老化可生成超氧化物，是云滴和颗粒物中活性氧的重要来源。",
-    "innovation": "揭示芳香族SOA中光敏化反应是超氧化物主要生成途径，生物源SOA则以羰基光解为主；通过实验与动力学模型结合量化了SOA光化学产生活性氧的机制。",
-    "significance": "该发现填补了SOA水相光化学过程作为活性氧来源的认识空白，表明其可与传统气相吸收来源竞争，显著影响云和颗粒物的组成与性质，对大气化学和气候模型改进具有重要价值。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:58+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1126/sciadv.aeh0615",
-   "title": "Upconverted nanoparticle for 2D nanomapping of excitation energy transfer in conjugated polymer",
-   "authors": [
-    "Syoji Ito",
-    "Hirotaka Kageyama",
-    "Takato Mizoguchi",
-    "Bhagya Lakshmi S. B.",
-    "Hikaru Sotome",
-    "Ali Eftekhari",
-    "Aude Bouchet",
-    "Michel Sliwa",
-    "Hiroshi Miyasaka"
-   ],
-   "journal": "Science Advances",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 5,
-   "url": "https://doi.org/10.1126/sciadv.aeh0615",
-   "url_doi": "https://doi.org/10.1126/sciadv.aeh0615",
-   "url_pubmed": null,
-   "abstract": "Real-space evaluation of exciton migration in a nanodomain potentially provides substantial information in advanced material design, that is, however, still challenging as optical excitation and detection are diffraction limited to submicrometer resolutions. To explore the real-space evaluation, we used rare-earth core-shell upconverting nanoparticles, with thulium Tm 3+ as emitters and Yb 3+ as sensitizers (TmUCNP), for nanometric photoexcitation of conducting polymer, poly[2-methoxy-5-(2-ethylhexyloxy)-1,4-phenylenevinylene] (MEH-PPV). The TmUCNPs in MEH-PPV solid were photoexcited with a near-infrared laser. The visible emission of the Tm ions allowed for the production of excited states of MEH-PPV through excitation energy transfer. The emission of MEH-PPV spectrally separable from Tm ions permitted individual imaging of their emission spots and single-particle emission dynamics measurement. The luminescence images of the TmUCNPs and MEH-PPV film, analyzed using the localization method, provided two-dimensional (2D) nanoscale distributions of the emissive sites in MEH-PPV surrounding the TmUCNPs. From the 2D map of the emissive sites, we determined the length of excitation energy transfer in the MEH-PPV solid to be ≦55 nanometers.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "利用稀土上转换纳米粒子作为纳米光源，实现共轭聚合物中激子能量转移的二维纳米尺度成像与迁移长度测量。",
-    "innovation": "采用Tm/Yb共掺杂上转换纳米粒子作为纳米级光激发源，突破衍射极限；通过单粒子发光成像与定位分析，实现MEH-PPV中能量转移位点的二维纳米分布测绘；首次测得MEH-PPV固体中激发能量转移长度不超过55纳米。",
-    "significance": "该方法为研究纳米域内激子迁移提供了直接的空间可视化手段，有助于理解有机半导体中的能量转移机制。其高空间分辨率特性可推广至其他光功能材料，对先进材料设计与光电器件优化具有重要指导价值。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:10:58+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1126/sciadv.aef5266",
-   "title": "Database-guided thermodynamic-kinetic regulation for PtNi-based intermetallic electrocatalysts",
-   "authors": [
-    "Anran Song",
-    "Yi Li",
-    "Jiakang Tian",
-    "Zhen Fang",
-    "Zhenpeng Yao",
-    "Wencong Zhang",
-    "Jianbo Wu"
-   ],
-   "journal": "Science Advances",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1126/sciadv.aef5266",
-   "url_doi": "https://doi.org/10.1126/sciadv.aef5266",
-   "url_pubmed": null,
-   "abstract": "Pt-Ni alloys exhibit outstanding oxygen reduction reaction (ORR) activity, yet achieving structural ordering to enhance stability remains a persistent challenge. Here, we propose a database-guided screening strategy to identify promoter elements (X) that facilitate ordering. By screening the critical disorder-to-order transition temperature ( T C ), solid solubility ( C sol ), and diffusion pre-exponential factor ( D 0 ) of candidate elements from material databases, six sets of L1 0 -Pt(NiX) nanoparticles were synthesized. The developed L1 0 -PtNiFe catalysts demonstrated a high mass activity (MA) of 4.38 A mg Pt −1 , retaining 82.1% after 50,000 cycles of accelerated durability testing (ADT) in half-cells, and retaining 79% of its initial MA of 1.1 A mg Pt −1 after 30,000 cycles in membrane electrode assembly (MEA). Theoretical calculations reveal that X incorporation broadens the annealing temperature ( T a ) window by forming Pt(NiX) with higher T C and lowering the kinetic threshold temperature ( T kin ) via enhanced atom mobility. This work establishes a database-guided framework that enables phase transitions previously difficult to access by creating an effective annealing window through coordinated thermodynamic-kinetic regulation, thereby facilitating the formation of ordered PtNi-based intermetallic structures toward durable electrocatalysts.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "提出数据库引导的热力学-动力学协同调控策略，筛选促进元素以制备有序PtNi基金属间电催化剂，显著提升ORR活性与稳定性。",
-    "innovation": "建立基于材料数据库的筛选方法，综合判断有序化温度、固溶度与扩散因子以选择促进元素；通过热力学-动力学协同拓宽退火窗口，使难以实现的相转变成为可能。",
-    "significance": "该工作为有序PtNi基金属间催化剂的理性设计提供了通用数据库框架，有望加速高性能、高耐久性燃料电池催化剂的开发，对清洁能源技术实用化具有重要意义。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:00+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1126/sciadv.aeg1088",
-   "title": "Sub-4-nm Pt 4 FeCoNiCu HEI nanocrystals via borophene-mediated co-anchoring for efficient and durable electrocatalysis",
-   "authors": [
-    "Xiaoxiao Zeng",
-    "Zhen Fang",
-    "Jiakang Tian",
-    "Ziran Xu",
-    "Hairui Cai",
-    "Huijie He",
-    "Yulong Zhang",
-    "Bin Wang",
-    "Chao Liang",
-    "Feng Liu",
-    "Bingbao Mei",
-    "Fumin Li",
-    "Chi He",
-    "Jianbo Wu",
-    "Shengchun Yang"
-   ],
-   "journal": "Science Advances",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 3,
-   "url": "https://doi.org/10.1126/sciadv.aeg1088",
-   "url_doi": "https://doi.org/10.1126/sciadv.aeg1088",
-   "url_pubmed": null,
-   "abstract": "Pt-based intermetallic compounds with atomically ordered arrangements are highly promising catalysts for the oxygen reduction reaction (ORR) in proton exchange membrane fuel cells. However, the mutual constraint between high-temperature ordering and small-size stability (especially at high metal loadings), as well as the corrosion of both metal particles and carbon supports under operating conditions, severely limit their mass activity and long-term durability. Here, we report a borophene-mediated multimetal site co-anchoring strategy to synthesize sub-4-nanometer high-entropy Pt 4 FeCoNiCu intermetallic catalysts (MMCA-HEIMCs) supported on pristine carbon, which enables simultaneous anchoring of Pt and non-noble metals onto the carbon support. The strong metal-borophene interaction suppresses particle sintering during high temperature annealing (1000°C) and enables a high metal loading of 36 wt % at a small particle size. The resulting L1 0 -ordered structure with a unique FeCoNiCu atomic stacking configuration is confirmed by electron microscopy and x-ray absorption spectroscopy. The catalyst achieves an exceptional H 2 -air fuel cell peak power density of 1.055 watts per square centimeter and an ORR mass activity of 1.4 amperes per milligram of Pt at 0.9 volts in H 2 -O 2 fuel cells. Owing to the high-entropy stabilization effect and the robust borophene co-anchoring effect, the catalyst retains 72% of its peak power density and 80% of its initial mass activity after 30,000 durability cycles. Moreover, the borophene interlayer mitigates Pt-catalyzed carbon corrosion, as verified by a 5000 startup/shutdown cycling test and online mass spectrometry. This work demonstrates a general strategy to overcome the activity-durability trade-off in multicomponent intermetallic catalysts through strong metal-support interactions.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "通过硼烯介导的多金属位点共锚定策略，在原始碳载体上合成亚4纳米高熵Pt4FeCoNiCu金属间化合物催化剂，实现高效耐久电催化。",
-    "innovation": "首创硼烯介导的多金属位点共锚定策略，同步锚定Pt与非贵金属至碳载体；实现高金属载量（36 wt%）下亚4纳米L10有序高熵结构的热稳定制备；利用高熵稳定效应与硼烯共锚定效应协同抑制烧结和碳腐蚀。",
-    "significance": "该工作突破了高熵金属间化合物催化剂活性与耐久性难以兼得的瓶颈，显著提升氧还原质量活性和燃料电池峰值功率密度。其通用性策略可为设计多组分金属间催化剂提供新路径，推动质子交换膜燃料电池的实用化发展。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:01+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1073/pnas.2618039123",
-   "title": "Peptides adopt stable omega-loop structures in concentrated sulfuric acid",
-   "authors": [
-    "J. Zhang",
-    "Aurelio J. Dregni",
-    "Janusz J. Petkowski",
-    "Sara Seager",
-    "Mei Hong"
-   ],
-   "journal": "Proceedings of the National Academy of Sciences",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "自组装多肽"
-   ],
-   "relevance_score": 8,
-   "url": "https://doi.org/10.1073/pnas.2618039123",
-   "url_doi": "https://doi.org/10.1073/pnas.2618039123",
-   "url_pubmed": null,
-   "abstract": "The search for life beyond Earth has focused on planets and moons with liquid water, reflecting the assumption that complex biomolecules require aqueous environments to remain stable and functional. Such a view excludes a wide class of planetary settings, including the concentrated sulfuric acid clouds of Venus, where extreme acidity and minimal water are thought to preclude molecular structure despite suitable temperatures. A growing body of evidence shows that a wide range of organic molecules can remain stable in concentrated sulfuric acid, including nucleic acid bases, amino acids, lipid micelles and vesicles, and peptide nucleic acid (PNA), but such stability does not address whether macromolecules can retain folded structures required for function. Using NMR spectroscopy, here we show that three peptides adopt stable, well-defined folded structures in concentrated (98% w/w) sulfuric acid, an extreme solvent environment that has been long assumed to be incompatible with biomolecules. The peptides form compact Ω-loop conformations stabilized by solvent-mediated interactions and intramolecular hydrogen bonding. This finding strongly counters conventional thinking where sulfuric acid would destroy peptide bonds via acid-catalyzed hydrolysis. Here, the near absence of water in 98% (w/w) sulfuric acid means hydrolysis does not occur. The result identifies a regime in which macromolecular structure persists under conditions long considered incompatible with life. The finding expands the range of planetary environments that may support complex chemistry and motivates renewed consideration of chemically diverse exoplanets in the search for signs of life beyond Earth.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "研究发现三种肽在98%浓硫酸中形成稳定Ω环折叠结构，挑战了强酸破坏生物分子的传统观点。",
-    "innovation": "首次证明肽在98%浓硫酸中能形成稳定折叠结构；通过NMR揭示Ω-loop构象由溶剂介导相互作用和分子内氢键稳定；阐明近无水下酸催化水解不发生，肽键得以保持。",
-    "significance": "该发现拓展了复杂生物分子可稳定存在的极端溶剂环境认知，为金星硫酸云层等缺乏水但温度适宜的行星环境支持复杂化学提供实验依据。它重新激发对化学多样系外行星的生命探测研究，推动生命宜居性评价标准从单纯亲水环境向更广化学条件扩展。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:01+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1073/pnas.2616059123",
-   "title": "Intratumoral injection of EpCAM BITE, IL-12, and GM-CSF mRNA-LNPs blocks the growth of local treated and distant untreated tumors",
-   "authors": [
-    "Vita GOLUBOVSKAYA",
-    "Liang Hu",
-    "Shiming Zhang",
-    "John Sienkiewicz",
-    "Hua Zhou",
-    "Robert Berahovich",
-    "Jinying Sun",
-    "Le Li",
-    "Walter F. Bodmer",
-    "Lijun Wu"
-   ],
-   "journal": "Proceedings of the National Academy of Sciences",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗"
-   ],
-   "relevance_score": 6,
-   "url": "https://doi.org/10.1073/pnas.2616059123",
-   "url_doi": "https://doi.org/10.1073/pnas.2616059123",
-   "url_pubmed": null,
-   "abstract": "We have previously shown that a T cell engaging bispecific humanized anti-human EpCAM-CD3 antibody efficiently kills a human EpCAM positive human xenograft in an NSG partially humanized mouse injected intravenously with human T cells when the anti-EpCAM-CD3 was delivered intratumorally as an mRNA-LNP. To extend these results we tested the effects of combining the anti-human EpCAM-CD3 with various cytokines injected into a tumor on the left side of NSG mice and an uninjected tumor on the right side of the mice. Combining both IL-12 and GM-CSF with anti-EpCAM-CD3 increased the number of T cells and the expression of genes and pathways that mediated T cell–based killing in the neighborhood of both the injected and the uninjected tumor and substantial increases in the expression of HLA Class II and associated genes in both tumors. This turned the cancer cells into potentially antigen-presenting cells. The effect of combining intratumoral injection of anti-EpCAM-CD3 with cytokines IL-12 and GM-CSF on tumor growth distal to the injection site avoids serious side effects on normal tissue, and suggests this technology offers a major approach to immunotherapy for treatment of a wide range of cancers from early to severe late stages.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "瘤内注射EpCAM BITE、IL-12和GM-CSF的mRNA-LNP可抑制局部及远端未治疗肿瘤生长，并诱导癌细胞呈递抗原。",
-    "innovation": "联合IL-12与GM-CSF增强BITE介导的T细胞杀伤及远端效应；将癌细胞转化为潜在抗原呈递细胞，提升HLA II类表达；瘤内递送避免全身毒性。",
-    "significance": "该策略在局部治疗同时引发系统性抗肿瘤反应，可覆盖早期至晚期多种癌症。其安全性与有效性为癌症免疫治疗提供了可广泛应用的创新平台。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:01+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1073/pnas.2600933123",
-   "title": "One mechanism, two diseases: Involvement of enzyme–substrate complexes in the pathogenesis of celiac disease and rheumatoid arthritis",
-   "authors": [
-    "Ludvig M. Sollid"
-   ],
-   "journal": "Proceedings of the National Academy of Sciences",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "自组装多肽"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1073/pnas.2600933123",
-   "url_doi": "https://doi.org/10.1073/pnas.2600933123",
-   "url_pubmed": null,
-   "abstract": "Celiac disease (CeD) and rheumatoid arthritis (RA) share several key features. In both diseases HLA class II allotypes are the major genetic determinants, in both diseases there are antibodies to posttranslationally modified peptides (i.e., deamidated peptides in CeD and citrullinated peptides in RA) and in both diseases there are autoantibodies to enzymes that mediate these peptide modifications (i.e., transglutaminase 2 for CeD and peptidyl arginine deiminase 2 and 4 for RA). In CeD, recent insights obtained from studies of antigen-specific immune cells have established a mechanistic model that integrates these key features by a pivotal involvement of enzyme–substrate complexes. Conceivably, the pathomechanism of RA parallels that of CeD in which autoreactive B cells by internalizing enzyme–substrate complexes present posttranslationally modified peptides to CD4 + T cells. This pathomechanism places enzyme–reactive B cells in the center of events. This notion resonates well with B cell depleting therapies being successfully explored for RA. A shared pathomechanism raises the possibility that RA, like exogenous cereal gluten proteins drive immunopathology in CeD, is driven by T cell reactions to foreign antigen.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "提出乳糜泻与类风湿关节炎共享酶-底物复合物驱动的B细胞呈递修饰肽给T细胞的共同发病机制。",
-    "innovation": "首次将乳糜泻中酶-底物复合物机制延伸至类风湿关节炎，提出共享病理模型；阐明酶反应性B细胞通过内化酶-底物复合物呈递翻译后修饰肽，处于发病核心。",
-    "significance": "该发现为两种自身免疫病提供统一机制框架，助力解释HLA风险、抗修饰肽抗体及抗酶抗体共存现象。可能推动RA针对外来抗原的T细胞靶向治疗，并支持B细胞耗竭策略在RA中的合理性与扩展应用。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:02+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/adma.74905",
-   "title": "A Poly(lactic Acid)‐Porphyrin‐Cobalt Vaccine Adjuvant System Elicits Protein‐ or Peptide‐Specific Humoral and Cellular Immunity",
-   "authors": [
-    "Lisen Lu",
-    "Deqiang Deng",
-    "Jinfeng Sun",
-    "Yuanyuan Geng",
-    "Ruohan Wang",
-    "Zihan Deng",
-    "Li Liu",
-    "Xiujuan Shi",
-    "Jonathan F. Lovell",
-    "Muyang Yang",
-    "Honglin Jin"
-   ],
-   "journal": "Advanced Materials",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "自组装多肽",
-    "肺部靶向"
-   ],
-   "relevance_score": 7,
-   "url": "https://doi.org/10.1002/adma.74905",
-   "url_doi": "https://doi.org/10.1002/adma.74905",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT There is growing interest in vaccine adjuvant systems that are scalable, adaptable, and capable of stimulating humoral and cellular immune responses with recombinant protein or synthetic peptide immunogens. In this study, we introduced a “plug‐and‐play” nanoadjuvant system consisting of poly(lactic acid)‐porphyrin‐cobalt ion co‐formulated with immunostimulatory saponin QS‐21 (PPCoQ). PPCoQ facilitated subunit vaccine assembly by coordinating antigens' polyhistidine tags with immobilized cobalt (Co 2+ ) within a porphyrin‐modified poly(lactic acid). Using the receptor‐binding domain (RBD) of severe acute respiratory syndrome coronavirus 2 (SARS‐CoV‐2) as a model antigen, the resulting nanovaccine, PPCoQ‐RBD, induced high levels of anti‐RBD antibodies in transgenic mice expressing human ACE2. Following viral challenge, immunized mice achieved a 99.7% clearance rate of the SARS‐CoV‐2 Omicron variant, demonstrating strong humoral and cellular immune responses. Additionally, PPCoQ‐RBD was compatible with nebulization‐based inhalation, which enhanced mucosal immunity, increased IgA antibody titers, and promoted the formation of abundant tissue‐resident memory T cells. A model T cell epitope (OVA) was formulated to evaluate cellular responses, generating PPCoQ‐OVA, which significantly inhibited B16‐OVA tumor growth. The PPCoQ vaccine adjuvant system is easy to produce and supports efficient antigen loading, lymph node targeting, lysosomal escape, and biocompatibility, and has broad prospects for application and clinical translation.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发基于聚乳酸-卟啉-钴离子的可喷雾纳米佐剂系统，实现蛋白或肽抗原高效递送，诱导强体液与细胞免疫。",
-    "innovation": "构建聚乳酸-卟啉-钴离子与QS-21共配制的即插即用纳米佐剂，通过组氨酸标签实现抗原高效固定与组装；支持雾化吸入给药，增强黏膜免疫并促进组织驻留记忆T细胞形成；兼具淋巴结靶向、溶酶体逃逸及良好生物相容性。",
-    "significance": "该系统可快速适配多种重组蛋白或合成肽抗原，为亚单位疫苗提供通用平台。在SARS-CoV-2模型和肿瘤模型中展示出强保护效力与治疗潜力，且生产简易、支持吸入给药，具备良好的临床转化前景。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:03+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/anie.3992841",
-   "title": "Radical‐Integrated Phosphorus‐Containing Ionic Organic Cage for Efficient Gold Recovery From Complex Liquids",
-   "authors": [
-    "Xue‐Jing Zhao",
-    "Ke Zhao",
-    "Haohan Jiang",
-    "Shu‐Yuan Li",
-    "Jun‐Yu Li",
-    "Sihua Liu",
-    "Zhen‐Wen Wang",
-    "Hongwei",
-    "Jian‐Ke Sun"
-   ],
-   "journal": "Angewandte Chemie International Edition",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1002/anie.3992841",
-   "url_doi": "https://doi.org/10.1002/anie.3992841",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT The development of advanced adsorbents for the selective and efficient recovery of gold from complex aqueous matrices is of paramount importance for sustainable resource recycling. Here, we report a phosphorus‐functionalized, quaternized ammonium cages (Phos‐QA‐Cage‐Cl) featuring multiple integrated binding sites, which delivers exceptional Au(III) uptake of up to 2331 mg g − 1 . The intrinsically cationic skeleton and Au‐affinitive phosphorus sites synergistically capture AuCl 4 − through combined electrostatic and coordination interactions. Thermal activation generates persistent radicals within the cage, which further enhance Au uptake by reducing Au(III) to nanoparticles, followed by halide‐promoted ripening of the nascent Au species. DFT calculations reveal the cooperative roles of noncovalent interactions, coordination bonding and radical‐assisted redox chemistry in driving efficient Au(III) capture. As a result, the cage exhibits rapid adsorption kinetics, high selectivity, and good recyclability in complex aqueous matrices. Leveraging its solution processability, a mixed‐matrix membrane based on polyvinylidene fluoride is fabricated, enabling efficient filtration and recovery of Au(III) (up to 95%) from dilute solutions, with a high permeate flux (87 L m − 1 h − 1 bar − 1 ). This work introduces a new class of functionalized porous cages for precious metal recovery and highlights the potential of integrating molecular design with solution processibility for environmental applications.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "报道含磷阳离子有机笼，结合自由基还原实现复杂液体中高效选择性回收金，容量达2331 mg/g。",
-    "innovation": "设计磷功能化季铵阳离子有机笼，协同静电与配位捕获AuCl4−；热活化产生稳定自由基，通过还原Au(III)为纳米颗粒并促进熟化增强金回收；兼具溶液可加工性，可制备混合基质膜用于高效过滤。",
-    "significance": "该工作为贵金属回收提供新型多孔有机笼材料平台，实现了超高金吸附容量与选择性；结合膜分离技术，展示了从稀溶液连续回收金的实际应用潜力，推动可持续资源回收与环境修复发展。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:04+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/anie.9696366",
-   "title": "Rational Design of a Synthetic Galliphore for the Diagnostic Nuclear Imaging and Treatment of Bacterial Infections",
-   "authors": [
-    "Phuong Tran",
-    "Axia Marlin",
-    "Edith K. Amason",
-    "Marie Huynh",
-    "Hannah Carlisle",
-    "Eszter Boros"
-   ],
-   "journal": "Angewandte Chemie International Edition",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "自组装多肽"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1002/anie.9696366",
-   "url_doi": "https://doi.org/10.1002/anie.9696366",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT We introduce a solid‐phase synthesis platform for the rapid, modular, and scalable synthesis of the synthetic metallophore KO‐NH 2 , which is readily recognized by bacterial siderophore transporters, but has optimized affinity for Ga 3+ over Fe 3+ . Four synthetic protochelin (PC) analogues, KK‐COOH, KO‐NH 2 , KO‐COOH, and OK‐COOH were constructed. Growth recovery, radioactive uptake, and covalent photocrosslinker studies in Escherichia coli identified CirA and Fiu as the dominant outer membrane transport proteins capable of binding KO‐NH 2 ‐linked, bifunctional constructs. Computational studies further supported that the structural framework of PC can be effectively mimicked by KO or OK peptides. Thermodynamic stability studies revealed an atypical inversion of thermodynamic stability trends, with logK GaL of 39.9 and a logK FeL of 36, demonstrating improved stability with Ga 3+ . Studies in naïve mice with 68 Ga‐labeled derivatives identify the lead [ 68 Ga][Ga(KO‐NH 2 )] 3− , which remained intact in vivo and demonstrated selective, enhanced uptake in an E. coli soft tissue model of infection (1.28 % ID/g, with a 3:1 ratio of infected to inflamed/normal muscle tissue). Linkage of KO‐NH 2 to the antibiotic ampicillin produces an efficacious antibiotic, which supersedes the potency of the parent antibiotic ampicillin 4‐fold (MIC 98 = 1.9 µM) effectively treats a soft tissue infection of ampicillin‐resistant E. coli .",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "设计合成新型镓载体KO-NH₂，用于细菌感染的核医学成像与治疗，对Ga³⁺亲和力优于Fe³⁺。",
-    "innovation": "开发固相合成平台实现金属载体KO-NH₂的快速模块化可扩展合成；发现对Ga³⁺热力学稳定性高于Fe³⁺的异常反转（logK GaL 39.9 vs FeL 36）；确认CirA和Fiu为KO-NH₂偶联物的主要外膜转运蛋白。",
-    "significance": "该工作提供了一种靶向细菌铁载体转运系统的诊断治疗一体化策略，68Ga标记的KO-NH₂在感染模型中展现高特异摄取，有望区分感染与炎症。连接氨苄西林后对耐药菌的抗菌活性提升4倍，为开发新型抗菌偶联药物和感染影像探针奠定基础。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:04+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/anie.1224416",
-   "title": "Dual‐Site Covalent Targeting Enables BD2‐Selective BET Inhibition With Potent Antitumor Activity in Mice",
-   "authors": [
-    "Jibo Kang",
-    "Xuan Wang",
-    "Hong Zhang",
-    "Jieying Lin",
-    "Peng Chen",
-    "Zuqin Wang",
-    "Zengjun Hao",
-    "Fengfei Miao",
-    "Fengcai Zhang",
-    "Tao Li",
-    "Yusheng Xie",
-    "Junjian Wang",
-    "Zhimin Zhang",
-    "Shao Q. Yao",
-    "Xiaoyun Lu"
-   ],
-   "journal": "Angewandte Chemie International Edition",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗"
-   ],
-   "relevance_score": 9,
-   "url": "https://doi.org/10.1002/anie.1224416",
-   "url_doi": "https://doi.org/10.1002/anie.1224416",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT Bromodomain and extra‐terminal (BET) proteins are validated therapeutic targets for cancer, but clinical translation of pan‐BET inhibitors is limited by dose‐limiting toxicities from non‐selective inhibition of BD1/BD2 domains. Herein, we report the first‐ever domain‐selective covalent inhibitor, named i p AE1 , of BET BD2 domains by installing an epoxide warhead onto the scaffold of ABBV‐744. i p AE1 was shown to irreversibly modify Glu438 and His437 (to a lesser extent) located within the BRD4(2) binding pocket via a dual‐covalent mechanism, as evidenced by its chemical probe p AE1 . Furthermore, i p AE1 exhibited exceptional potency against BRD4(2) ( K d = 0.096 nM) with > 1900‐fold selectivity over BRD4(1), leading to potent and sustained antiproliferative activity in MV4‐11 cells (GI 50 = 1.5 nM). Subsequent live‐cell proteome‐wide profiling validated BRD4 as the primary cellular target of i p AE1 . Consistent with cellular activities, i p AE1 possessed a significantly enhanced antitumor efficacy in an MV4‐11 xenografted mouse model compared to ABBV‐744, presumably due to its on‐target covalent engagement in vivo. Our study thus establishes for the first time a novel targeted covalent inhibition (TCI) strategy that engages two weakly nucleophilic residues within a single bromodomain, an approach generalizable to other compounds targeting E/H, providing a highly selective platform for future development of next‐generation BET inhibitors.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "报道首个BD2选择性共价BET抑制剂ipAE1，通过双位点共价靶向实现强效抗肿瘤活性。",
-    "innovation": "首次开发针对BET BD2结构域的选择性共价抑制剂ipAE1；通过环氧弹头同时共价修饰Glu438和His437，实现双位点不可逆结合；相比ABBV-744，显著提高选择性及体内抗肿瘤疗效。",
-    "significance": "该研究为BET抑制剂提供了新的靶向共价抑制策略，克服了pan-BET抑制剂的毒性限制。其双位点共价机制可推广至其他含E/H残基的靶点，推动下一代高选择性共价药物开发。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:05+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/anie.1142645",
-   "title": "Ion‑Programmed In Situ J‑Aggregates Overcome Concentration‐Dependence for On‐Demand Phototherapy of Diabetic Bacterial Infections",
-   "authors": [
-    "Haifeng Ge",
-    "Chenxi Lu",
-    "Li Xu",
-    "Suanquan He",
-    "Zhipengjun Zhang",
-    "Zhe Li",
-    "Hong‐Wen Liu"
-   ],
-   "journal": "Angewandte Chemie International Edition",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "药物递送系统",
-    "纳米药物"
-   ],
-   "relevance_score": 4,
-   "url": "https://doi.org/10.1002/anie.1142645",
-   "url_doi": "https://doi.org/10.1002/anie.1142645",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT J‐aggregates are attractive for phototheranostics due to their enhanced absorption, redshift, and photostability, but they typically require high dye concentrations or nanocarriers. Inspired by Derjaguin–Landau–Verwey–Overbeek (DLVO) theory, in which multivalent ions promote colloid coagulation by compressing the electrical double layer and reducing electrostatic repulsion (Schulze–Hardy rule: CCC ∝ 1/z 6 ), we developed a strategy based on long‐range electrostatic interactions to construct high‑valent‑ion‐programmable J‐aggregates. By meso‑substituting positive or negative charged moieties to an anionic pentamethine cyanine (ACy5) to manipulate its stacking preference in ionic environment, we obtained probes capable of undergoing sharp J‑aggregation in response to high‑valent counterions (z ≥ 2). Benefiting from the long‑range nature of electrostatic interactions, ACy5‐Py‐3Py exhibited anti‐concentration‑dependent assembly and formed stable J‑aggregates even at concentrations as low as 0.25 µM. Taking advantage of the multivalent‐anion‐rich bacterial membrane, we used ACy5‐Py‐3Py to achieve in situ J‐aggregation on bacterial surfaces. The resulting aggregates exhibit potent phototherapeutic activity, enabling efficient bacterial theranostics and outperforming vancomycin in healing MRSA‐infected wounds in diabetic mice. No adverse effects were observed in sterile wounds, confirming high biocompatibility. Together with its specific bactericidal efficacy, ACy5‑Py‑3Py represents a promising on‑demand phototheranostic J‑aggregate agent.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "利用高价离子程序化构建J-聚集体，克服浓度依赖性，实现糖尿病细菌感染按需光疗。",
-    "innovation": "基于DLVO理论设计高价离子可编程J-聚集体，通过meso-取代调控堆叠偏好；实现反浓度依赖性组装，在0.25 µM极低浓度下稳定形成J-聚集体；利用细菌膜多价阴离子实现原位J-聚集，光疗效果优于万古霉素。",
-    "significance": "该策略解决了J-聚集体需高浓度或纳米载体的局限，为低浓度光诊疗探针设计提供新思路。其选择性杀菌和良好生物相容性使其在糖尿病创面感染等临床场景中具有按需光疗应用前景。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:06+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/anie.9579523",
-   "title": "Light‐ and pH‐Gated Reversible Modulation of Peptide Coacervates via Noncovalent Integration of Spiropyran Photoswitches",
-   "authors": [
-    "Yifan Zheng",
-    "Yingjie Liu",
-    "Hanbo Xu",
-    "Guodong Wang",
-    "Shuang Zhang",
-    "Yi Sun",
-    "Yue Yuan",
-    "Kohei Sato",
-    "Chuang Li"
-   ],
-   "journal": "Angewandte Chemie International Edition",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "自组装多肽"
-   ],
-   "relevance_score": 5,
-   "url": "https://doi.org/10.1002/anie.9579523",
-   "url_doi": "https://doi.org/10.1002/anie.9579523",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT Peptide coacervates formed via liquid–liquid phase separation (LLPS) have emerged as versatile cell‐like compartments for protocell studies and spatially confined catalysis. However, achieving remote, noninvasive modulation of their assembly‒disassembly lifecycle remains a key challenge. Here, we report a supramolecular design that enables light‐ and pH‐gated reversible coacervation of peptides through non‐covalent integration of spiropyran photoswitches. The mechanism relies on photoisomerization‐induced charge shift in spiropyran, which consequently modulates interpeptide electrostatic interactions to drive coacervate formation. Dissociation occurs reversibly via thermal relaxation upon the cessation of light, a process further regulated by pH, thereby enabling distinct on‐demand on‐ and off‐coacervation regimes. We validate this principle through systematic structural variations of both components, establishing a direct link between molecular design and phase behavior. Exploiting their reversible sequestration capability, we demonstrate that these coacervates serve as efficient light‑ and pH‐activated microreactors with OR logic gate functions that are capable of accelerating cascade reactions under dilute conditions and as dynamic reusable templates with cascaded OR – AND logic gate functions for recyclable synthesis of nanogels with tunable dimensions. This work establishes a versatile approach for dual‐mode regulation of peptide coacervates, opening avenues for the development of photo‐ and pH‐responsive microreactors and adaptive templates for material synthesis.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "通过非共价整合螺吡喃光开关，实现光与pH双重门控的肽凝聚体可逆调控，并用于智能微反应器与模板。",
-    "innovation": "利用螺吡喃光异构化引起的电荷变化调控肽间静电作用，实现凝聚体的可逆形成与解离；引入pH作为协同调节因子，构建光-pH双响应OR及级联OR-AND逻辑门控系统；通过系统结构变化验证分子设计与相行为的直接关联。",
-    "significance": "该工作为肽凝聚体的远程非侵入式动态调控提供了通用策略，拓展了其在可编程微反应器与自适应材料合成中的应用。有望推动光响应智能软物质在仿生催化、可回收纳米合成等领域的发展。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:07+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/anie.6552551",
-   "title": "A microRNA‐21‐Activatable Two‐Stage Signal Amplification Probe for Catalytic Photodynamic Therapy",
-   "authors": [
-    "Yikun Li",
-    "Fuping Han",
-    "Yingjie Sun",
-    "Xin Li",
-    "Saran Long",
-    "Wen Sun",
-    "Jianjun Du",
-    "Chong Peng",
-    "Jiangli Fan",
-    "Xiaojun Peng"
-   ],
-   "journal": "Angewandte Chemie International Edition",
-   "tier": "B",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗"
-   ],
-   "relevance_score": 6,
-   "url": "https://doi.org/10.1002/anie.6552551",
-   "url_doi": "https://doi.org/10.1002/anie.6552551",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT Photodynamic therapy (PDT) is noninvasive but lacks tumor specificity, while microRNAs (miRNAs) are highly specific biomarkers yet too low in abundance (pM‐nM) to directly trigger therapy. Here we report ECyTz , a microRNA‐21(miR‐21)‐activatable theranostic probe that achieves two‐stage signal amplification. In the first stage, one miR‐21 molecule catalytically activates multiple ECyTz probes through tetrazine‐mediated transfer (TMT) bioorthogonal chemistry (turnover number 5.6–41 at 10–100 nM), because the probe releases the active photosensitizer upon reaction while the intact miRNA remains to trigger further cycles. In the second stage, each activated photosensitizer generates abundant reactive oxygen species (ROS). ECyTz remains non‐fluorescent and photodynamically inert until miR‐21 triggers a proximity‐dependent inverse electron‐demand Diels–Alder reaction, restoring near‐infrared (NIR) fluorescence (27‐fold) and robust ROS generation. The probe exhibits strict sequence specificity, minimal dark toxicity, and potent antitumor efficacy in xenograft models (86.7% tumor growth inhibition with no observable systemic toxicity), with upregulation of the downstream tumor suppressor PTEN confirming on‐target activation. This modular miRNA‐actuated platform with tunable recognition sequences establishes a proof‐of‐concept for catalytic bio‐orthogonal signal amplification, offering a programmable strategy for precision tumor‐selective photodynamic therapy.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发了miR-21激活的两级信号放大光动力治疗探针ECyTz，实现肿瘤选择性精准治疗。",
-    "innovation": "通过四嗪介导转移生物正交反应实现单分子miRNA催化激活多个探针；结合光敏剂ROS产生实现双重信号放大，近红外荧光恢复27倍。",
-    "significance": "该探针兼具高特异性与低暗毒性，在异种移植瘤模型中抑制肿瘤生长86.7%且无全身毒性，为可编程的肿瘤选择性光动力治疗提供了新策略。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:06+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1021/acsnano.6c09450",
-   "title": "Quantifying Microscale Gain in Photorefractive Semiconductors by Transient White-Light Interferometry",
-   "authors": [
-    "Chuanxiu Jiang",
-    "Wenna Du",
-    "Shuai Yue",
-    "Xinyu Sui",
-    "Shuai Zhang",
-    "Xiaotian Bao",
-    "Shaoli Wang",
-    "Jianwei Ding",
-    "Xianxin Wu",
-    "Yiyang Gong",
-    "Yuexing Xia",
-    "Yutong Zhang",
-    "X. Zeng",
-    "Yuyang Zhang",
-    "Xiaohui Qiu",
-    "Qing Zhang",
-    "Xinfeng Liu"
-   ],
-   "journal": "ACS Nano",
-   "tier": "C",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "细胞搭便车"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1021/acsnano.6c09450",
-   "url_doi": "https://doi.org/10.1021/acsnano.6c09450",
-   "url_pubmed": null,
-   "abstract": "Abstract Accurate optical gain measurement at the microscale has long been plagued by photorefractive effects that distort optical spectroscopy signals under high excitation conditions. Here, we develop a phase-sensitive microscopic transient white-light interferometry that disentangles gain dynamics from transient refractive index changes, enabling direct access to intrinsic gain in photorefractive materials. Applying this method to CsPbBr3 single-crystal microplatelets, we reveal that conventional measurements underestimate gain by up to 20%. The corrected gain exhibits a duration of 500 ps and a bandwidth of ∼30 nm. We further uncover that the optical confinement factor governs a nonmonotonic thickness dependence of gain, peaking at ∼140 nm. Exploiting this optimal cavity length in a DBR structure yields a lasing threshold of 0.07 μJ·cm–2. This work presents a general method for measuring gain in photorefractive micronano materials and offers design guidelines for high-performance microlasers and integrated photonic circuits.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发相位敏感瞬态白光干涉法，消除光折变效应干扰，实现钙钛矿微纳材料本征增益的精确测量。",
-    "innovation": "提出相位敏感显微瞬态白光干涉术，可区分增益动力学与瞬态折射率变化，克服光折变效应导致的信号畸变；揭示CsPbBr3微米片增益随厚度呈非单调变化，最优腔长约140 nm；结合DBR结构实现超低激光阈值0.07 μJ·cm⁻²。",
-    "significance": "该方法普适于光折变微纳材料的增益表征，为微激光器与集成光子器件的设计提供关键参数与优化准则，推动高性能光电器件发展。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:08+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1021/acsnano.6c13164",
-   "title": "Multifunctional Methotrexate-Laden Nanotherapy Modulates the Joint-Brain Axis and Attenuates Associated Neuroinflammation in an Experimental Model of Rheumatoid Arthritis",
-   "authors": [
-    "Chandrashekhar Jori",
-    "Ahmed Shaney Rehman",
-    "Ashraf Ali",
-    "Bhuvnesh Kumar",
-    "Aneesh Ali",
-    "Ajesh Joshi",
-    "J. Satish Kumar",
-    "Young‐Ok Son",
-    "Suhel Parvez",
-    "Rehan Khan"
-   ],
-   "journal": "ACS Nano",
-   "tier": "C",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "药物递送系统",
-    "纳米药物"
-   ],
-   "relevance_score": 6,
-   "url": "https://doi.org/10.1021/acsnano.6c13164",
-   "url_doi": "https://doi.org/10.1021/acsnano.6c13164",
-   "url_pubmed": null,
-   "abstract": "Abstract Rheumatoid arthritis (RA) is a chronic autoimmune disease marked by persistent synovial inflammation, cartilage erosion, and systemic manifestations, including cognitive and neuropsychiatric complications. Increasing evidence highlights the bidirectional interplay of the joint-brain axis between peripheral inflammation and central nervous system dysfunction as a critical contributor to RA pathogenesis. Current frontline treatments, such as methotrexate (M), face challenges, including poor bioavailability, off-target toxicity, and limited efficacy in addressing neuroinflammation. To address these limitations, we developed methotrexate-loaded tryptophan-Poly(lactic-co-glycolic acid)-glutathione nanomicelles (M-WPG NMs), an advanced enzyme- and pH-responsive drug delivery platform designed for targeted release at inflamed joints. In collagen-induced arthritis (CIA) models, M-WPG NMs demonstrated superior therapeutic efficacy by significantly reducing joint inflammation, downregulating pro-inflammatory cytokines, and preserving joint architecture. Additionally, M-WPG NMs attenuated microglial activation and mitigated associated neuroinflammation in chronic RA, offering dual modulation of both peripheral and central inflammatory responses. This multifunctional nanocarrier improves methotrexate delivery, enhances therapeutic outcomes, and addresses the often-overlooked neurological components of RA. Our findings support the application of M-WPG NMs as a next-generation nanomedicine for comprehensive RA management, capable of controlling disease progression while offering protection against RA-induced cognitive dysfunction.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发甲氨蝶呤载药纳米胶束，靶向关节并调节关节-脑轴，缓解类风湿关节炎及伴随神经炎症。",
-    "innovation": "构建酶/pH双响应甲氨蝶呤-色氨酸-PLGA-谷胱甘肽纳米胶束实现关节靶向释放；首次在胶原诱导关节炎模型中实现外周关节炎症与中枢小胶质细胞活化的双重调控。",
-    "significance": "该纳米疗法突破传统甲氨蝶呤生物利用度低与神经炎症疗效不足的瓶颈，为类风湿关节炎提供综合管理策略。其同时保护关节结构与认知功能，有望成为下一代抗炎纳米药物并拓展至其他自身免疫性神经并发症。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:08+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1021/acsnano.6c11565",
-   "title": "The BP26-OMP16Es Nanoparticle Vaccine Elicits Protective Immunity against Brucella",
-   "authors": [
-    "Yunyi Zhai",
-    "Kaihui Sun",
-    "Gaowa Wudong",
-    "Ye Yuan",
-    "Ting Tang",
-    "Dong Zhou",
-    "Pengfei Lin",
-    "Wei Liu",
-    "Yaping Jin",
-    "A Wang"
-   ],
-   "journal": "ACS Nano",
-   "tier": "C",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 5,
-   "url": "https://doi.org/10.1021/acsnano.6c11565",
-   "url_doi": "https://doi.org/10.1021/acsnano.6c11565",
-   "url_pubmed": null,
-   "abstract": "Abstract Brucellosis, a major global zoonosis causing over 2.1 million human infections annually, poses a significant threat to public health and livestock economies. Conventional vaccines face substantial limitations, including residual virulence and diagnostic interference in live attenuated vaccines, and poor immunogenicity in subunit vaccines. To address these issues, we developed BP26-OMP16Es, a self-assembling nanoparticle vaccine constructed by fusing immunodominant B- and T-cell epitopes from OMP16 to the self-assembling antigen BP26 via flexible linkers, yielding single-copy (1×) and double-copy (2×) epitope tandem nanoparticles. These particles formed homogeneous, barrel-shaped structures (14–23 nm) with strong immunoreactivity against Brucella-specific antibodies. In murine models, the vaccine elicited potent humoral and cellular immune responses, characterized by high antibody titers, enhanced IFN-γ+ CD8+ T cell proliferation, a balanced Th1/Th2 profile, and the induction of immunological memory for durable protection. Immune sera also mediated effective clearance of infected macrophages via antibody-dependent cellular cytotoxicity (ADCC). Challenge experiments confirmed that the vaccine significantly reduced splenic Brucella burden and alleviated pathological damage, with the 2× construct offering superior protection. In summary, this study integrates self-assembling nanotechnology with a multiepitope strategy to create a safe and potent vaccine platform. The 2× design enhances epitope density, boosting immunogenicity and conferring solid protection against Brucella infection. This approach provides valuable insights for developing vaccines against brucellosis and other intracellular pathogens.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发了自组装纳米颗粒疫苗BP26-OMP16Es，通过多表位策略有效诱导免疫保护，对抗布鲁氏菌感染。",
-    "innovation": "构建基于BP26自组装抗原融合OMP16表位的桶状纳米颗粒疫苗；设计1×和2×表位串联结构，2×增强表位密度与免疫原性；诱导ADCC效应及持久的细胞和体液免疫记忆。",
-    "significance": "该疫苗克服了减毒活疫苗残留毒力和亚单位疫苗免疫原性弱的缺陷，为布鲁氏菌病提供安全高效的新型疫苗平台。其多表位纳米颗粒设计策略亦可推广至其他胞内病原体疫苗的开发。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:08+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1186/s12951-026-05011-y",
-   "title": "Aroyl diheterocyclic pyrrole (ARDHEP)@PLGA nanoparticles suppress human gastric cancer growth by modulating chromatin accessibility to activate the ZNF320-mediated cytokine-cytokine receptor pathway",
-   "authors": [
-    "Zhentian Ni",
-    "Zeyu Cui",
-    "Zhenqiang Wang",
-    "Lian Yang",
-    "Yingchun Yu",
-    "Romano Silvestri",
-    "Te Liu",
-    "Lingquan Wang"
-   ],
-   "journal": "Journal of Nanobiotechnology",
-   "tier": "C",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物",
-    "肿瘤治疗"
-   ],
-   "relevance_score": 14,
-   "url": "https://doi.org/10.1186/s12951-026-05011-y",
-   "url_doi": "https://doi.org/10.1186/s12951-026-05011-y",
-   "url_pubmed": null,
-   "abstract": "Abstract Gastric cancer remains a significant global health threat, with mortality largely driven by drug resistance and peritoneal metastasis. Aroyl diheterocyclic pyrroles (ARDHEPs) are potent inhibitors of microtubule assembly but suffer from poor water solubility and limited bioavailability, restricting their therapeutic application. In this study, we developed poly(lactic-co-glycolic acid) (PLGA) nanoparticles loaded with ARDHEP (ARDHEP@PLGA) to overcome these pharmacological barriers. Our results, derived from both patient-derived human gastric cancer organoids and in vivo xenograft models, demonstrate that ARDHEP@PLGA significantly suppresses tumor growth, induces G0/G1 phase cell cycle arrest, and downregulates mitochondrial function. High-throughput ATAC-seq revealed that ARDHEP@PLGA markedly alters the landscape of chromatin accessibility within gastric cancer cells. Specifically, the treatment promotes the transcriptional activation of the transcription factor zinc finger protein 320 (ZNF320), as evidenced by increased trimethylated H3 lysine 4 (H3K4me3) binding at its promoter region. This epigenetic reprogramming subsequently triggers the activation of the cytokine–cytokine receptor interaction signaling pathway, leading to the significant upregulation of key inflammatory and tumor-suppressive molecules, including IFNAR2, LTA, and IL9, at both the mRNA and protein levels. These findings indicate that ARDHEP@PLGA nanoparticles exert their therapeutic effects by modulating chromatin accessibility to activate the ZNF320-mediated cytokine pathway. This study provides a novel nanotherapeutic strategy for gastric cancer treatment and highlights a specific epigenetic target for future intervention. Graphical Abstract",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "ARDHEP@PLGA纳米粒通过调控染色质可及性激活ZNF320介导的细胞因子通路，抑制胃癌生长。",
-    "innovation": "构建PLGA纳米递送系统解决ARDHEP水溶性差与生物利用度低的问题；揭示其通过表观遗传调控激活ZNF320及细胞因子-受体通路的新机制；利用患者来源类器官与ATAC-seq联合验证治疗效应。",
-    "significance": "为胃癌提供了一种新型纳米治疗策略，同时鉴定出ZNF320作为可干预的表观遗传靶点，具有临床转化潜力，并拓展了微管抑制剂联合表观遗传调控的应用思路。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:09+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1186/s12951-026-04986-y",
-   "title": "Anti-PD-1/L1 nanobodies as a promising and innovative approach in cancer immunotherapy",
-   "authors": [
-    "Kosar Malekpour",
-    "Ali Hazrati",
-    "Leila Nejatbakhsh Samimi",
-    "Zahra Saleh",
-    "Reza Falak",
-    "Hossein Khorramdelazad"
-   ],
-   "journal": "Journal of Nanobiotechnology",
-   "tier": "C",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "自组装多肽",
-    "肿瘤治疗",
-    "细胞疗法"
-   ],
-   "relevance_score": 13,
-   "url": "https://doi.org/10.1186/s12951-026-04986-y",
-   "url_doi": "https://doi.org/10.1186/s12951-026-04986-y",
-   "url_pubmed": null,
-   "abstract": "Programmed cell death protein-1 (PD-1) and its ligands PD-L1 and PD-L2 form a central inhibitory axis that regulates immune tolerance and plays a key role in tumor immune evasion. Therapeutic blockade of this pathway with monoclonal antibodies has transformed cancer immunotherapy; however, clinical challenges such as limited tumor penetration, immune-related adverse events, high production costs, and resistance mechanisms highlight the need for next-generation PD-1/PD-L1 inhibitors. Nanobodies, single-domain antigen-binding fragments derived from camelid heavy-chain antibodies, have emerged as promising alternatives due to their small size, high stability, strong affinity, excellent tissue penetration, and ease of genetic engineering. Here, we review the structural and expression features of PD-1 and its ligands, as well as their molecular and biochemical roles in shaping tumor immunity. We then provide a comprehensive overview of current PD-1/PD-L1-targeting approaches, including antibodies, small molecules, aptamers, siRNAs, and peptides and compare their therapeutic potential. We highlight recent advances in the development and use of anti-PD-1/PD-L1 nanobodies for cancer diagnosis, modulation of the tumor microenvironment (TME), immune-cell reprogramming, targeted drug delivery, CAR-T cell engineering, and cancer vaccine design. Additionally, we discuss innovative bispecific nanobody constructs that simultaneously target immune checkpoints, remodel the TME, or act as T-cell engagers to boost antitumor immunity. Finally, we address current limitations and translational challenges in nanobody-based therapies and outline future directions to improve their clinical effectiveness. Overall, emerging evidence supports nanobody-mediated PD-1/PD-L1 blockade as a highly versatile and potent platform that could revolutionize next-generation cancer immunotherapy.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "综述抗PD-1/PD-L1纳米抗体在癌症免疫治疗中的优势、应用及转化前景，提出其作为下一代治疗平台的潜力。",
-    "innovation": "系统比较纳米抗体与抗体、小分子等策略的优缺点；总结纳米抗体在诊断、TME调控及CAR-T等多元应用；阐述双特异性纳米抗体增强抗肿瘤免疫的创新设计。",
-    "significance": "纳米抗体凭借小尺寸、高稳定性和强穿透力，有望克服传统抗体疗法的临床局限。该综述为开发高效低毒、多功能的新型免疫治疗策略提供了理论基础，推动精准癌症治疗转化。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:10+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1186/s12951-026-04955-5",
-   "title": "Doping‐engineered ferromagnetic nanoparticles-boosted piezotronic synergetic catalysis mediated rapid bactericidal therapies",
-   "authors": [
-    "Ozlem Ates Sonmezoglu",
-    "Alaa Kamo",
-    "Ahlem Sattuf",
-    "Mustafa Cicek",
-    "İbrahim Çinar",
-    "Xiaolong Liang",
-    "Omar Elmazria",
-    "Savaş Sönmezoğlu"
-   ],
-   "journal": "Journal of Nanobiotechnology",
-   "tier": "C",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 8,
-   "url": "https://doi.org/10.1186/s12951-026-04955-5",
-   "url_doi": "https://doi.org/10.1186/s12951-026-04955-5",
-   "url_pubmed": null,
-   "abstract": "Piezocatalytic process presents an effective alternative to photocatalysis for antibacterial treatment due to their degradation efficiency and tissue penetration; however, the necessity for a non-centrosymmetric structure and the prevalence of lead-based materials poses challenges. Therefore, it is essential to develop lead-free and highly efficient piezocatalytic materials to effectively kill bacteria. Herein, we propose a doping engineering design approach to achieve piezoelectric effect and improve the ROS quantum yield by introducing iron hard ferromagnetic element into spinel-phase zinc stannate (Zn 2 SnO 4 , ZTO) host matrix. Notably, a 5% Fe doping concentration transitions centrosymmetric structured zinc stannate from diamagnetic to ferromagnetic at room temperature, accompanied by a significant enhancement in intrinsic polarization behaviors driven by Fe-ion interactions with oxygen vacancies. The Fe 5.0 @ZTO sample exhibited a significantly enhanced ROS generation capability, and its degradation efficiencies reached 96.55% and 98.12% for Rhodamine B (RhB) under piezocatalytic and piezotronic conditions, respectively. More importantly, the Fe 5.0 @ZTO delivered outstanding antibacterial performance, achieving 91.8% and 100% inactivation of E. coli and 78.37% and 95.76% for S. aureus under piezocatalytic and piezotronic conditions, respectively. Furthermore, the cytocompatibility of the nanoparticles was validated. This work is expected to inspire further piezocatalysts designs utilizing centrosymmetric materials, ultimately enhancing the development of effective healthcare and environmental applications.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "通过铁掺杂工程使反铁电材料转化为铁磁压电材料，增强压电催化抗菌活性。",
-    "innovation": "首次将铁硬磁元素掺入尖晶石型锌锡酸盐，在室温下实现从中心对称反铁磁到铁磁的转变；Fe掺杂与氧空位协同增强内禀极化行为并显著提升活性氧产率；开发无铅高效压电催化材料，实现双重“压电-压电电子”协同杀菌。",
-    "significance": "为基于中心对称材料的无铅压电催化剂设计提供了新策略，拓展了抗菌治疗和环境污染降解的可行途径。Fe5.0@ZTO在压电及压电电子条件下对大肠杆菌和金黄色葡萄球菌均表现出优异的杀菌效率，且具备良好细胞相容性，有望推动安全高效的临床消毒与水体净化应用。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:11+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1021/acs.nanolett.6c01852",
-   "title": "Serum Lipids Remodel the Biomolecular Corona to Direct Nanoparticle Biodistribution",
-   "authors": [
-    "Jiayi Ding",
-    "Fangqin Fu",
-    "Yuanyuan Niu",
-    "Wei Meng",
-    "Yu Gao",
-    "Lina Zhu",
-    "Xuemei Hu",
-    "Hao Fan",
-    "Luying Zhou",
-    "Xiaoling Zang",
-    "Junfeng Zhang",
-    "Shuai Jiang"
-   ],
-   "journal": "Nano Letters",
-   "tier": "C",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 4,
-   "url": "https://doi.org/10.1021/acs.nanolett.6c01852",
-   "url_doi": "https://doi.org/10.1021/acs.nanolett.6c01852",
-   "url_pubmed": null,
-   "abstract": "Abstract Biomolecular corona (BC) governs nanoparticle (NP) interactions with biological systems. While the role of proteins in BC regulation is well recognized, the contribution of serum lipids remains largely unexplored. Here, silica magnetic NPs were incubated with normal or hyperlipidemic serum to form BC@NPs, followed by lipidomic and proteomic characterization using LC-MS/MS. Their cellular uptake, biodistribution, and hepatic clearance were subsequently evaluated. Hyperlipidemia profoundly remodeled BC composition, leading to reduced overall protein adsorption while enrichment of cholesterol, triglycerides, and apolipoproteins, particularly APOB, indicative competitive lipid-protein adsorption at the NP surface. This disease-associated BC remodeling enhanced macrophage uptake through LDL receptor–mediated endocytosis and lipid raft-dependent pathways, thereby leading to increased hepatic accumulation via facilitating the uptake by Kupffer cells and hepatocytes. By elucidating the interplay between lipids and proteins in BC formation, this work reveals a previously underappreciated role of serum lipids in regulating NP-bio interactions, especially in lipid-associated diseases.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "研究发现血清脂质可重塑纳米颗粒生物分子冠，高脂血症时促进肝脏蓄积，调控纳米颗粒体内命运。",
-    "innovation": "首次系统揭示血清脂质在生物分子冠形成中的调控作用；发现高脂血症诱导脂质-蛋白竞争性吸附并重塑冠组成；阐明经LDL受体和脂筏通路增强巨噬细胞摄取的新机制。",
-    "significance": "为理解脂质相关疾病中纳米颗粒与生物系统的相互作用提供新视角，对设计面向高脂血症等病理环境的靶向递送系统具有重要指导意义。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:11+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1021/acs.nanolett.6c03317",
-   "title": "Mismatch-Engineered CRISPR Transistors for Ultra-Low-Frequency Single-Nucleotide Variant Detection",
-   "authors": [
-    "Chang Chen",
-    "Hongwenjie Ma",
-    "Hanting Xia",
-    "Bo Zhang",
-    "Kailai Yin",
-    "Feiyu Xie",
-    "Yang Yue",
-    "Linlin Bai",
-    "Jie Wen",
-    "Yuetong Yang",
-    "Xiangyu Lv",
-    "Derong Kong",
-    "Yunqi Liu",
-    "Dacheng Wei"
-   ],
-   "journal": "Nano Letters",
-   "tier": "C",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "基因治疗"
-   ],
-   "relevance_score": 4,
-   "url": "https://doi.org/10.1021/acs.nanolett.6c03317",
-   "url_doi": "https://doi.org/10.1021/acs.nanolett.6c03317",
-   "url_pubmed": null,
-   "abstract": "Abstract Accurate detection of low-frequency single-nucleotide variants (SNVs) in a high wild-type (WT) background remains challenging. Here, we report a mismatch-engineered CRISPR transistor (MECT) for rapid, amplification-free detection of mutant RNA. MECT integrates a Cas13a–crRNA recognition interface with a graphene field-effect transistor and employs a spaced mismatch crRNA design centered on the mutation site in a nonseed region. It leverages the synergistic effect between natural and engineered mismatches at the mutation site to weaken WT binding while preserving mutant recognition, thereby amplifying the difference in response between mutants and the WT. Using BRAF V600E RNA as a target, MECT generates a mutant response approximately 11.58 times stronger than the WT background, with a detection limit of 3 × 10–18 mol L–1. MECT can also detect mutants as low as 0.0001% against a WT background. A portable MECT-based prototype is validated using cell-derived RNA and clinical samples, supporting decentralized analysis of low-frequency cancer mutations.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发错配工程化CRISPR晶体管，实现超低频单核苷酸变异免扩增快速检测。",
-    "innovation": "将Cas13a-crRNA识别界面与石墨烯场效应晶体管集成；设计以突变位点为中心的间隔错配crRNA，利用天然与工程错配协同放大突变体与野生型响应差异。",
-    "significance": "检测限达3×10^-18 mol/L，可在野生型背景下检测低至0.0001%的突变，便携原型经临床样本验证，支持癌症低频突变的分散式分析，为精准医疗提供快速低成本工具。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:12+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1021/acs.molpharmaceut.6c00526",
-   "title": "Modular Chemical Barcodes Enable Pooled Screening of Multimaterial Nanoparticle Libraries via GC−MS Quantitation",
-   "authors": [
-    "Katherine Vaidya",
-    "Senjuti Karmaker",
-    "Natalie Boehnke",
-    "Samira M. Azarin"
-   ],
-   "journal": "Molecular Pharmaceutics",
-   "tier": "C",
-   "publication_date": "2026-09-04",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 6,
-   "url": "https://doi.org/10.1021/acs.molpharmaceut.6c00526",
-   "url_doi": "https://doi.org/10.1021/acs.molpharmaceut.6c00526",
-   "url_pubmed": null,
-   "abstract": "Abstract Nanoparticle barcoding is a powerful approach to accelerate preclinical screening of nanotherapeutics by enabling rapid collection of high-volume data using fewer biological resources, with reduced experimental labor and fewer confounding variables across experiments. We previously introduced aryl halide-based tags (halocodes) as a barcoding technology with sensitive gas chromatography−mass spectrometry (GC−MS) detection, enabling nanoparticle tracking with minimal halocode incorporation and without measurably altering nanoparticle physicochemical properties. Building on this foundation, in this work, we developed a next generation of alkoxy-modified halocodes with tunable chemical properties that enhance encapsulation and stability within nanomaterials and extend the halocoding platform to lipid-based systems. By systematically varying halocode chemical structure and nanoparticle synthesis parameters, we established design rules governing halocode loading and retention in both polymeric nanoparticles and liposomes. We then leveraged next generation halocodes to perform a pooled in vitro screen of a mixed-core PLGA and liposomal-based nanoparticle library to identify nanoparticle core and surface chemistries with the highest affinity for ovarian cancer cells. Together, next generation halocodes provide a more modular and broadly compatible barcoding toolkit that simplifies pooled screening and supports quantitative evaluation of diverse nanocarrier libraries across biological settings.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发烷氧基修饰的下一代卤代码，实现聚合物与脂质体纳米颗粒库的模块化标记及GC-MS定量筛选。",
-    "innovation": "开发化学性质可调的烷氧基修饰卤代码，提升纳米材料内封装与稳定性；系统建立卤代码结构与合成参数对负载和保留的设计规则；将卤代码平台扩展至脂质体系统并实现混合核心纳米库的池化筛选。",
-    "significance": "该技术提供更模块化且广泛兼容的纳米颗粒条形码工具，简化并加速纳米药物临床前筛选。可用于多种纳米载体库的定量评估，助力识别针对特定细胞（如卵巢癌）的高亲和力纳米颗粒配方。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:13+00:00"
-   },
-   "source": "openalex"
-  },
-  {
    "doi": "10.1002/anie.6571996",
    "title": "Effects of Phase‐Transition‐Enabled Atomic Shuttling Between Nanoparticles and Single‐Atom Sites for Boosted Formic Acid Electro‐Oxidation",
    "authors": [
@@ -109991,330 +108977,72 @@
    "source": "rss"
   },
   {
-   "doi": "10.1002/advs.76899",
-   "title": "Lipidomic Profile Reconstruction of Therapeutic Membrane Targets Using Physics‐Based Optimization with Limited Activity Data",
+   "doi": "10.1016/j.biomaterials.2026.124585",
+   "title": "Micro/nanoscale bubble-mediated mucolytic conditioning of the lung model of cystic fibrosis enhances nanoparticle transport through the mucus",
    "authors": [
-    "M. Krebs",
-    "Herre Jelger Risselada"
+    "Mohamed Diane",
+    "Maria R. Hudock",
+    "Julie Leonard-Duke",
+    "Arvind Nandakumar",
+    "Ylleana Goduco",
+    "Mohammad Mir",
+    "Aneri Patel",
+    "Jiawen Chen",
+    "Veronica Farag",
+    "Meghan R. Pinezich",
+    "Julie Van Hassel",
+    "Alexander Yoon",
+    "Rahul Kanade",
+    "Panpan Chen",
+    "Alexander Romanov",
+    "Jinho Kim",
+    "Gordana Vunjak-Novakovic"
    ],
-   "journal": "Advanced Science",
-   "tier": "B",
+   "journal": "Biomaterials",
+   "tier": "C",
    "publication_date": "2026-09-03",
-   "date_precision": "day",
+   "date_precision": "approx",
    "directions": [
-    "自组装多肽"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1002/advs.76899",
-   "url_doi": "https://doi.org/10.1002/advs.76899",
-   "url_pubmed": null,
-   "abstract": "Membrane-targeting peptide motifs recognize characteristic features of biological membrane targets through specific interactions with their lipid composition. To elucidate the complex relationship between binding sequences and lipid composition, an alternative computational framework to leverage limited sequence activity data by combining genetic algorithms with coarse-grained molecular dynamics simulations is proposed. As demonstrated through evolutionary optimization of model membranes containing mammalian lipid compositions, four true-positive and four false-positive antimicrobial peptide sequences contain sufficient signal to tune membrane properties that maximize the separation in insertion behavior between true positives (deep insertion) and false positives (shallow insertion) in coarse-grained molecular dynamics simulations. This yields a robust discriminative performance comparable to that of large data-driven classification methods on the balanced, small dataset tested. This finding reveals how subtle differences in lipid composition precisely control the selective binding of membrane-associated proteins, thereby regulating their trafficking, aggregation, and function within living cells. The used methodology reconstructs lipidomic profiles from limited sequence data, uniquely revealing targeting patterns for therapeutic peptides and the selectivity mechanisms of membrane-associated proteins.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "结合遗传算法与粗粒化分子动力学，从少量活性数据重建膜靶向肽的脂质组学特征，实现精准区分序列。",
-    "innovation": "提出遗传算法与粗粒化分子动力学结合的物理优化框架，利用极少序列数据重建膜脂质组谱；通过进化优化模型膜组成，显著增强真实阳性与假阳性肽插入行为的分离度；小样本下达到与大数据分类方法相当的判别性能。",
-    "significance": "该方法从有限数据中揭示脂质组成对膜蛋白选择性结合的精细调控机制，为理解蛋白转运、聚集和功能提供新视角。有望用于治疗性膜靶向肽的靶点筛选与设计，并启发膜相关蛋白选择性机制的预测研究。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:32+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/advs.77456",
-   "title": "Nickel Intercalation in Epitaxial Graphene on SiC(0001): A Novel Platform for Engineering Two‐Dimensional Heterostructures",
-   "authors": [
-    "Ylea Vlamidis",
-    "Stiven Forti",
-    "Antonio Rossi",
-    "Arrigo Calzolari",
-    "C. Marinelli",
-    "Camilla Coletti",
-    "Stefan Heun",
-    "Stefano Veronesi"
-   ],
-   "journal": "Advanced Science",
-   "tier": "B",
-   "publication_date": "2026-09-03",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1002/advs.77456",
-   "url_doi": "https://doi.org/10.1002/advs.77456",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT Two‐dimensional (2D) magnetic materials integrated with graphene offer a compelling platform for next‐generation spintronic devices. Yet nickel in its 2D form remains largely unexplored, due to fundamental synthesis limitations. Here, we report the controlled intercalation of Ni beneath epitaxial graphene on the Si‐face of SiC(0001), achieved through a scalable colloidal nanoparticle deposition route. Chemically synthesized Ni nanoparticles (10 nm diameter) are uniformly deposited onto graphene via immersion in colloidal solution at room temperature; subsequent thermal annealing at 650 drives intercalation, yielding well‐ordered Ni islands at the graphene/buffer‐layer interface with morphology dictated by annealing conditions. Scanning tunneling microscopy (STM) and angle‐resolved photoemission spectroscopy (ARPES), supported by density functional theory (DFT) calculations, elucidate the atomic and electronic structure of the intercalated layers. DFT simulations further confirm the thermodynamic stability of the 2D nanostructures as a function of shape and lateral size, predicting a robust average magnetic moment of 0.9 per atom. The resulting Ni‐intercalated graphene on SiC constitutes a well‐defined 2D heterostructure combining preserved graphene band structure with robust interfacial magnetism, stable under ambient conditions. These findings establish a reproducible, scalable pathway to engineer magnetic graphene‐based heterostructures and open new avenues for their integration into spintronic architectures.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "通过胶体纳米颗粒沉积与退火，实现Ni插入外延石墨烯/SiC界面，构建稳定二维磁性异质结构。",
-    "innovation": "采用可规模化胶体纳米颗粒沉积路线实现Ni受控插入石墨烯/缓冲层界面；结合STM、ARPES与DFT阐明原子电子结构并预测0.9 μB/原子磁矩；获得保持石墨烯能带且具有界面磁性的环境稳定二维异质结构。",
-    "significance": "该工作填补了二维Ni合成空白，为石墨烯基磁性异质结构提供可重复制备途径，有望推动自旋电子器件集成与二维磁学应用发展。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:33+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/advs.77335",
-   "title": "Imperfect Oriented Attachment of Gold Nanoparticles",
-   "authors": [
-    "Fanbo Meng",
-    "Peng Hu",
-    "Y.F. Zhang",
-    "Gengshuo Zhang",
-    "Jiaqi Zhang",
-    "Ronghan Wei",
-    "Wen Wang",
-    "Shaobo Cheng"
-   ],
-   "journal": "Advanced Science",
-   "tier": "B",
-   "publication_date": "2026-09-03",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 8,
-   "url": "https://doi.org/10.1002/advs.77335",
-   "url_doi": "https://doi.org/10.1002/advs.77335",
-   "url_pubmed": null,
-   "abstract": "Particle coalescence is a fundamental pathway of nanoparticle growth, directly governing structural reconstruction, defect formation, and morphological evolution. However, the underlying driving forces behind imperfect oriented attachment, including what initiates the coalescence of misoriented crystals and determines the resulting structures remain unclear, particularly in liquid environments. This study combines in situ liquid-phase transmission electron microscopy with molecular dynamics calculations to investigate the coalescence dynamics of misoriented gold nanoparticles. Our findings reveal that misoriented nanoparticles can coalesce into a single crystal via a kinetically driven jump-to-coalescence process triggered by instantaneous hydration layer collapse. This coalescence is accompanied by a significant potential energy reduction, and the released energy enhances atomic mobility, particularly in small nanoparticles, enabling rapid structural rearrangement into a single crystal. Moreover, the initial contact position relative to the twin boundary determines the atomic diffusion pathway during the coalescence process of twin nanoparticles, while the twin boundary exhibits high stability during the merging process. These findings clarify the regulatory role of the kinetic factor in nanoparticle coalescence behavior and offer guidance for controlling crystal structure and designing twinned nanostructures in the liquid phase synthesis.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "原位液相电镜与分子动力学揭示金纳米颗粒错向附着的动力学机制，阐明水化层塌陷触发跳跃合并及孪晶稳定性的调控作用。",
-    "innovation": "首次揭示瞬时水化层塌陷触发错向纳米颗粒动力学驱动的跳跃合并过程；发现合并释放的势能显著增强原子迁移率，尤其在小颗粒中促进单晶快速重构；阐明孪晶界在合并过程中高度稳定且初始接触位置决定原子扩散路径。",
-    "significance": "为理解液相环境中纳米颗粒不完全取向附着的驱动力提供了分子级见解，弥补了动力学因素在附着行为中调控机制的认识空白。该成果可用于调控液相合成中的晶体结构和缺陷设计，为构建孪晶纳米结构及精确控制纳米材料形貌提供了理论指导。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:33+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/advs.77309",
-   "title": "Organic Nanozyme‐Embedded Biotherapeutic Thermosensitive Hydrogel for Extracellular GSH Depletion and Postoperative Tumor Suppression",
-   "authors": [
-    "Cong Jiang",
-    "Zifan Yang",
-    "Rong Guo",
-    "Meng Suo",
-    "Guowei Wang",
-    "Dong Chen",
-    "素丽 林",
-    "Fuhuan Wang",
-    "Shipeng Ning",
-    "Kelong Fan",
-    "Xuan Wang"
-   ],
-   "journal": "Advanced Science",
-   "tier": "B",
-   "publication_date": "2026-09-03",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗"
-   ],
-   "relevance_score": 6,
-   "url": "https://doi.org/10.1002/advs.77309",
-   "url_doi": "https://doi.org/10.1002/advs.77309",
-   "url_pubmed": null,
-   "abstract": "Postoperative tumor recurrence remains a major challenge in solid tumor treatment, largely attributed to an immunosuppressive tumor microenvironment and the enrichment of extracellular glutathione (GSH) in the tumor bed, which supports tumor cell survival and proliferation. To address these issues, we designed a multifunctional hydrogel (named SEH) loaded with a novel cyanine nanozyme and Escherichia coli (E. coli). The cyanine nanozyme integrates efficient photothermal therapy (PTT), photodynamic therapy (PDT), and peroxidase-like enzyme activity. SEH is a temperature-sensitive agarose hydrogel. Upon light irradiation, PTT and PDT are simultaneously triggered, inducing hydrogel degradation to release the encapsulated nanozymes and E. coli. PTT and PDT jointly kill residual tumor cells and E. coli, and the death of the latter leads to the release of pathogen-associated molecular patterns (PAMPs). The nanozymes combined with PDT cyclically produce more reactive oxygen species to deplete extracellular GSH, which disrupts the redox balance of residual tumor cells. Furthermore, released PAMPs recruit immune cells to the tumor site, thereby activating anti-tumor immune responses and establishing long-term immune protection. This study provides a novel and effective strategy for postoperative tumor therapy and recurrence inhibition.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "研究开发含纳米酶与大肠杆菌的热敏水凝胶，通过光疗和免疫激活清除胞外GSH抑制肿瘤复发。",
-    "innovation": "构建含新型花青纳米酶与大肠杆菌的多功能热敏水凝胶SEH；实现PTT/PDT与过氧化物酶样活性协同，并通过细菌死亡释放PAMP激活抗肿瘤免疫。",
-    "significance": "该水凝胶通过循环产生活性氧耗竭胞外GSH，破坏残余肿瘤细胞氧化还原平衡，同时激活长效免疫保护，为术后肿瘤治疗与复发抑制提供新策略。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:33+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/advs.77612",
-   "title": "Chronic Stress Promotes Gastric Cancer Metastasis by Inducing Microbiota‐Associated Kynurenine Accumulation and Macrophage Remodeling",
-   "authors": [
-    "Sicheng Zhao",
-    "Zhiyuan Song",
-    "Jingcheng Zhang",
-    "Jiaheng Lou",
-    "Shuo Zhang",
-    "Boqiang Liu",
-    "Yunhai Wei",
-    "Fengmei Qiu",
-    "Tao Jiang",
-    "Guangji Zhang"
-   ],
-   "journal": "Advanced Science",
-   "tier": "B",
-   "publication_date": "2026-09-03",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗",
+    "纳米药物",
     "肺部靶向"
    ],
-   "relevance_score": 11,
-   "url": "https://doi.org/10.1002/advs.77612",
-   "url_doi": "https://doi.org/10.1002/advs.77612",
-   "url_pubmed": null,
-   "abstract": "Chronic stress frequently occurs in patients with cancer, yet how stress is translated into pro-metastatic programs remains unclear. Here, using chronic restraint stress (CRS) in male mice, we show that stress increases metastatic burden and reduces survival in lung metastasis and peritoneal dissemination models, while also increasing overall tumor burden in an orthotopic gastric cancer model. Single-cell transcriptomics of lung metastases reveals stress-associated remodeling of tumor-associated macrophages toward immunosuppressive states, while macrophage depletion attenuates stress-enhanced metastasis. Stress also reshapes the gut microbiota and enriches Lactobacillus reuteri, and microbiota transfer, antibiotic treatment, co-housing, and bacterial gavage experiments support a microbiota-dependent contribution to metastatic progression. Metabolomic analyses identify kynurenine as a stress- and L. reuteri-associated tryptophan metabolite that promotes macrophage-dependent dissemination, whereas tryptophan deficiency blunts stress- and L. reuteri-enhanced metastasis. Mechanistically, our data support a role for TNFR2-C/EBPβ signaling in Kyn-induced immunosuppressive macrophage remodeling. In clinical gastric cancer cohorts, higher depressive symptom burden is associated with shorter disease-free survival, Lactobacillus enrichment, elevated plasma Kyn/Trp ratio, and altered macrophage phenotypes. Together, these findings define a stress-microbiota-tryptophan metabolism-macrophage axis that links chronic stress to gastric cancer metastasis in male mouse models and clinical samples.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "慢性应激通过肠道乳杆菌积累犬尿氨酸并重塑免疫抑制巨噬细胞，促进胃癌转移，揭示应激-菌群-代谢-免疫新轴。",
-    "innovation": "首次揭示慢性应激经肠道菌群富集罗伊氏乳杆菌并升高犬尿氨酸从而重塑巨噬细胞促转移；构建应激-菌群-色氨酸代谢-巨噬细胞完整机制轴，并在临床样本中验证抑郁症状、乳杆菌丰度与预后关联。",
-    "significance": "该发现阐明慢性应激促进胃癌转移的关键分子通路，为阻断应激驱动的肿瘤进展提供全新干预靶点。犬尿氨酸及菌群标志物有望用于高危患者分层，联合抗应激或调节菌群策略可能改善胃癌患者预后。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:35+00:00"
-   },
-   "source": "openalex"
+   "relevance_score": 12,
+   "url": "https://doi.org/10.1016/j.biomaterials.2026.124585",
+   "url_doi": "https://doi.org/10.1016/j.biomaterials.2026.124585",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42702120/",
+   "abstract": "Cystic fibrosis (CF) is a monogenic disease with severe pulmonary manifestations. Nanoparticle carriers of drug and gene therapeutics for CF are being studied, but only few can traverse the highly concentrated, disulfide-crosslinked airway mucus in the CF lung. Here, we developed mucolytic-associated polydisperse micro/nanoscale bubble formulations (MNB) that couple reducing chemistry (tris(2-carboxyethyl)phosphine, TCEP) with an ultrasound-responsive carrier to disrupt mucus. We evaluated the penetration of a model nanocarrier through a CF-mimetic mucus hydrogel following MNB-TCEP treatment. Under the same reducing-equivalent dosing, MNB-TCEP markedly enhanced penetration of 200 nm anionic nanoparticles relative to both PBS and free TCEP. In the more restrictive thick-mucus condition, therapeutic ultrasound increased anionic nanoparticle penetration approximately 3.5-fold in the MNB-TCEP group relative to its no-ultrasound counterpart, without statistically significant effects on PBS or free TCEP controls. MNB-TCEP also retained diagnostic ultrasound visibility in gel phantoms and produced airway-associated echogenicity in ex vivo porcine lungs within fluid-accessible, non-aerated imaging windows. Moreover, MNB-TCEP with or without ultrasound did not reduce acute viability of ex vivo tracheal biopsies under the tested regimens. Introduction of an AAV1 reporter suggested that bubble-ultrasound conditioning may increase localized reporter-positive nuclei in airway epithelium. Together, these data identify mucolytic-associated MNB formulations as a theranostic strategy to enhance nanocarrier access through CF-mimetic mucus, with exploratory tissue-level data supporting further evaluation for gene-delivery applications.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
   },
   {
-   "doi": "10.1002/smll.75471",
-   "title": "Synthesis of Chiral Gold Nanostructures on Gold‐Coral‐Coated Transparent Conductive Oxide Substrates via [AuCl 4 ] – and Cysteine Interactions for Enhanced Chiral Sensing",
+   "doi": "10.1016/j.biomaterials.2026.124597",
+   "title": "Self-oxygenating nanoreactors enable effective low-dose X-ray photodynamic immunotherapy against refractory tumors",
    "authors": [
-    "Kenta Nakagawa",
-    "Junhe Wang",
-    "Tianji Zhang",
-    "Yuta Shiga",
-    "Olga Guselnikova",
-    "Takuya Nakanishi",
-    "Yusuke Yamauchi",
-    "Toru Asahi"
+    "Honglian Yu",
+    "Jing Liu",
+    "Junjie Wang",
+    "Gan Lin",
+    "Peng Mi"
    ],
-   "journal": "Small",
+   "journal": "Biomaterials",
    "tier": "C",
    "publication_date": "2026-09-03",
-   "date_precision": "day",
+   "date_precision": "approx",
    "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1002/smll.75471",
-   "url_doi": "https://doi.org/10.1002/smll.75471",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT Chirality appears in many molecules, crystals, and nanostructures and plays an important role in their physicochemical and biological functions. Because biological systems exhibit a chiral bias, they respond differently to each chiral enantiomer. Therefore, it is very important to develop methods or devices that can discriminate the enantiomers easily. Metallic nanostructures such as nanoparticles, nanorods, and mesoporous films exhibit significantly enhanced optical responses due to localized surface plasmon resonance. The optical properties of these nanostructures are highly dependent on their size, shape, and elemental composition, all of which can be precisely controlled through optimized chemical synthesis. In this study, we developed a hierarchical nanostructure of chiral Au nanostructures on Au coral structures, which were synthesized on transparent conductive oxide substrates using only electrochemical techniques. By considering both the substitution of chloride ions in [AuCl 4 ] − with cysteine in the electrolyte solution and the subsequent reduction of the Au(III) complexes, we successfully controlled the morphology of the Au nanostructures, which exhibit circular dichroism. Furthermore, we explored the potential for chiral discrimination using these substrates. The hierarchical chiral Au nanostructures on Au coral structures enhanced the SERS intensity relative to Au corals alone and produced enantiomer‐dependent SERS responses for L‐ and D‐phenylalanine, demonstrating their potential for chiral discrimination.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "通过电化学法在金珊瑚结构上合成手性金纳米结构，利用半胱氨酸与氯金酸作用调控形貌，实现对手性分子的增强传感。",
-    "innovation": "仅用电化学技术在透明导电氧化物基底上构建金珊瑚-手性金纳米分级结构；利用[AuCl4]−中氯离子与半胱氨酸的取代及后续还原反应精确调控金纳米结构形貌；实现手性依赖的SERS响应，可区分L/D-苯丙氨酸。",
-    "significance": "该手性金纳米结构基底兼具圆二色性和增强SERS性能，为手性对映体的简便鉴别提供了新平台。其电化学合成方法绿色可控，有望拓展至其他手性分子检测及光学器件应用。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:35+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/smll.75513",
-   "title": "Dual‐Ligand Engineering of Atomic Co/Fe Sites With S‐Dopants and CoFe Alloys for Superior Bifunctional Oxygen Electrocatalysis",
-   "authors": [
-    "Hongtao Zhou",
-    "Zejie Zhang",
-    "Jinlong Liu",
-    "ZiWen Xie",
-    "Qing Shi",
-    "Yuehong Zhang",
-    "Tianmu Zhao",
-    "Xinjun Bao",
-    "Ming Sun",
-    "Lin Yu"
-   ],
-   "journal": "Small",
-   "tier": "C",
-   "publication_date": "2026-09-03",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1002/smll.75513",
-   "url_doi": "https://doi.org/10.1002/smll.75513",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT The rational design of high‐efficiency bifunctional oxygen electrocatalysts is fundamental to advancing rechargeable zinc‐air batteries, yet it remains constrained by mismatched adsorption energies and sluggish kinetics of the oxygen reduction and evolution reactions (ORR/OER). Herein, a dual‐ligand engineering strategy is reported to construct a hierarchical catalyst (CoFe‐SA‐NP@SNC) featuring atomically dispersed Co/Fe–N 4 sites, integrated S‐dopants, and confined CoFe alloy nanoparticles within an S,N‐codoped carbon framework. A ZIF‐mediated dual‐template synthesis strategy facilitates the co‐construction of multi‐scale active centers within the carbon matrix, which form a locally coupled environment beneficial to accelerating oxygen redox kinetics. The optimized CoFe‐SA‐NP@SNC‐700 catalyst exhibits a superior ORR half‐wave potential of 0.87 V and a low OER overpotential of 319 mV at 10 mA cm −2 , yielding a narrow bifunctional potential gap of 0.679 V. Furthermore, the integrated rechargeable Zn‐air battery delivers a high peak power density of 179.3 mW cm −2 and an exceptional lifespan exceeding 400 h. Density functional theory calculations suggest that S dopants and coexisting alloy nanoparticles can jointly regulate the d‐band center of Co/Fe–N 4 moieties, optimizing the binding affinity of oxygen intermediates and lowering activation barriers for rate‐determining steps. This work provides profound insights into coordination‐environment engineering for high‐performance energy conversion.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "通过双配体工程构建含Co/Fe单原子、S掺杂和合金纳米粒子的催化剂，实现高效双功能氧电催化。",
-    "innovation": "提出双配体工程策略构筑多尺度活性中心；ZIF介导双模板合成实现Co/Fe–N4位点、S掺杂与CoFe合金纳米粒子的协同集成；揭示S掺杂与合金纳米粒子对d带中心的协同调控机制。",
-    "significance": "该催化剂在ORR/OER中表现出优异活性与稳定性，组装的锌空气电池具有高功率密度和超长寿命。为配位环境工程优化能源转换催化剂提供了新思路，有望推动可充电锌空气电池的实际应用。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:35+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/smll.75602",
-   "title": "Modular Control of Local Electronic Structure for Tailoring Photothermal Responsiveness and Photocatalytic O 2 Activation in Triazine‐Based Covalent Organic Frameworks",
-   "authors": [
-    "Siyuan Tang",
-    "Yulong Tu",
-    "Yuanyuan Wang",
-    "Yupeng Mao",
-    "Yangyang Long",
-    "Lei Wang",
-    "Liping Wang"
-   ],
-   "journal": "Small",
-   "tier": "C",
-   "publication_date": "2026-09-03",
-   "date_precision": "day",
-   "directions": [
+    "纳米药物",
     "肿瘤治疗"
    ],
-   "relevance_score": 5,
-   "url": "https://doi.org/10.1002/smll.75602",
-   "url_doi": "https://doi.org/10.1002/smll.75602",
-   "url_pubmed": null,
-   "abstract": "ABSTRACT In recent years, covalent organic frameworks (COFs) have revealed vast potential in photocatalysis and phototherapeutic applications, especially photodynamic therapy (PDT) and photothermal therapy (PTT), owing to their low risk of inducing resistance, broad‐spectrum activity, non‐invasive operation, and high efficiency. However, the modular control of their photothermal responsiveness and photocatalytic activity is under investigation. Here, we designed and synthesized two triazine‐based COFs with distinct pore sizes and coordination microenvironments ( TADA and TATP ), and further incorporated atomically dispersed Cu sites into the materials ( Cu‐TADA and Cu‐TATP ) to finely modulate their electronic properties. The introduction of a few copper sites not only broadens the light‐harvesting range of the materials, enhances charge separation and transfer, and photothermal responsiveness, but also modulates their oxygen‐activation behaviors and reactive oxygen species (ROS) generation pathways, thereby leading to distinct light‐enhanced antibacterial performances. These findings highlight a simple yet effective strategy for tailoring COFs from readily available monomers for modular photothermal performance and photocatalytic O 2 activation and provide useful insights into the design of efficient and multifunctional COF antibacterial agents and photocatalysts.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "通过模块化调控三嗪基共价有机框架的电子结构，实现光热响应与光催化氧活化的定制化设计。",
-    "innovation": "设计合成具有不同孔径和配位微环境的三嗪基COF并引入原子分散Cu位点；微量Cu掺杂拓宽光吸收范围并促进电荷分离，同时调控ROS生成途径；实现模块化调控光热性能与O2活化行为。",
-    "significance": "该策略为从易得单体构筑多功能COF抗菌剂提供简单有效途径，并深化了对电子结构-光热-催化性能关系的理解，在光动力/光热协同抗菌及光催化领域具有广阔应用前景。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:36+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1002/adhm.71669",
-   "title": "Magnetically Driven Biofabrication for Tissue Engineering: From Nanoparticle Design to Mag‐ATMP Translation",
-   "authors": [
-    "Konstantinos Ioannidis",
-    "Dimitrios Lefas",
-    "Maya Guilliams",
-    "Jackie Van Grootenbril",
-    "Isaak Decoene",
-    "Dimitrios Sakellariou",
-    "Bart Smeets",
-    "Stefanos Mourdikoudis",
-    "Ioannis Papantoniou"
-   ],
-   "journal": "Advanced Healthcare Materials",
-   "tier": "C",
-   "publication_date": "2026-09-03",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 4,
-   "url": "https://doi.org/10.1002/adhm.71669",
-   "url_doi": "https://doi.org/10.1002/adhm.71669",
-   "url_pubmed": null,
-   "abstract": "Magnetically driven biofabrication is emerging as a materials-enabled extension of tissue engineering, integrating advances in magnetic nanoparticle (MNP) design with cells, spheroids, and biomaterial scaffolds to engineer responsive and remotely controllable living systems. Progress in nanoparticle engineering has yielded biocompatible and tunable MNP formulations that can be incorporated into hydrogels, spheroids, organoids, and scaffolds, where they influence cellular behavior, extracellular matrix organization, and mechanotransduction. Externally applied magnetic fields further enable non-contact control over cell positioning, microtissue assembly, matrix alignment, and dynamic mechanical stimulation, expanding the design space of 3D and 4D biofabrication. This Review critically maps and unifies the multiscale design principles underlying magnetically driven biofabrication, spanning nanoparticle design, magnetic actuation strategies, and biological responses. We compare approaches ranging from single-cell manipulation and magnetoactive bioinks to spheroid fusion and microfluidic systems with embedded magnetic actuation. We further discuss how physics-based modeling, data-informed optimization, and emerging digital twin concepts may help connect material properties, magnetic field design, and biological response. Finally, we examine translational considerations, including Good Manufacturing Practice (GMP)-compatible nanoparticle formulations, mechanistic clarity, long-term safety evaluation, and regulatory alignment, converging toward magnetically enabled tissue-engineered advanced therapy medicinal products (Mag-TE ATMPs).",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "综述磁驱动生物制造的组织工程应用，涵盖纳米粒子设计至Mag-ATMP转化。",
-    "innovation": "系统统一多尺度磁驱动生物制造设计原则；比较单细胞操控、磁活性生物墨水、球体融合及微流体系统；引入物理建模、数据优化与数字孪生连接材料-磁场-生物响应。",
-    "significance": "该综述为磁驱动组织工程提供了跨尺度整合框架，促进可远程调控活体系统的开发。其转化路径明确了GMP兼容纳米制剂、安全评估与法规对齐方向，推动了磁激活细胞治疗产品的临床落地。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:11:38+00:00"
-   },
-   "source": "openalex"
+   "relevance_score": 14,
+   "url": "https://doi.org/10.1016/j.biomaterials.2026.124597",
+   "url_doi": "https://doi.org/10.1016/j.biomaterials.2026.124597",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42710337/",
+   "abstract": "Although low-dose radiotherapy (LDRT) exhibits high potential for radiotherapy, it meets a cascade of limitations for effectively eradicating refractory tumors due to low cell-killing effects, insufficient reactive oxygen species (ROS) production and acquired radio-resistance. Here, we engineered a new type of self-oxygenating nanoreactor (HCCP) to relieve hypoxia and effectively eradicate radio-resistant triple-negative breast cancer (TNBC) by combining low-dose X-ray-induced photodynamic therapy (LX-PDT), cuproptosis and chemodynamic therapy (CDT), which was further discovered to trigger the stimulator of interferon genes (STING) pathway for immunotherapy. HCCP was engineered by self-assembling hyaluronic acid-shielded ultrasmall calcium peroxide nanodots onto Cu-porphyrin coordinated core nanoparticles. HCCP can target breast cancer cells to supply O2 and H2O2 to relieve hypoxia, generate ROS, and induce cuproptosis and apoptosis by Cu, CDT and LX-PDT. By i.v. injection, HCCP exhibited high tumor accumulation and alleviated tumor hypoxia, leading to effective eradication of conventional, large and radio-resistant TNBC upon low-dose X-ray irradiation with promoted survival rates. Additionally, HCCP was further found to activate STING and elicit robust antitumor immunity for potently inhibiting distant and metastatic TNBC. Collectively, this study presents an effective nanoreactor-based strategy to overcome the limitations of LDRT for potently treating refractory TNBC malignancies, and highlights its potential for further translational development.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
   },
   {
    "doi": "10.1073/pnas.2621855123?af=R",
@@ -110433,262 +109161,6 @@
    "summary_status": "pending",
    "summary": null,
    "source": "crossref"
-  },
-  {
-   "doi": "10.1016/j.jconrel.2026.115325",
-   "title": "Harnessing nature's toolbox: Overcoming complex pulmonary physiological barriers via inhalation of biomimetic nanocarriers",
-   "authors": [
-    "Xiaolu Xiao",
-    "Yawen Huang",
-    "Ziqiao Zhong",
-    "Lu Gan",
-    "Jun Chen",
-    "Shumeng Shen",
-    "Zhenhao Li",
-    "Xin Pan",
-    "Chuanbin Wu",
-    "Wenhao Wang",
-    "Ying Huang"
-   ],
-   "journal": "Journal of Controlled Release",
-   "tier": "C",
-   "publication_date": "2026-09-01",
-   "date_precision": "day",
-   "directions": [
-    "药物递送系统",
-    "纳米药物",
-    "肺部靶向"
-   ],
-   "relevance_score": 23,
-   "url": "https://doi.org/10.1016/j.jconrel.2026.115325",
-   "url_doi": "https://doi.org/10.1016/j.jconrel.2026.115325",
-   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42697493/",
-   "abstract": "Effective pulmonary drug delivery faces formidable physiological barriers，particularly mucociliary clearance, phagocytosis by alveolar macrophages, and the complex pathological microenvironment. To address these challenges, inhaled biomimetic carriers have emerged as a highly advantageous platform for drug delivery. By leveraging characteristics derived from their biological origins, these carriers inherently possess the capacity to bypass specific pulmonary defense mechanisms, thereby significantly enhancing the efficiency of drug delivery in the treatment of respiratory diseases. This review outlines the physiological barriers in the lungs to highlight the necessity of overcoming them. The following sections focus on the latest research and clinical progress of various inhaled biomimetic delivery vehicles, which will contribute to the strategic development of inhaled drug delivery system platforms and provide insights for achieving precise and effective treatment of respiratory diseases.",
-   "abstract_source": "pubmed",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "综述吸入仿生纳米载体克服肺部黏液、巨噬细胞及病理屏障，提升呼吸疾病治疗效果。",
-    "innovation": "系统总结肺部的多重生理屏障及其对药物递送的阻碍；聚焦多种吸入仿生载体的最新研究与临床进展；提出仿生策略用于吸入给药平台战略开发。",
-    "significance": "为吸入式药物递送系统设计提供新思路，有助于突破传统肺部给药的效率瓶颈。该平台有望实现呼吸道疾病的精准、高效治疗，推动仿生纳米医学的临床转化。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:13:00+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1016/j.jconrel.2026.115334",
-   "title": "Advances in self-assembling growth factor-mimetic peptides for regenerative medicine",
-   "authors": [
-    "Chuhan Yao",
-    "Xia Wu",
-    "Min Wei",
-    "Junfeng Shi"
-   ],
-   "journal": "Journal of Controlled Release",
-   "tier": "C",
-   "publication_date": "2026-09-01",
-   "date_precision": "day",
-   "directions": [
-    "药物递送系统",
-    "自组装多肽"
-   ],
-   "relevance_score": 14,
-   "url": "https://doi.org/10.1016/j.jconrel.2026.115334",
-   "url_doi": "https://doi.org/10.1016/j.jconrel.2026.115334",
-   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42697492/",
-   "abstract": "Growth factors (GFs) are signaling molecules that play pivotal roles in tissue engineering by regulating essential biological processes such as cell proliferation, differentiation, migration, and survival. Despite their remarkable therapeutic potential, the clinical translation of natural GFs remains hindered by several intrinsic limitations, such as high production costs, poor stability and short half-life in vivo, insufficient targeted delivery and controlled release capabilities. To address these challenges, increasing attention has been directed toward growth factor-mimetic peptides derived from the bioactive domains of natural GFs. In particular, self-assembling GF-mimetic peptides can spontaneously organize into ordered nanostructures under physiological conditions, enabling enhanced stability, multivalent bioactivity, and localized presentation of signaling motifs while partially recapitulating the functions of native GFs. In this review, we systematically summarize the classification, structural characteristics, and biological functions of self-assembling GF-mimetic peptides and discuss recent advances in incorporating single or multiple GF-derived active epitopes into various biomaterial platforms. We further highlight how the synergistic or additive effects of these multifunctional systems contribute to enhanced tissue repair and regeneration. In addition, this review emphasizes current design strategies for constructing GF-mimetic peptides, focusing on the relationship between molecular design, self-assembly behavior, and bioactivity. Finally, we discuss the current challenges and future perspectives for the development of self-assembling GF-mimetic peptide systems in regenerative medicine.",
-   "abstract_source": "pubmed",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "综述自组装生长因子模拟肽的分类、设计及在再生医学中的应用，探讨其克服天然GF局限的潜力。",
-    "innovation": "系统分类自组装GF模拟肽并解析构效关系；总结单/多表位整合策略及协同修复机制；提出分子设计-自组装-活性关联的设计框架。",
-    "significance": "为开发稳定、可控递送的生长因子替代物提供理论依据，推动再生医学材料从单一模拟向多功能集成发展，有望降低临床转化成本并提升组织修复效率。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:13:00+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1016/j.biomaterials.2026.124608",
-   "title": "Drugless Macrogel-to-nanogel Conversion for Reprogramming of Malignant Glioblastoma",
-   "authors": [
-    "Jungwoo Kim",
-    "Jaeseung Yei",
-    "Daeun Lee",
-    "Seunghee Jeong",
-    "Seungmin Ryu",
-    "Na Kyeong Lee",
-    "Seong-Eun Ryu",
-    "Donghee Son",
-    "C. H. Park",
-    "Seong‐Gi Kim",
-    "Jaecheol Lee",
-    "Minah Suh",
-    "Mikyung Shin"
-   ],
-   "journal": "Biomaterials",
-   "tier": "C",
-   "publication_date": "2026-09-01",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗"
-   ],
-   "relevance_score": 3,
-   "url": "https://doi.org/10.1016/j.biomaterials.2026.124608",
-   "url_doi": "https://doi.org/10.1016/j.biomaterials.2026.124608",
-   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42705100/",
-   "abstract": "Glioblastoma is the most fatal and aggressive brain tumour, posing significant clinical challenges due to its poor prognosis and high recurrence rate. Although surgical intervention remains the primary option for removing large tumour masses, their malignancy and recurrence often worsen after resection, emphasizing the urgent need for an effective postoperative strategy. Here, we present postoperative macro-to-nanogel therapeutics without loading anticancer chemical drugs, capable of effectively reprogramming malignant tumours into non-malignant cells while contributing to the preservation of brain function. The hydrogels with injectability and on-brain conformal filling are gradually dissociated to form nanogel therapeutics which are internalized in the residual tumour cells after resection surgery, significantly extending the survival of mice. Through spatially resolved transcriptomic analysis, the materials lead to multiple downregulations of cell cycle G1/S phase transition, the ERK1/2 cascade, the Wnt signalling pathway, and Ras protein signal transduction in the recurrent tumours.",
-   "abstract_source": "pubmed",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "提出无化疗药物的宏观-纳米凝胶转换策略，术后重编程恶性胶质母细胞瘤为良性，延长小鼠生存。",
-    "innovation": "无需载药，通过可注射水凝胶在原位转化为纳米凝胶重编程肿瘤细胞；利用空间转录组揭示多重信号通路下调机制",
-    "significance": "为胶质母细胞瘤术后治疗提供无药新策略，避免化疗副作用；兼具保留脑功能潜力，为恶性脑肿瘤精准干预开辟新方向。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:13:01+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1016/j.biomaterials.2026.124605",
-   "title": "FAP-targeted gold nanocluster-mediated radioligand therapy in combination with TGF-βRI inhibition for tumor therapy",
-   "authors": [
-    "Huizhen Yang",
-    "Liu Liu",
-    "Guoping Jia",
-    "He Gao",
-    "Wangxi Hai",
-    "Qinghe Wu",
-    "Jia Xu",
-    "Yifei Jiang",
-    "Chunfu Zhang"
-   ],
-   "journal": "Biomaterials",
-   "tier": "C",
-   "publication_date": "2026-09-01",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗"
-   ],
-   "relevance_score": 9,
-   "url": "https://doi.org/10.1016/j.biomaterials.2026.124605",
-   "url_doi": "https://doi.org/10.1016/j.biomaterials.2026.124605",
-   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42702119/",
-   "abstract": "Targeted radioligand therapy (TRT) is an emerging treatment modality that selectively delivers radioisotopes to tumors while sparing healthy tissues. However, optimizing TRT radiopharmaceuticals to concurrently achieve sustained tumor retention and rapid systemic clearance remains a fundamental challenge. Gold nanoclusters with favorable pharmacokinetic properties and tunable blood half-life are advantageous in addressing this issue. Here, we develop a renally clearable GN-based TRT agent (GNFAPI) that efficiently chelates diagnostic 68Ga or therapeutic 177Lu isotopes, conferring precise targeting of fibroblast activation protein (FAP)-enriched and cancer-associated fibroblast (CAF)-dominated tumor stroma for integrated tumor theranostics. PET imaging demonstrates high tumor-specific uptake and renal clearance of 68Ga-GNFAPI in multiple models, with minimal retention in the liver and spleen. For treatment, we propose the Radio-Hook based Crosstalk Cut (RHCC) strategy, synergizing 177Lu-GNFAPI with a TGF-βRI inhibitor. This strategy utilizes β-radiation from 177Lu-GNFAPI like a powerful \"hook\" to disrupt the stroma and tumor cells, while the inhibitor blocks tumor-stromal crosstalk, thus abrogating the TGF-β-CAF-tumor feedback loop to suppress residual CAF reactivation, inhibit metastasis, and enhance antitumor immunity. Moreover, species-specific transcriptomics in patient-derived xenograft (PDX) models further elucidates the underlying mechanisms. Validation across various tumor models, achieving complete responses in some instances, supports its clinical translational promise.",
-   "abstract_source": "pubmed",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发肾清除型金纳米簇GNFAPI递送放射性核素，联合TGF-βRI抑制剂破坏肿瘤-基质串扰，实现高效治疗。",
-    "innovation": "构建可肾清除的FAP靶向金纳米簇诊疗探针GNFAPI，实现68Ga/177Lu标记与肿瘤基质精准靶向；提出Radio-Hook Crosstalk Cut（RHCC）策略，协同β辐射与TGF-βRI抑制剂阻断CAF反馈环路。",
-    "significance": "解决了TRT中肿瘤滞留与全身清除的矛盾，为基质丰富型肿瘤提供一体化诊疗方案。联合策略显著抑制转移并增强抗瘤免疫，在PDX模型中实现完全缓解，具有临床转化潜力。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:13:02+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1016/j.ijpharm.2026.127367",
-   "title": "Different freezing conditions differentially affect the stability of mRNA–lipid nanoparticles: A key role for freeze-concentrated phase residence",
-   "authors": [
-    "Yimei Sun",
-    "Siqingeerli Duonan",
-    "Dan-Ling Mei",
-    "Huan-Fang Xie",
-    "Jia-Yi Lv",
-    "Wei‐Jie Fang"
-   ],
-   "journal": "International Journal of Pharmaceutics",
-   "tier": "C",
-   "publication_date": "2026-09-01",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 12,
-   "url": "https://doi.org/10.1016/j.ijpharm.2026.127367",
-   "url_doi": "https://doi.org/10.1016/j.ijpharm.2026.127367",
-   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42697391/",
-   "abstract": "Messenger RNA-lipid nanoparticles (mRNA-LNPs) are commonly stored frozen, but the effects of freezer conditions on post-thaw quality remain insufficiently understood. Two mRNA-LNP formulations, without or with 10% sucrose, underwent 10 freeze-thaw cycles in freezers set at - 10, -30, or - 80 °C. Particle size, zeta potential, apparent entrapment efficiency (EE), mRNA integrity, and functional activity were assessed; negative-stain transmission electron microscopy provided morphological context. For the first time, electron paramagnetic resonance (EPR), differential scanning calorimetry (DSC), and in-vial Pt100 profiling were integrated to relate the quality outcomes of the formulation containing 10% sucrose (F2) to freeze-concentrated-phase mobility and thermal residence. The freezer conditions produced distinct thermal trajectories and quality profiles. The - 80 °C condition showed the fastest cooling and better preserved particle size, mRNA integrity, and functional activity than - 10 and - 30 °C, despite lower apparent EE. The - 10 and - 30 °C conditions caused greater losses of mRNA integrity and functional activity, with more extensive particle association and coalescence. In F2, EPR identified marked mobility restriction near - 20 °C and DSC measured the glass transition temperature of the maximally freeze-concentrated phase (Tg') at - 33.4 °C. The - 10 °C profiles remained above the mobility-transition interval, the - 30 °C profiles entered this interval but remained above Tg' throughout monitoring, whereas the - 80 °C profiles traversed the interval rapidly. Thus, post-thaw quality reflects coupled thermal-history components rather than cooling rate alone. Rapid solidification may contribute to apparent EE loss, whereas prolonged exposure to a mobile, non-vitrified freeze-concentrated phase may contribute to cumulative molecular and functional damage. Freeze-concentrated-phase residence is therefore a process parameter for optimizing freezing conditions for liquid mRNA-LNPs.",
-   "abstract_source": "pubmed",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "研究不同冷冻温度对mRNA脂质纳米颗粒冻融稳定性的影响，发现冻干浓缩相滞留时间决定损伤程度，-80°C保存效果最佳。",
-    "innovation": "首次联合EPR、DSC和Pt100温度剖面，将质量结果与冻干浓缩相迁移率关联；揭示冷冻损伤并非单纯由冷却速率决定，而是热历史耦合组分（浓缩相滞留时间）的作用；提出冻干浓缩相滞留作为优化mRNA-LNP液态冷冻工艺的关键参数。",
-    "significance": "该研究为mRNA-LNP制剂的冷冻储存条件选择提供科学依据，有助于优化冷冻工艺以减少分子和功能损伤。应用前景可指导制药和冷链运输中更合理的温度设置，提升疫苗和基因治疗产品的稳定性与活性。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:13:04+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1016/j.ijpharm.2026.127365",
-   "title": "Click-crosslinked arginine-based nanoplatform for co-delivery of camptothecin and siSTAT3 for metastatic breast cancer therapy",
-   "authors": [
-    "Su Xiong",
-    "Jingheng Xiang",
-    "Xiao He",
-    "Chunyuan Gan",
-    "Yu Liu",
-    "Xiao Guo",
-    "Daxiu Li",
-    "Jing Xie"
-   ],
-   "journal": "International Journal of Pharmaceutics",
-   "tier": "C",
-   "publication_date": "2026-09-01",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物",
-    "肿瘤治疗"
-   ],
-   "relevance_score": 13,
-   "url": "https://doi.org/10.1016/j.ijpharm.2026.127365",
-   "url_doi": "https://doi.org/10.1016/j.ijpharm.2026.127365",
-   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42697388/",
-   "abstract": "Metastatic breast cancer remains a major therapeutic challenge due to the limited efficacy of current treatments against both primary tumors and distant metastases. Here, we developed an arginine-based click-crosslinked nanoplatform for the co-delivery of camptothecin (CPT) and STAT3 siRNA (siSTAT3). The nanoplatform was constructed using a dibenzocyclooctyne-functionalized arginine derivative, where guanidinium-phosphate interactions enabled efficient siRNA loading and copper-free click crosslinking improved structural stability. Hyaluronic acid modification further enhanced tumor cell uptake through CD44 recognition. HDCPT@siSTAT3 achieved efficient intracellular delivery, lysosomal escape, and intracellular release of CPT and siSTAT3. In 4T1 breast cancer cells, HDCPT@siSTAT3 reduced STAT3 expression by approximately 50%, promoted apoptosis, and inhibited migration. In 4T1 breast tumor models, HDCPT@siSTAT3 suppressed tumor growth with minimal systemic toxicity. Moreover, the treatment significantly decreased lung metastatic burden in a 4T1-Luc metastasis model. The integration of arginine-based interactions, covalent cross-linking, and active targeting may provide a useful strategy for combined chemo-gene therapy in metastatic breast cancer.",
-   "abstract_source": "pubmed",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "构建精氨酸基点击交联纳米平台共递送喜树碱和siSTAT3，抑制转移性乳腺癌生长与肺转移。",
-    "innovation": "利用胍基-磷酸盐作用高效装载siRNA并结合无铜点击交联增强稳定性；透明质酸修饰实现CD44介导的肿瘤靶向摄取；实现溶酶体逃逸及药物/基因可控释放。",
-    "significance": "该纳米平台在4T1模型中显著抑制原发肿瘤生长并降低肺转移负荷，且全身毒性低。为转移性乳腺癌的化学-基因联合治疗提供了可借鉴的递送策略，具有临床转化潜力。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:13:02+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1016/j.ijpharm.2026.127373",
-   "title": "A dual functional hybrid lipid-polymeric nanoparticle co-loaded coenzyme Q10 and siRNA TNFα for anti-inflammatory skin therapy",
-   "authors": [
-    "Ana Vitória Pupo Silvestrini",
-    "Milena Finazzi Morais",
-    "Thatiani Figueiredo dos Santos",
-    "Ana Paula Ramos",
-    "Maria Vitória Lopes Badra Bentley"
-   ],
-   "journal": "International Journal of Pharmaceutics",
-   "tier": "C",
-   "publication_date": "2026-09-01",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 5,
-   "url": "https://doi.org/10.1016/j.ijpharm.2026.127373",
-   "url_doi": "https://doi.org/10.1016/j.ijpharm.2026.127373",
-   "url_pubmed": null,
-   "abstract": "Inflammatory skin diseases, such as psoriasis, lead to significant humanistic and economic burdens, mainly psychosocial impacts due to the relapsing papulosquamous characteristic of the disease. Due to the extensive skin lesions, topical therapies remain the main form of treatment. However, their effectiveness is limited by poor skin penetration. In addition, single-target mechanisms limit the simultaneous modulation of inflammatory and oxidative pathways involved in the pathogenesis of psoriasis and other skin diseases. To overcome these limitations, we developed hybrid lipid–polymeric nanoparticles (HLPNs) for the co-delivery of coenzyme Q10 (CoQ10), an endogenous antioxidant with anti-inflammatory properties, and small interfering RNA (siRNA) targeting TNFα, a central pro-inflammatory cytokine. HLPNs exhibited particles of 150–250 nm with low polydispersity (0.08–0.16), and high CoQ10 encapsulation efficiency (>85%). The presence of poly(allylamine hydrochloride) reversed the zeta potential (−27 to + 20 mV), enabling high siRNA binding efficiency and RNase protection. Structural analysis (ATR-FTIR, DSC, PXRD) confirmed successful CoQ10 incorporation into the lipid matrix and its amorphous conversion. HLPNs enhanced CoQ10 penetration into the stratum corneum (2–4.5-fold) and viable epidermis/dermis (4.7–7.5-fold) compared to solution, while confocal microscopy demonstrated improved siRNA skin delivery. In cell culture, HLPN–siRNA complexes promoted robust siRNA uptake in keratinocytes and macrophages. Therapeutic efficacy was validated in LPS-stimulated RAW264.7 macrophages, where HLPN_CoQ10-siTNFα significantly suppressed TNFα (3–6.5-fold), IL-6 (2–2.7-fold), and IL-1β (1.3–3-fold) secretion, while preserving CoQ10′s antioxidant capacity and reducing reactive oxygen species (1.3–1.5-fold). Collectively, these findings show that the dual lipid–polymeric nature of HLPNs enables combinatorial delivery of antioxidant and RNAi therapies, offering a promising strategy for complex inflammatory skin disorders.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发共载辅酶Q10与TNFα siRNA的杂合脂质-聚合物纳米粒，用于抗炎皮肤治疗，增强透皮递送并协同调控炎症与氧化通路。",
-    "innovation": "构建双功能杂合脂质-聚合物纳米粒实现CoQ10与siRNA共递送；聚烯丙胺盐酸盐修饰实现电荷反转，高效结合siRNA并保护其免受核酸酶降解；显著增强CoQ10与siRNA的皮肤渗透及细胞摄取。",
-    "significance": "该策略针对银屑病等炎症性皮肤病，通过同时递送抗氧化剂与RNAi疗法实现多通路协同调控，克服单一靶点局限。体外实验证实可显著抑制TNFα、IL-6、IL-1β分泌并降低活性氧，为复杂炎症性皮肤病提供潜力巨大的组合治疗平台。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:13:04+00:00"
-   },
-   "source": "openalex"
   },
   {
    "doi": "10.1016/j.jconrel.2026.115322",
@@ -113596,82 +112068,6 @@
    "source": "crossref"
   },
   {
-   "doi": "10.1016/j.biomaterials.2026.124594",
-   "title": "An intelligent phototheranostic nanoplatform for controllable FRET-activated NIR-II imaging-guided phototherapy",
-   "authors": [
-    "Anan Wang",
-    "Zhiwei Tao",
-    "Suwen Chen",
-    "Rumeng Zhan",
-    "Wenlong Huang",
-    "Wenchen Wang",
-    "Jingyan Zhang",
-    "Hongyu Ma",
-    "Weian Zhang",
-    "Jia Tian"
-   ],
-   "journal": "Biomaterials",
-   "tier": "C",
-   "publication_date": "2026-08-31",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物",
-    "肿瘤治疗"
-   ],
-   "relevance_score": 7,
-   "url": "https://doi.org/10.1016/j.biomaterials.2026.124594",
-   "url_doi": "https://doi.org/10.1016/j.biomaterials.2026.124594",
-   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42696847/",
-   "abstract": "NIR-II imaging-guided phototherapy holds great promise for cancer therapy owing to its noninvasiveness and superior spatiotemporal controllability. However, conventional phototherapeutic agents usually suffer from an \"always-on\" behavior, which inevitably cause damage to normal tissues during treatment. Meanwhile, most NIR-II imaging agents exhibit low fluorescence quantum yield, leading to insufficient imaging quality and thus compromising diagnostic and therapeutic efficacy. Herein, we designed a fluorescence resonance energy transfer (FRET) -controllable intelligent nanoplatform (CR@CyP) for high-resolution NIR-II imaging and activatable antitumor therapy. The nanoplatform was co-assembled from a cyanine-based ROS-cleavable copolymer photosensitizer (CyP), a NIR-II fluorescent probe (CL), and an immune adjuvant (R837). FRET efficiently quenched photodynamic activity to maintain a \"silent\" state in blood circulation, enhancing biosafety, while increasing CL fluorescence for high-quality NIR-II imaging. Under 808 nm laser irradiation, in situ generated ROS cleaved thioketal groups in the polymer backbone, disrupting FRET and restoring phototherapeutic activity to achieve synergistic photodynamic and photothermal therapy. Furthermore, the damage-associated molecular patterns (DAMPs) induced by apoptotic tumor cells, and the R837 could trigger immunogenic cell death (ICD), thereby activating systemic antitumor immune responses. This strategy of controllable FRET-activatable NIR-II imaging-guided phototherapy would provide a promising approach for improving antitumor efficacy.",
-   "abstract_source": "pubmed",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "设计CR@CyP纳米平台，通过可控FRET激活NIR-II成像与光疗，实现高分辨成像和协同抗肿瘤免疫治疗。",
-    "innovation": "构建ROS可裂解的FRET可控纳米平台，实现血液循环中静默、肿瘤部位激活的光疗；利用FRET增强NIR-II荧光量子产率，提高成像质量；联合光动力/光热治疗与免疫佐剂R837，触发免疫原性细胞死亡激活全身抗肿瘤免疫。",
-    "significance": "该策略解决了传统光疗剂“常开”导致正常组织损伤及NIR-II成像量子产率低的问题，显著提升诊疗精准度与生物安全性。可控激活的NIR-II成像引导光疗联合免疫治疗，为高效低毒的抗肿瘤治疗提供了新思路。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:13:44+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1016/j.biomaterials.2026.124593",
-   "title": "Transforming adoptive macrophages into living immune amplifiers with intracellular nanobatteries to potentiate tumor immunotherapy",
-   "authors": [
-    "Haijing Qu",
-    "Yuqing Pan",
-    "Qingping Wu",
-    "Jie Wu",
-    "Han Chen",
-    "Ning Wang",
-    "Wei Meng",
-    "Zejian Wang",
-    "Xiangdong Xue"
-   ],
-   "journal": "Biomaterials",
-   "tier": "C",
-   "publication_date": "2026-08-31",
-   "date_precision": "day",
-   "directions": [
-    "肿瘤治疗"
-   ],
-   "relevance_score": 9,
-   "url": "https://doi.org/10.1016/j.biomaterials.2026.124593",
-   "url_doi": "https://doi.org/10.1016/j.biomaterials.2026.124593",
-   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42696846/",
-   "abstract": "Adoptive macrophage therapy holds great promise for solid tumor immunotherapy, but is often limited by poor phenotypic persistence and an inability to remodel the broader immunosuppressive tumor microenvironment (TME). Here, we report a Charged Macrophage (ChAR-M), a nanobattery-powered living immune amplifier, that enables sustained macrophage activation and TME immune remodeling. ChAR-M is generated by installing the intracellular nanobattery composed entirely of a redox-responsive dimer of the Toll-like receptor 7/8 agonist (R848) into macrophages. The nanobattery continuously releases immunostimulatory signals intracellularly, maintaining durable M1-like macrophage polarization and preventing tumor-associated macrophages (TAMs) re-education. Beyond cell-autonomous activation, ChAR-M functions as a living immune amplifier that propagates antitumor signals to surrounding TAMs through sustained secretion of pro-inflammatory cytokines and bioactive extracellular vesicles. This paracrine amplification rewires macrophage communication networks and drives cascading remodeling of immunosuppressive TME. Consequently, ChAR-M converts immunosuppressive tumors into immune-activating niches characterized by enhanced T-cell infiltration, reduced regulatory T-cell accumulation, suppressed angiogenesis, and inhibited metastatic progression. In breast cancer and melanoma mice models, ChAR-M elicited potent antitumor responses and significantly inhibited tumor progression. This work establishes intracellular nanobatteries as a general strategy for programming living immune amplifiers and provides a non-genetic platform for durable remodeling of the tumor immune microenvironment.",
-   "abstract_source": "pubmed",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发细胞内纳米电池驱动巨噬细胞成为‘活免疫放大器’，实现持久抗肿瘤免疫重编程。",
-    "innovation": "首创完全由R848氧化还原二聚体构成的胞内纳米电池，持续释放免疫激动信号；将过继巨噬细胞改造为可旁分泌激活邻近TAM的活免疫放大器；实现无需基因编辑的持久M1极化与免疫微环境重塑。",
-    "significance": "该策略克服了过继巨噬细胞表型维持差及难以重塑免疫抑制微环境的瓶颈，为实体瘤免疫治疗提供了非基因编辑的通用平台。在乳腺癌和黑色素瘤模型中显著抑制肿瘤进展，并增强T细胞浸润、降低Treg积累，具有广阔的临床转化前景。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:13:44+00:00"
-   },
-   "source": "openalex"
-  },
-  {
    "doi": "10.1016/j.biomaterials.2026.124604",
    "title": "A self-initiating battery-like hydrogel for autonomous pH normalization and immune activation in postoperative tumor therapy",
    "authors": [
@@ -113856,6 +112252,38 @@
    "source": "crossref"
   },
   {
+   "doi": "10.1016/j.biomaterials.2026.124598",
+   "title": "Hybrid bacteriophage hydrogels deplete intratumoral bacteria to potentiate oncolytic immunotherapy",
+   "authors": [
+    "Bai Lv",
+    "Xichao Zhang",
+    "Tingting Liu",
+    "Weijie Wang",
+    "Ling Xu",
+    "Shenjie Zhong",
+    "Feng Jin",
+    "Yuehua Xu",
+    "Jie Cao",
+    "Gang Chen"
+   ],
+   "journal": "Biomaterials",
+   "tier": "C",
+   "publication_date": "2026-08-31",
+   "date_precision": "approx",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 9,
+   "url": "https://doi.org/10.1016/j.biomaterials.2026.124598",
+   "url_doi": "https://doi.org/10.1016/j.biomaterials.2026.124598",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42691543/",
+   "abstract": "Oncolytic viruses act as in situ cancer vaccines by inducing antigen release to boost antitumor immunity. Specific intratumoral bacteria exacerbate immunosuppression; however, their influence on oncolytic immunotherapy remains unknown. Here, we report a hybrid bacteriophage hydrogel composed of engineered oncolytic M13 phage (eM13) and Escherichia coli (E. coli) phage Tequatrovirus YZ2, which suppresses breast cancer progression and metastasis by boosting antitumor immunity through selective elimination of intratumoral E. coli. Particularly, YZ2 is conjugated with photosensitizer CyI to produce YZ2-CyI (YC), and the hydrogel is prepared by cross-linking YC and eM13 using pH-sensitive coordinating molecules through the formation of dynamic Schiff base bonds. Within the acidic tumor microenvironment, eM13 and YC are gradually released for targeted oncolysis and E. coli eradication, respectively. Intratumoral bacterial clearance enhances dendritic cell and CD8+ T cell activation, while suppressing immunosuppressive M2 macrophages, regulatory T cells, and myeloid-derived suppressor cells. In poorly immunogenic triple-negative breast cancer models, depleting intratumoral E. coli potentiates oncolytic therapy against tumor progression, recurrence, and metastasis. Notably, the bacteriophage formulation shows favorable safety without disrupting gut microbiota homeostasis. These results support its potential clinical application in microbiome-infiltrated tumors and ability to improve oncolytic immunotherapy outcomes.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
    "doi": "10.1016/j.ijpharm.2026.127359",
    "title": "Polysaccharide-functionalized metal-polyphenol network-coated porous microspheres for improving the treatment of probiotics in ulcerative colitis",
    "authors": [
@@ -113893,85 +112321,6 @@
     "significance": "该递送平台显著提高益生菌胃肠道存活率与结肠滞留时间，有效缓解结肠炎症并重塑菌群。为口服益生菌治疗溃疡性结肠炎提供了安全高效的新策略，具有临床转化潜力。",
     "model": "deepseek-v4-flash",
     "generated_at": "2026-09-09T22:14:02+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1016/j.jconrel.2026.115318",
-   "title": "Thermogelling lacrimal duct-applied therapeutic platform for dry eye syndrome",
-   "authors": [
-    "Yuan Fang",
-    "Jingjing Shen",
-    "Haibin Zhao",
-    "Xinying Lv",
-    "Pengxing Li",
-    "Yu Miao",
-    "Qiang Zhang",
-    "Zhuyu Hou",
-    "Siyu Shuai",
-    "Linfu Chen",
-    "Yang Yang",
-    "Qian Shi",
-    "Qian Chen"
-   ],
-   "journal": "Journal of Controlled Release",
-   "tier": "C",
-   "publication_date": "2026-08-29",
-   "date_precision": "day",
-   "directions": [
-    "药物递送系统",
-    "纳米药物"
-   ],
-   "relevance_score": 4,
-   "url": "https://doi.org/10.1016/j.jconrel.2026.115318",
-   "url_doi": "https://doi.org/10.1016/j.jconrel.2026.115318",
-   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42668069/",
-   "abstract": "Dry eye syndrome (DED), a multifactorial ocular surface disorder, presents significant treatment challenges in severe cases where conventional eye drops demonstrate limited efficacy. Current lacrimal occlusion strategies, while clinically valuable, are compromised by a device migration and sizing inaccuracies that undermine therapeutic reliability. To address these limitations, we engineered a innovative SwitchPlug hydrogel as a switchable punctal plug formed in situ from pre-assembled mPEG-PLGA nanoparticles under the morphological and thermal cues of the lacrimal canaliculus, which affords reversible punctal occlusion and broad-spectrum drug loading capacity. The SwitchPlug hydrogel exhibits rapid sol-gel transition at physiological canalicular temperature (~37 °C), forming stable occlusions that significantly prolong tear retention while permitting gentle, cooling-induced liquefaction for atraumatic removal, a critical safety advantage over current plugs. Beyond its mechanical occlusion, this smart hydrogel functions as a versatile drug reservoir capable of sustained release across diverse therapeutics, including hydrophobic small molecules (e.g., cyclosporine A), hydrophilic compounds (e.g., dequafosil sodium), and macromolecular proteins (e.g., human epidermal growth factor). In both mouse and rabbit DED models, cyclosporine A-loaded SwitchPlug hydrogel (CsA@SwitchPlug) demonstrated superior therapeutic efficacy compared to commercial formulations, effectively restoring tear secretion, suppressing corneal inflammation, reducing epithelial apoptosis, and accelerating tissue repair. Comprehensive biosafety evaluation confirmed excellent ocular and systemic biocompatibility. This integrated platform represents a paradigm shift in DED management by simultaneously addressing three critical clinical needs, including prolonged ocular retention, customizable drug delivery, and reversible mechanical occlusion, offering new possibilities for personalized and combinatorial therapy of DED.",
-   "abstract_source": "europepmc",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "开发可逆热致凝胶泪道塞，实现干眼症长效泪液保留、广谱药物缓释与安全移除的集成治疗平台。",
-    "innovation": "利用泪小管形态与温度触发mPEG-PLGA纳米粒原位组装，实现快速溶胶-凝胶转变和冷却可逆液化；兼具机械封堵与广谱药物储库功能，可负载疏水小分子、亲水化合物及大分子蛋白；CsA@SwitchPlug在动物模型中优于市售制剂，兼顾疗效与生物安全性。",
-    "significance": "该平台同时解决干眼症治疗中眼表滞留时间短、药物递送受限及泪点栓移位/尺寸不匹配等关键临床问题，实现可个性化组合治疗。其可逆移除特性提升安全性，有望为严重干眼症提供新疗法并拓展至多种眼表疾病的药物递送应用。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:14:20+00:00"
-   },
-   "source": "openalex"
-  },
-  {
-   "doi": "10.1016/j.jconrel.2026.115312",
-   "title": "A multifunctional Cerium–Rutin nanozyme for neuroprotection via coordinated modulation of oxidative stress and neuroinflammation in retinal detachment",
-   "authors": [
-    "Feiyu Jin",
-    "Weicheng Shen",
-    "Mingxin Ren",
-    "Yaohan Guo",
-    "Yuanye Yan",
-    "Ziyang Ye",
-    "Yuewei Peng",
-    "Yao Bochen",
-    "Kai Dong"
-   ],
-   "journal": "Journal of Controlled Release",
-   "tier": "C",
-   "publication_date": "2026-08-29",
-   "date_precision": "day",
-   "directions": [
-    "纳米药物"
-   ],
-   "relevance_score": 2,
-   "url": "https://doi.org/10.1016/j.jconrel.2026.115312",
-   "url_doi": "https://doi.org/10.1016/j.jconrel.2026.115312",
-   "url_pubmed": null,
-   "abstract": "Excessive oxidative stress and neuroinflammation caused by retinal detachment (RD) drive progressive photoreceptor degeneration, posing a major challenge to functional vision recovery even after successful anatomical reattachment. These limitations highlight the urgent need for alternative or adjunctive therapeutic strategies to protect photoreceptors. Here, smart supramolecular Cerium–Rutin nanoparticles (CRNPs) are developed for coordinated redox and immunomodulatory therapy in RD. CRNPs are constructed through the coordination assembly of cerium ions with the natural flavonoid Rutin, integrating the reversible Ce 3+ /Ce 4+ redox-switching capacity with the intrinsic anti-inflammatory activity of Rutin. This supramolecular nanozyme platform enables dynamic regulation of oxidative and inflammatory homeostasis within the injured retina. In vitro, CRNPs protect microglial and photoreceptor cells by scavenging reactive oxygen species (ROS) and suppressing inflammatory activation, demonstrating both anti-inflammatory and cytoprotective effects. In vivo, CRNPs effectively preserve photoreceptor morphology, protect outer nuclear layer integrity, enhance retinal electrophysiological responses and vision function in an RD model. Mechanistically, CRNPs first mitigate oxidative stress, which in turn suppresses activation of the NLRP3/ASC/caspase-1 signaling pathway, thereby reducing pro-inflammatory microglial activation and limiting the release of inflammatory mediators. Collectively, this study establishes a redox-active nanozyme platform capable of restoring retinal homeostasis and mitigating neuroinflammation, providing a promising nanotherapeutic approach for the treatment of RD and other oxidative stress–associated neurodegenerative diseases.",
-   "abstract_source": "openalex",
-   "summary_status": "done",
-   "summary": {
-    "one_liner": "构建铈-芦丁配位纳米酶，协同清除活性氧与抑制神经炎症，在视网膜脱离模型中保护感光细胞并恢复视觉功能。",
-    "innovation": "首次将铈离子与天然黄酮芦丁自组装成超分子纳米酶，兼具铈的氧化还原催化与芦丁抗炎活性；通过先抗氧化后抑制NLRP3/ASC/caspase-1通路实现级联免疫调节；无需外源药物即可动态调控视网膜氧化与炎症稳态。",
-    "significance": "该纳米酶为视网膜脱离提供了一种无药物递送的替代性治疗策略，同时可推广至其他氧化应激相关神经退行性疾病，具有临床转化潜力；其配位组装设计为开发多功能金属-天然产物纳米药物提供了新思路。",
-    "model": "deepseek-v4-flash",
-    "generated_at": "2026-09-09T22:14:20+00:00"
    },
    "source": "openalex"
   },

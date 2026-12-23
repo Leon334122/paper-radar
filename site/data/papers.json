@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T03:23:15+00:00",
- "count": 3137,
+ "updated_at": "2026-12-23T02:19:56+00:00",
+ "count": 3173,
  "note": "本文件由 pipeline build 自动生成，请勿手工编辑。",
  "papers": [
   {
@@ -39,6 +39,549 @@
    "summary_status": "pending",
    "summary": null,
    "source": "crossref"
+  },
+  {
+   "doi": "10.1016/j.nantod.2026.103271",
+   "title": "Disrupting aerobic glycolysis with PFK15/GOx-loaded mesoporous silica nanoparticles to trigger AKT/XRCC1-dependent DNA repair collapse for triple negative breast cancer",
+   "authors": [
+    "Junlin Xie",
+    "Mengxiong Tang",
+    "Guojia Tian",
+    "Xiaoyan Wang",
+    "Buqing Sai",
+    "Long Liu",
+    "Yuechun Zhu",
+    "Haoming Liu"
+   ],
+   "journal": "Nano Today",
+   "tier": "C",
+   "publication_date": "2026-12-22",
+   "date_precision": "approx",
+   "directions": [
+    "纳米药物",
+    "肿瘤治疗"
+   ],
+   "relevance_score": 9,
+   "url": "https://doi.org/10.1016/j.nantod.2026.103271",
+   "url_doi": "https://doi.org/10.1016/j.nantod.2026.103271",
+   "url_pubmed": null,
+   "abstract": null,
+   "abstract_source": null,
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1038/s41467-026-79975-8",
+   "title": "The REFLEX system enables in vivo identification of perivascular angiogenic monocytes/macrophages in the heart",
+   "authors": [
+    "Tatsuyuki Sato",
+    "Takayuki Isagawa",
+    "Toshinaru Kawakami",
+    "Sosuke Hosokawa",
+    "Masamichi T. Ito",
+    "Satoshi Kodera",
+    "Daigo Sawaki",
+    "Shigeru Sato",
+    "Yu Nakagama",
+    "Kazutoshi Ono",
+    "Ariunbold Chuluun-Erdene",
+    "Thuc Toan Pham",
+    "Ryohei Tanaka",
+    "Atsumasa Kurozumi",
+    "Hiroaki Semba",
+    "Masaki Wake",
+    "Shun Minatsuki",
+    "Yasutomi Higashikuni",
+    "Norio Suzuki",
+    "Masataka Asagiri"
+   ],
+   "journal": "Nature Communications",
+   "tier": "A",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "细胞搭便车"
+   ],
+   "relevance_score": 4,
+   "url": "https://doi.org/10.1038/s41467-026-79975-8",
+   "url_doi": "https://doi.org/10.1038/s41467-026-79975-8",
+   "url_pubmed": null,
+   "abstract": "Direct identification of physically interacting cells in vivo remains challenging because conventional interactome analyses infer signaling partners from transcriptomes without revealing direct cellular contacts. In pressure-overload-induced cardiac remodeling, VEGF-A is essential for the maintenance of vascular integrity and cardiac function. However, the cellular sources and mechanisms of its delivery to endothelial cells remain unclear. Here, we developed a genetically encoded platform combining REFLEX mice with HUNTERuni-seq to identify and transcriptionally profile cells physically interacting with vascular endothelial cells. This approach identified Vegfa -positive monocytes/macrophages, which we named perivascular angiogenic monocytes/macrophages (PVAMs). Despite their small contribution to cardiac VEGF-A, loss of PVAM-derived VEGF-A impaired angiogenesis and systolic function during pressure overload. Direct contact between PVAMs and endothelial cells was critical for VEGF-A delivery to the latter. Conventional interactome analysis predicted that cardiomyocytes were the dominant sources of VEGF-A, but cardiomyocyte Vegfa deletion did not affect capillary density or systolic function in a model of heart failure. These results suggest that VEGF-A signaling relies not simply on free diffusion but on cellular proximity and physical contact between PVAMs and endothelial cells. REFLEX and HUNTERuni-seq provide a versatile platform for uncovering biologically critical cell-to-cell interactions and gaining insight into intercellular communication in pathological contexts.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1038/s41467-026-80589-3",
+   "title": "Versatile mammalian genome editing with an engineered TnpB system for in vivo therapeutic rescue and multiplex gene-edited pigs",
+   "authors": [
+    "Zhiyong He",
+    "Jingyou Tan",
+    "Zhao Ma",
+    "Yongyue Wang",
+    "Pan Li",
+    "Honglin Huang",
+    "Zhaoyu Zhang",
+    "Yuyang Xie",
+    "Shenjiong Feng",
+    "Weijun Sun",
+    "Fei Gao",
+    "Li Chen",
+    "Sen Wu",
+    "Xuguang Du"
+   ],
+   "journal": "Nature Communications",
+   "tier": "A",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "基因治疗"
+   ],
+   "relevance_score": 6,
+   "url": "https://doi.org/10.1038/s41467-026-80589-3",
+   "url_doi": "https://doi.org/10.1038/s41467-026-80589-3",
+   "url_pubmed": null,
+   "abstract": "The delivery limitations of CRISPR-Cas systems, primarily due to their large size, call for compact genome editors with high efficiency and fidelity. Here, we combine an engineered TnpB with optimized reRNA to construct the HypaTnpB-reRNA* system, which exhibits substantially enhanced editing activity in mammalian cells. We further develop it into miniature base editors capable of precise adenine and cytosine conversion by fusing engineered TadA-derived deaminases. Leveraging its small size for single-AAV delivery, we rescue a lethal mouse model of hereditary tyrosinemia via Hpd disruption in the liver. Moreover, by coupling this system with somatic cell nuclear transfer, we efficiently generate pigs with homozygous knockout of three genes (CD163, GGTA1 , MSTN ), with whole-genome sequencing confirming high specificity. Collectively, the HypaTnpB-reRNA* system establishes a versatile, miniature platform that addresses critical delivery bottlenecks while preserving high on-target specificity, demonstrating immediate potential for in vivo gene therapy and the creation of multiplex gene-edited large animals.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1038/s41467-026-80259-4",
+   "title": "Genetic contributions to differences in prostate cancer risk between Black and White participants in the Multiethnic Cohort",
+   "authors": [
+    "Christopher A. Haiman",
+    "David Daniel Bogumil",
+    "Anqi Wang",
+    "Robert J. Klein",
+    "Hans G. Lilja",
+    "Lynne Ross Wilkens",
+    "Loïc Le Marchand",
+    "Andrew Julian Vickers",
+    "David V. Conti"
+   ],
+   "journal": "Nature Communications",
+   "tier": "A",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 4,
+   "url": "https://doi.org/10.1038/s41467-026-80259-4",
+   "url_doi": "https://doi.org/10.1038/s41467-026-80259-4",
+   "url_pubmed": null,
+   "abstract": "Germline variation is a major determinant of prostate cancer (PCa) risk and is hypothesized to contribute to Black-white differences in PCa incidence. In a prospective analysis in the Multiethnic Cohort ( n = 9556), Black men had a higher median genetic risk score (GRS) comprised of 451 variants (398 vs 385). Adjusting for the GRS decreased Black-white RR estimates from 1.83 to 0.92 for incidence, and from 2.37 to 1.16 for mortality. In a multivariable model, the GRS explained a greater proportion of the variation in incidence (17.3% vs <0.1%) and mortality (15.6% vs 0.2%) than race. Genetic variation therefore explains Black-white differences in PCa incidence and the majority of Black-white differences in mortality, although remaining mortality differences unexplained by genetics suggest disparities in care. These findings support using genetic information rather than race in cancer early detection guidelines. Disparities research should focus on factors affecting survival following PCa diagnosis.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1038/s41467-026-80210-7",
+   "title": "Site-selective nanoparticle retrieval through laser-induced localized thermal expansion of elastomer stamps",
+   "authors": [
+    "Hyunkoo Lee",
+    "Youngchan Kim",
+    "Minseok Kang",
+    "Mishfaqur Rahman",
+    "Taekwon Kim",
+    "Seunghee Lee",
+    "Jihoon Jeong",
+    "Won Chul Lee",
+    "Youngduk Suh",
+    "Jinwook Jung",
+    "Jeong-Gil Kim",
+    "Joonmyung Choi",
+    "Sukjoon Hong"
+   ],
+   "journal": "Nature Communications",
+   "tier": "A",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 5,
+   "url": "https://doi.org/10.1038/s41467-026-80210-7",
+   "url_doi": "https://doi.org/10.1038/s41467-026-80210-7",
+   "url_pubmed": null,
+   "abstract": "Nanoscale retrieval of individual particles enables diverse applications including single-particle compositional analysis and the cleaning of contamination-sensitive substrates such as extreme ultraviolet (EUV) photomasks, yet existing methods lack the adaptability to address diverse particle materials while preserving delicate surface features. Here, we introduce an adaptive elastomer stamping approach for selective nanoparticle retrieval, in which two independent interventions—oxygen plasma treatment of the stamp surface and laser-induced localized thermal expansion at the contact interface—can be applied selectively. Plasma-induced hydroxylation enhances stamp-particle adhesion for sub-50 nm metal nanoparticles through increased dipole interactions at the hydroxylated surfaces, with residue-free outcomes confirmed by comprehensive surface analyses. For chemically inert particles where plasma treatment offers limited improvement, laser-induced thermal expansion of the elastomer stamp recovers transfer efficiency through localized conformal contact, with finite-element analysis showing a substantial reduction in peak stress at trench sidewalls compared to mechanical compression. Molecular dynamics simulations of idealized particle–elastomer interfaces provide an atomistic interpretation of the contrasting activation responses through material-dependent interfacial deformation and delamination behavior. Beyond EUV photomask cleaning, the method addresses a broader need for adaptive control over nanoparticles on solid surfaces, with implications for diverse nanoscale processing and analytical applications.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1038/s41467-026-80381-3",
+   "title": "Oral silk protein-adjuvanted nanovaccines activate mucosal immunity to coordinate systemic antitumour responses in colon cancer",
+   "authors": [
+    "Haiting Xu",
+    "Menghang Zu",
+    "Yingui Cao",
+    "Ya Ma",
+    "Kun Yang",
+    "Bozhao Li",
+    "Qiang Gao",
+    "Qiang Yang",
+    "J. L. Zhang",
+    "Xiaoxiao Shi",
+    "Kai Han",
+    "Liangpeng Ge",
+    "Mohammad‐Ali Shahbazi",
+    "Xun Sun",
+    "Rui Luís Reis",
+    "Subhas Chandra Kundu",
+    "Guangjun Nie",
+    "Bo Xiao"
+   ],
+   "journal": "Nature Communications",
+   "tier": "A",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物",
+    "肿瘤治疗"
+   ],
+   "relevance_score": 11,
+   "url": "https://doi.org/10.1038/s41467-026-80381-3",
+   "url_doi": "https://doi.org/10.1038/s41467-026-80381-3",
+   "url_pubmed": null,
+   "abstract": "Colon cancer (CC) arises at the intestinal mucosa, yet current vaccines predominantly elicit systemic rather than mucosal immunity. Oral vaccines can harness the extensive gut-associated lymphoid tissues to elicit mucosal immunity. However, oral adjuvants that simultaneously orchestrate mucosal and systemic immune responses remain lacking. Here we develop a naturally derived particulate adjuvant, the silk fibroin/sericin (SF/SS) complex, which activates both mucosal and systemic immunity. When incorporated into dendritic cell (DC)-targeting mulberry lipid nanoparticles that facilitate intestinal lymphatic transport after oral administration, SF/SS complexes activate DC innate immunity through TLR2 via MAPK and NF-κB pathways, promoting antigen-specific immune responses. Co-administration with tumour antigens promotes IgA⁺ plasma-cell homing to the colon and secretory IgA (sIgA) production. sIgA further binds gut microbiota, modulates bacterial compositions and metabolites, and enhances systemic antitumour surveillance, suppressing primary tumours and distant metastases. This oral vaccine provides a strategy for coordinated mucosal and systemic immunity against CC.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1038/s41467-026-81310-0",
+   "title": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury",
+   "authors": [
+    "Xiaoping Zhang",
+    "Hongying Wang",
+    "Danyang Chen",
+    "Minzan Zuo",
+    "Qingwen Zhang",
+    "Ruibing Wang"
+   ],
+   "journal": "Nature Communications",
+   "tier": "A",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 5,
+   "url": "https://doi.org/10.1038/s41467-026-81310-0",
+   "url_doi": "https://doi.org/10.1038/s41467-026-81310-0",
+   "url_pubmed": null,
+   "abstract": "Myocardial ischemia-reperfusion (I/R) injury remains a major therapeutic challenge due to insufficient cardiac targeting and poor intracellular delivery. Here, we develop supramolecularly engineered, intracellularly gelated macrophage-nanoparticle (GM-NPs) conjugates for targeted miR499 delivery. Guanidinium-CB[7] host-guest interactions anchor poly(disulfide) nanoparticles to gelated macrophages while preserving surface receptors involved in inflammatory homing. Intracellular gelation renders macrophages non-proliferative and immunologically quiescent while retaining nanoparticle-carrying capacity and migration toward injured myocardium. In the myocardial microenvironment of I/R, elevated ROS trigger PDS/miR499 nanoparticles release from macrophage surface, followed by disulfide exchange-mediated cytosolic delivery that bypasses endosomal sequestration. Meanwhile, gelated macrophages sequester pro-inflammatory mediators to modulate the local immune microenvironment. In a murine I/R model, GM-NPs conjugates suppress calcineurin-dependent mitochondrial fission, reduce cardiomyocyte apoptosis, and improve cardiac function. Together, our findings establish GM-NPs conjugates as a versatile cell-based therapeutic paradigm that integrates targeted RNA delivery with microenvironmental immunomodulation for treating ischemic diseases.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1038/s41467-026-79391-y",
+   "title": "Size and ligand–engineered synthesis unlocks bright infrared luminescence in Yb/Er co-doped perovskite nanocrystals",
+   "authors": [
+    "Yao Jing",
+    "Mei Zheng",
+    "Wei Bo Ng",
+    "Andre K. Y. Low",
+    "Yue Wang",
+    "Pengyu Zhou",
+    "Kedar Hippalgaonkar",
+    "Yun Liu",
+    "Tze Chien Sum",
+    "Subodh G. Mhaisalkar",
+    "Annalisa Bruno"
+   ],
+   "journal": "Nature Communications",
+   "tier": "A",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 4,
+   "url": "https://doi.org/10.1038/s41467-026-79391-y",
+   "url_doi": "https://doi.org/10.1038/s41467-026-79391-y",
+   "url_pubmed": null,
+   "abstract": "Ytterbium/erbium-doped perovskite nanocrystals are promising infrared emitters for optical communications, but inefficient dopant incorporation and surface quenching limit their performance. Here we reveal how nanocrystal growth and ligand chemistry jointly govern lanthanide incorporation and emission. Accelerated crystal growth produces larger nanocrystals with enhanced dopant incorporation and reduced surface quenching, while density functional theory identifies ligand geometries enabling strong surface binding. Combining these principles through an in-situ ligand-exchange strategy and Bayesian optimization yields a photoluminescence quantum yield of 48 ± 1% at the 1.54 μm telecommunications wavelength, the highest reported for colloidal perovskite nanocrystals. Spectroscopic measurements and theoretical calculations further reveal enhanced Yb→Er energy transfer and energetically favorable dopant configurations around lead vacancies. The resulting nanocrystals exhibit robust colloidal, photochemical and thermal stability. These findings establish coupled size and surface-chemistry design principles for efficient lanthanide incorporation and infrared emission in perovskite nanocrystals.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1073/pnas.2631477123",
+   "title": "The self-assembling brain: Emergent routing and its open challenges",
+   "authors": [
+    "Dongsung Huh"
+   ],
+   "journal": "Proceedings of the National Academy of Sciences",
+   "tier": "B",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "自组装多肽"
+   ],
+   "relevance_score": 4,
+   "url": "https://doi.org/10.1073/pnas.2631477123",
+   "url_doi": "https://doi.org/10.1073/pnas.2631477123",
+   "url_pubmed": null,
+   "abstract": "Biologically inspired alternatives to backpropagation, such as feedback alignment, relax the requirement for exact synaptic weight symmetry but still presuppose a fixed, pre-wired correspondence between forward and feedback pathways, an impasse Liao et al. (PNAS, 2026) term \"architectural circularity.\" This commentary examines their Self-Assembling Motif (SAM), which reframes credit assignment as a self-organizing process driven by local synaptic rules. By linking ascending inference and descending feedback streams through initially random cross-stream connections, SAM supports local bridge alignment and emergent pathway alignment during stable training without fixed neuron-to-neuron pairing. Its resulting learning dynamics also exhibit adaptive preconditioning. The commentary highlights the algorithmic, biophysical, and temporal challenges that define the next research frontier: loss of neuron-specific nonlinear gating under straight-through approximation, compounding routing errors in deeper hierarchies, low-dimensional routing bottlenecks, the cortical implementation of non-driving modulatory connections, and the shift from alternating inference-update phases to continuous sensory processing.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1073/pnas.2616895123",
+   "title": "Aviation’s stratospheric SO 2 and aerosol signature revealed by a decade of in situ measurements",
+   "authors": [
+    "Andrew W. Rollins",
+    "Adam T. Ahern",
+    "Charles A. Brock",
+    "Zachary C. J. Decker",
+    "Sebastian David Eastham",
+    "Colin W. Gurganus",
+    "Agnieszka Kupc",
+    "Ming Lyu",
+    "Gordon A. Novak",
+    "Pamela S. Rickly",
+    "Joshua P. Schwarz",
+    "Troy Thornberry",
+    "Eleanor M. Waxman",
+    "Christina J. Williamson"
+   ],
+   "journal": "Proceedings of the National Academy of Sciences",
+   "tier": "B",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "肺部靶向"
+   ],
+   "relevance_score": 4,
+   "url": "https://doi.org/10.1073/pnas.2616895123",
+   "url_doi": "https://doi.org/10.1073/pnas.2616895123",
+   "url_pubmed": null,
+   "abstract": "Using aircraft-based measurements spanning 10 y and a wide geographical region, we have mapped the vertical and latitudinal extent of civil aviation’s sulfur dioxide (SO 2) and aerosol impact on the upper troposphere and lower stratosphere (UT/LS). Our analysis shows that SO 2 is a key and persistent signature of aviation emissions in the northern LS which generate a roughly fivefold enhancement in stratospheric SO 2. While little is known about sulfur emissions from global aircraft operations due to a lack of current data on fuel sulfur, our observations show that atmospheric perturbations due to the current fleet include ubiquitous and dramatic increases in SO 2 and changes in aerosol number and size distributions throughout the northern LS. Direct emissions of particles in jet exhaust are unlikely to explain the observed aerosol concentrations, and instead new particle formation from diluted trace gas emissions from aviation in the stratosphere likely contributes to increased numbers of nucleation and accumulation mode particles. This has important consequences for the understanding of the aerosol optical depth of the stratosphere in its current state, and additionally under stratospheric aerosol injection (SAI) climate intervention scenarios. The dispersal of SO 2 into the LS using aircraft is frequently discussed as a potential SAI method, and the current fleet is affecting the northern LS in a manner that may be comparable to an early SAI scenario. This region of the atmosphere could be targeted for future measurements to refine understanding of chemical and microphysical processes controlling how SO 2 -SAI might impact the climate and stratospheric chemistry.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1021/acsnano.6c15377",
+   "title": "Bidirectional Hydrogen Bond-Anchored Molecular Mirror for Early Screening and Staging of Renal Cancer",
+   "authors": [
+    "Weixiong Li",
+    "Bo Liu",
+    "杨尚凌",
+    "Yong Liu",
+    "Xiangsheng Chen",
+    "Haohua Zeng",
+    "莫日华",
+    "Qiang Zhou",
+    "Bei Li",
+    "Siyuan Wang",
+    "Zhaoxi Wang",
+    "Yuanjie Su"
+   ],
+   "journal": "ACS Nano",
+   "tier": "C",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 4,
+   "url": "https://doi.org/10.1021/acsnano.6c15377",
+   "url_doi": "https://doi.org/10.1021/acsnano.6c15377",
+   "url_pubmed": null,
+   "abstract": "Respiratory biomarkers provide abundant physiological and pathological information for early disease screening. Breathing behavior offers a continuous and sustainable energy source to power the detection of exhaled biomarkers. Nevertheless, existing active exhaled biomarker sensors (EBS) still exhibit significant deficiencies in the low coupling efficiency between target molecule perception and signal transduction. Herein, we developed a bidirectional hydrogen bond-anchored molecular mirror (BHAM) textile for autonomously detecting exhaled ammonia levels and respiratory dynamics. The polydopamine (PDA)-amino-based hydrogen bonds inwardly lock and stabilize the all-trans conformation of the polyvinylidene fluoride (PVDF) transducer core, while the PDA-hydroxyl-based hydrogen bonds outwardly facilitate π-π conjugation of the polyaniline (PANI) sensing shell. The construction of BHAM allows delocalized π-electrons of PANI to in situ shield the aligned dipole moment (-CH2-CF2-) within PVDF, simultaneously promoting the gas receptor function (123%), piezoelectric transducing ability (170%), and active gas-sensing responsivity (2300%). Integrated with a machine learning model, the system discriminates subjects with a renal mass from healthy volunteers under leave-one-subject-out validation, while malignant-versus-benign discrimination and tumor-stage classification were not supported at the present sample size. This work establishes a paradigm for the rational design and molecular engineering of multifunctional bioelectronics in point-of-care diagnostics.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1021/acsnano.6c12370",
+   "title": "Understanding Colloidal Stability and Protein Corona Formation of Poly(glycerol)- and Poly(ethylene glycol)-Coated Nanodiamonds through Combined Experimental and Computational Studies",
+   "authors": [
+    "Jie Yu",
+    "Edoardo Donadoni",
+    "Paulo Siani",
+    "Giulia Frigerio",
+    "Cristiana Di Valentin",
+    "Naoki Komatsu"
+   ],
+   "journal": "ACS Nano",
+   "tier": "C",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 2,
+   "url": "https://doi.org/10.1021/acsnano.6c12370",
+   "url_doi": "https://doi.org/10.1021/acsnano.6c12370",
+   "url_pubmed": null,
+   "abstract": "Hydrophilic polymer coatings on nanoparticles (NPs) critically improve their biological performance by enhancing colloidal stability while suppressing protein adsorption. Linear poly(ethylene glycol) (PEG) has long served as the benchmark, whereas hyperbranched poly(glycerol) (PG) has recently emerged as a promising alternative, especially for coating various inorganic NPs. Herein, we systematically compare PEG and PG coatings on detonation nanodiamonds (NDs) at various densities to elucidate their colloidal stability and protein-antifouling capability by combining experiments and simulations. In experiments, NDs were coated with PEG (ND-PEG) at 5 and 10 wt %, which are the upper limit in this study, and with PG (ND-PG) at 10, 30, and 70 wt %. Among them, NDs coated with 70% PG exhibited superior colloidal stability and protein-antifouling capability under physiological conditions. To gain insights at a molecular level, we constructed computational models of ND-PEG and ND-PG by incorporating PG structural parameters derived experimentally from quantitative distortionless enhancement by polarization transfer 13C NMR analysis we established recently. These models were subjected to all-atom molecular dynamics simulations to find linear correlations of the densities of hydrogen-bonded and non-hydrogen-bonded water molecules (ρH and ρnon-H) with that of the monomer unit (ρunit) in the polymer layer. The indices of ρH/ρunit and ρnon-H/ρunit, designated as PHI and PSI (polymer hydration and space indices), are proposed as descriptors of the colloidal and antifouling behaviors of NPs coated with hydrophilic polymers. While PHI is intrinsic to the polymer identity, ρH, ρnon-H, and PSI are found to correlate with the experimentally determined protein corona amounts in ND-PGs.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1186/s12951-026-05414-x",
+   "title": "In vivo generation of CAR-engineered immune cells for the treatment of autoimmune diseases",
+   "authors": [
+    "Jiayue Wang",
+    "Jie Xiao",
+    "Hao Wang",
+    "Wanying Lin",
+    "Shuyin Pang",
+    "Lanxin Zhou",
+    "Yi Zhang",
+    "Yan Lin",
+    "Sheng Gao",
+    "Haixia Li",
+    "Ying Gong"
+   ],
+   "journal": "Journal of Nanobiotechnology",
+   "tier": "C",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物",
+    "细胞疗法"
+   ],
+   "relevance_score": 9,
+   "url": "https://doi.org/10.1186/s12951-026-05414-x",
+   "url_doi": "https://doi.org/10.1186/s12951-026-05414-x",
+   "url_pubmed": null,
+   "abstract": "Chimeric antigen receptor (CAR) cell therapy is reshaping the treatment of autoimmune diseases by shifting the goal from long-term immunosuppression toward deep depletion of pathogenic immune cells and potentially, sustained disease control after immune reconstitution. Although ex vivo CD19 CAR-T cells have shown drug-free remission during reported follow-up in selected patients with refractory autoimmune diseases, individualized manufacturing, conditioning-related toxicity, and limited access constrain broader use. In vivo CAR engineering instead administers targeted genetic delivery agents to generate CAR-expressing cells within the patient. Targeted integrating lentiviral vectors and RNA-lipid nanoparticles provide different expression kinetics and opportunities for exposure control. This review summarizes delivery platforms, effector cell types, translational evidence, and clinical development challenges, including CAR-T, CAR-NK, CAR-macrophage, CAR-Treg, and regulatory Tfh approaches. We further stratify current evidence from direct human in vivo proof-of-concept to preclinical and mechanistic studies. Clinical translation will depend on balancing depletion depth, expression control, inflammatory toxicity, and long-term safety, while future development will emphasize precise cell-subset engineering, programmable expression, and antigen-specific tolerance restoration.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1186/s12951-026-05346-6",
+   "title": "Engineering micro/nanorobots for pulmonary drug delivery",
+   "authors": [
+    "Yuan Yang",
+    "Zongge Jia",
+    "Yong Kang",
+    "Min Ge",
+    "Changxin Wu"
+   ],
+   "journal": "Journal of Nanobiotechnology",
+   "tier": "C",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "药物递送系统",
+    "肺部靶向"
+   ],
+   "relevance_score": 12,
+   "url": "https://doi.org/10.1186/s12951-026-05346-6",
+   "url_doi": "https://doi.org/10.1186/s12951-026-05346-6",
+   "url_pubmed": null,
+   "abstract": "The treatment of lung diseases faces several challenges, including low drug delivery efficiency, difficulties in accurately targeting lesions, and systemic toxicity. As emerging intelligent drug delivery platforms, micro/nanorobots offer promising solutions for precise pulmonary drug delivery. Compared with traditional carriers that rely on passive diffusion, micro/nanorobots can generate autonomous propulsion forces, overcome pulmonary mucus barrier and mucociliary clearance, improving the efficiency of drug deposition in deep lung alveoli and remote lesion areas. This review summarizes recent advances in engineered micro/nanorobot-based drug delivery systems. First, we highlight the unique advantages of micro/nanorobots for pulmonary drug delivery. Then, we focus on the main approaches of pulmonary drug delivery, as well as micro/nanorobot design and propulsion technologies. In particular, we introduce applications of micro/nanorobots in the treatment of various lung diseases. Finally, we discuss the future development of micro/nanorobot-based pulmonary drug delivery.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/smll.77005",
+   "title": "Efficient Surface and Bulk Defect Passivation Using a Mixed Ligand Exchange in NaBiS 2 Nanocrystal Solar Cells",
+   "authors": [
+    "Fiona Treber",
+    "Rahul Mahavir Varma",
+    "Sara Baserga",
+    "Trupthi Devaiah Chonamada",
+    "Håkan Rensmo",
+    "Erik Johansson"
+   ],
+   "journal": "Small",
+   "tier": "C",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 4,
+   "url": "https://doi.org/10.1002/smll.77005",
+   "url_doi": "https://doi.org/10.1002/smll.77005",
+   "url_pubmed": null,
+   "abstract": "Due to their strong absorption and stability, NaBiS 2 nanocrystals have been identified as promising candidates for photovoltaic applications. However, successful device implementation has so far proven to be challenging. Herein, a study is presented, where mixed AgI-/KI-based ligand treatment is explored to gain a deeper understanding about how these different passivation agents affect the material properties, and consequently the device functionality. Therefore, five different samples, exposed to varying concentrations and ratios of the aforementioned metal halides, ranging from equimolar to KI-rich solutions, are tested, and their performance as solar cell absorbers is analyzed and compared. For fabrication, ambient air-based synthesis and processing are utilized. Furthermore, results from in-depth photoelectron spectroscopy studies with three different x-ray energies are discussed to showcase changes in the chemical and electronic structure induced by the different passivation treatments. The findings highlight that due to the nanocrystals favoring a sodium-deficient stoichiometry after synthesis, incorporation of the cationic passivation component is needed and can be achieved throughout the particle. However, its suitability for the material system and chosen application is crucial. In this case, nanocrystals treated with equimolar AgI/KI solutions are shown to result in solar cells with improved device characteristics and short-term operational stability.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1021/acs.nanolett.6c04920",
+   "title": "Macroscopic Surface Plasmonic Fields on ∼5 nm Au Nanoparticle Monolayer Superlattices Enabled by Electronic Coupling and a Visible-Range Epsilon-Near-Zero Response",
+   "authors": [
+    "Haochuan Feng",
+    "Wuwen Yan",
+    "Quan Shui",
+    "Xiuqi Shi",
+    "Shirui Weng",
+    "Liangbao Yang"
+   ],
+   "journal": "Nano Letters",
+   "tier": "C",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 5,
+   "url": "https://doi.org/10.1021/acs.nanolett.6c04920",
+   "url_doi": "https://doi.org/10.1021/acs.nanolett.6c04920",
+   "url_pubmed": null,
+   "abstract": "Intense local plasmonic fields in noble-metal nanostructures underpin surface-enhanced Raman scattering (SERS), plasmonic catalysis, and nonlinear optics. However, such hotspots occupy only a tiny fraction of the surface, and large-area surface plasmonic fields remain difficult to realize. Here, we construct macroscopic surface plasmonic-field enhancement using a monolayer superlattice of ultrasmall (∼5 nm) gold nanoparticles with an estimated subnanometer interparticle spacing (∼0.8 nm). Scattering-type scanning near-field optical microscopy and electron energy-loss spectroscopy reveal a spatially extended and relatively uniform plasmonic response, and SERS measurements show strong, spatially reproducible signals from probe molecules adsorbed on the superlattice surface. Electronic-structure and transport measurements support enhanced electronic coupling across the subnanometer interparticle gaps. This collective electronic behavior is correlated with an epsilon-near-zero optical response in the visible range, which contributes to the high-coverage and spatially uniform enhancement observed experimentally. The strategy offers a route to uniform plasmonic enhancement for spectroscopy, sensing, and catalysis.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1021/acs.nanolett.6c03533",
+   "title": "Experimental Investigation of Surface Passivation Chemistries for Nanotweezers",
+   "authors": [
+    "Maxwell T. Ugwu",
+    "Kewei Li",
+    "Abayomi Opadele",
+    "Theodore Anyika",
+    "Justus Chukwunonso Ndukaife"
+   ],
+   "journal": "Nano Letters",
+   "tier": "C",
+   "publication_date": "2026-12-21",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 2,
+   "url": "https://doi.org/10.1021/acs.nanolett.6c03533",
+   "url_doi": "https://doi.org/10.1021/acs.nanolett.6c03533",
+   "url_pubmed": null,
+   "abstract": "Nanotweezers are actively investigated as powerful means to trap and characterize nanoparticles with profound biological and environmental importance. To ensure that these particles can be reversibly trapped and released, a surface passivation is essential. To reduce surface fouling, we investigated the antifouling properties of poly(sodium styrenesulfate) (PSS) synthesized using the atom transfer radical polymerization (ATRP) technique on our previously reported gold-based interferometric electrohydrodynamic tweezer (IET) device. Fluorescence and interferometric scattering (ISCAT) imaging were used to record the trapping performance and assess the nanotweezer antifouling properties. The results show that PSS outperforms unpassivated and 11-mercaptoundecanoic acid (MUA)-treated surfaces against polystyrene nanoparticle, while exhibiting comparable antifouling performance to zwitterionic poly(methacryloyloxyethyl phosphorylcholine) (PMPC) in preventing extracellular vesicle adhesion. With the appropriate initiator selection, ATRP offers a versatile applicable strategy for passivating diverse nanotweezer substrates.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
   },
   {
    "doi": "10.1038/s41467-026-80808-x",
@@ -399,6 +942,324 @@
    "url_doi": "https://doi.org/10.1002/smll.77221",
    "url_pubmed": null,
    "abstract": "Peptide-based supramolecular materials have attracted significant attention owing to their structural diversity, biocompatibility, and tunable functional properties. Among the various factors governing peptide self-assembly, structural flexibility and molecular chirality play a crucial role in determining supramolecular organization and morphology. Here, we investigated the self-assembling behaviour of several naphthalimide (NMI)-conjugated dipeptides [NMI-Xaa-LPhe-OMe], containing either an achiral flexible amino acid (glycine, β-alanine, and γ-aminobutyric acid) or a chiral alanine residue at the first amino acid position. The self-assembly studies were performed in dichloromethane-methylcyclohexane (DCM-MCH) mixed-solvent system to investigate the interplay between the structural flexibility and molecular chirality on supramolecular organization. The achiral amino acid-containing dipeptides readily formed supramolecular gels, whereas the alanine-containing analogues failed to gelify. Circular dichroism (CD) studies revealed pronounced supramolecular chirality for dipeptides where an achiral amino acid present in the first position. Crystallographic analysis suggested that the methyl side chain of alanine introduced conformational rigidity and forced it to adopt different supramolecular arrangements than achiral amino acid-based derivatives. FE-SEM analysis showed a changeover from fibrillar to spherical morphology on replacement of achiral amino acid by the chiral one in the dipeptide. Overall, this work demonstrates that molecular rigidity exerts a stronger influence than additional chirality in directing the self-assembly process, morphology, and chiroptical properties of the dipeptides.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/advs.79383",
+   "title": "Hypobaric Hypoxia Suppresses Tumor Growth Associated With Tricarboxylic Acid Cycle Remodeling and HIF‐1α Suppression",
+   "authors": [
+    "Yixing Gao",
+    "Xiuju He",
+    "E Guoji",
+    "Yan Wang",
+    "Shirui Huang",
+    "Dan Cai",
+    "Yumei Deng",
+    "Ping Gan",
+    "Rui Feng",
+    "Qian Liang",
+    "Ziyi Tang",
+    "Gang Xu",
+    "Jian Chen",
+    "Hongyu Xue",
+    "Qiutong Wang",
+    "Huanhuan Liu",
+    "Guibo Li",
+    "Shuang Zeng",
+    "Min Xie",
+    "Yuqi Gao"
+   ],
+   "journal": "Advanced Science",
+   "tier": "B",
+   "publication_date": "2026-12-20",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗",
+    "肺部靶向"
+   ],
+   "relevance_score": 8,
+   "url": "https://doi.org/10.1002/advs.79383",
+   "url_doi": "https://doi.org/10.1002/advs.79383",
+   "url_pubmed": null,
+   "abstract": "High-altitude residents present lower tumor incidence and mortality than plain residents do, suggesting that hypobaric hypoxia could have a protective role against tumor development. However, the effect of hypobaric hypoxia exposure on cancer progression has not been investigated. The results of our study revealed that hypobaric hypoxia exposure significantly suppressed tumor progression in multiple in vivo tumor-bearing and metastatic models, including syngeneic and xenogeneic subcutaneous, lung metastasis and orthotopic mammary models. Single-cell transcriptome analysis revealed that the hypoxia-inducible factor-1 alpha (HIF-1α) pathway was significantly downregulated in tumor tissues with hypobaric hypoxia treatment, leading to decreased glycolysis and angiogenesis and improved antitumor immune response. Mechanistically, systemic hypoxia rewired the citric acid cycle in cancer cells, with increased the expression of citrate synthase and isocitrate dehydrogenase 2 and reduced the expression of 2-oxoglutarate dehydrogenase and the succinate-CoA ligase GDP-forming beta subunit, to induce α-ketoglutarate accumulation with or without succinate decline in the tumor microenvironment, further mediating HIF-1α downstream signaling inhibition. Moreover, plateau exposure significantly improved the antitumor effects of adjuvant therapies (including chemotherapy, antiangiogenic therapy and immunotherapy). In conclusion, our findings uncover the effect and underlying mechanism of hypobaric hypoxia exposure on tumor regression and yield new insights into tumor therapeutic strategies.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/advs.79008",
+   "title": "Co‐Assembled Sorafenib/Rosiglitazone Nanoparticles Enable Dual Targeting of Angiogenesis and Inflammation in Diabetic Retinopathy",
+   "authors": [
+    "Yuxian Jiang",
+    "Xiaohong Ma",
+    "Ziqing Zhou",
+    "Huijuan Wan",
+    "Chenchen Zhang",
+    "Jia Liu",
+    "Yin Zhao",
+    "Xufang Sun"
+   ],
+   "journal": "Advanced Science",
+   "tier": "B",
+   "publication_date": "2026-12-20",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 8,
+   "url": "https://doi.org/10.1002/advs.79008",
+   "url_doi": "https://doi.org/10.1002/advs.79008",
+   "url_pubmed": null,
+   "abstract": "Diabetic retinopathy (DR) is driven by multifactorial pathogenic processes that are only partially addressed by current anti-VEGF therapy, leaving a subset of patients with suboptimal responses. Clinical transcriptomic analysis and validation in diabetic mouse retinas identify VEGFR2 and COX-2 as vascular and inflammatory targets associated with DR. Therefore, sorafenib/rosiglitazone co-assembled nanoparticles (SRNPs) are developed through non-covalent interactions to integrate anti-angiogenic and anti-inflammatory activities. SRNPs display a uniform nanoscale morphology with a hydrodynamic size of 196.8 nm, are readily internalized by endothelial and microglial cells, and show good ocular and systemic biocompatibility. Functionally, SRNPs suppress endothelial migration, tube formation, and choroidal sprouting. In vivo, SRNPs reduce the CD31-positive lesion area by 40.9% in the laser-induced pathological neovascularization model and decrease retinal vascular leakage by 67.4% in streptozotocin-induced diabetic mice. In parallel, SRNPs exert anti-inflammatory effects by reducing IL-1β, IL-6, and TNF-α expression in lipopolysaccharide-stimulated BV2 microglia and decreasing Iba1+ cell density in laser-induced neovascular and diabetic retinas. Transcriptomic analysis further reveals coordinated suppression of angiogenic and inflammatory pathways. Overall, this study presents a self-assembled nanotherapeutic strategy for the complex pathophysiology of DR, with potential applicability across different stages of disease progression.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/advs.79314",
+   "title": "Structural and Biochemical Basis of 3′‐Nucleotide Excision by Respiratory Syncytial Virus Polymerase",
+   "authors": [
+    "Dongdong Cao",
+    "Anna Babashak",
+    "Monish Jampala",
+    "Haoyang Li",
+    "Serena Park",
+    "Bo Liang"
+   ],
+   "journal": "Advanced Science",
+   "tier": "B",
+   "publication_date": "2026-12-20",
+   "date_precision": "day",
+   "directions": [
+    "肺部靶向"
+   ],
+   "relevance_score": 4,
+   "url": "https://doi.org/10.1002/advs.79314",
+   "url_doi": "https://doi.org/10.1002/advs.79314",
+   "url_pubmed": null,
+   "abstract": "Respiratory syncytial virus (RSV) is a non-segmented, negative-sense (NNS) RNA virus, and its replication and transcription are carried out by an RNA-dependent RNA Polymerase (RdRP) composed of L and P proteins. Previously, we described the de novo and primer-based RNA synthesis activities of RSV polymerase. Here, we unexpectedly discovered that the RSV polymerase can excise the 3'-terminal nucleotide from the RNA product chain using in vitro assays, cryo-electron microscopy (cryo-EM), and liquid chromatography-mass spectrometry (LC-MS). Specifically, when RNA synthesis stalls, the RSV polymerase excises the 3'-terminal adenosine to AMP by hydrolysis, to ADP by phosphorolysis with inorganic phosphate, and to ATP by pyrophosphorolysis with pyrophosphate. Further analyses demonstrated that RSV polymerase can also excise guanosine, cytidine, and uridine, with nucleotide-dependent differences in excision efficiency. The 3'-nucleotide excision activity is greatly enhanced by phosphate or pyrophosphate. Structural and functional analyses indicate that nucleotide excision and nucleotide addition share the same polymerase catalytic center involving motifs A-G, with the catalytic residue D811 in motif C playing an essential role. Together, these results reveal the 3' nucleotide excision activity of the RSV polymerase, providing new insights into the mechanism of NNS viral RNA synthesis and potential avenues for antiviral development.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/advs.78995",
+   "title": "Lensless Multimode‐Fiber Microendoscopy Resolves Nuclear Morphology in Vivo in an Orthotopic Lung Tumor Model",
+   "authors": [
+    "Yi‐Rui Zang",
+    "Xianrui Zeng",
+    "Bingsheng Xu",
+    "Yong Zhang",
+    "Yang Du",
+    "Yang Yang"
+   ],
+   "journal": "Advanced Science",
+   "tier": "B",
+   "publication_date": "2026-12-20",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗",
+    "肺部靶向"
+   ],
+   "relevance_score": 11,
+   "url": "https://doi.org/10.1002/advs.78995",
+   "url_doi": "https://doi.org/10.1002/advs.78995",
+   "url_pubmed": null,
+   "abstract": "A persistent scale gap separates macroscopic image guidance from the nuclear morphology required for pathological interpretation. We present a lensless fluorescence microendoscope that uses transmission-matrix-guided wavefront shaping to transform a 125 µm-diameter graded-index multimode fiber into a programmable scanning probe, delivering focused excitation and collecting fluorescence through the same fiber for proximal bucket detection, with a bare, mechanically simple distal interface. Following systemic administration of the vital nuclear stain acridine orange (AO), the platform directly visualises nuclear-associated fluorescence in a murine orthotopic xenograft model of human lung adenocarcinoma. Tumor-bearing tissue exhibited densely packed, morphologically heterogeneous, and spatially disordered nuclear patterns, whereas normal pulmonary tissue showed sparser, more uniform nuclear organization. Nuclear fluorescence remained detectable at successive intraparenchymal sampling positions reaching 5 mm below the tissue surface. Images showed qualitative correspondence with haematoxylin-and-eosin-stained sections and benchtop fluorescence microscopy, and exploratory intensity, texture, edge, and morphological analyses captured tumor-associated heterogeneity. By integrating fiber optics, in vivo nuclear labelling, and quantitative cytomorphology, this work advances multimode-fiber microendoscopy from structural navigation toward direct interrogation of nuclear morphology in living tissue, providing an ultrathin platform for minimally invasive optical biopsy, rapid margin assessment during tumor resection, and real-time microscopic feedback during biopsy or thermal ablation.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/advs.79376",
+   "title": "Sodium Alginate/Oxidized Bacterial Cellulose Hydrogel‐Enabled Delivery of ICI‐Responsive IRF8 + ADGRG1 + CD8 + T Cells Enhances Antitumor Immunity",
+   "authors": [
+    "Lin Gao",
+    "Jiazheng Li",
+    "Xiuwen Guo",
+    "Yaping Xu",
+    "Ningning Zhu",
+    "Lin Shi",
+    "Tao Li",
+    "Bin Jin"
+   ],
+   "journal": "Advanced Science",
+   "tier": "B",
+   "publication_date": "2026-12-20",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 9,
+   "url": "https://doi.org/10.1002/advs.79376",
+   "url_doi": "https://doi.org/10.1002/advs.79376",
+   "url_pubmed": null,
+   "abstract": "Immune checkpoint inhibitors (ICIs) are limited by immunosuppressive tumor microenvironments and insufficient persistence of functional T cells. This study identifies IRF8+ ADGRG1+ CD8+ T cells as a potent ICIs-responsive antitumor subset. Single-cell RNA sequencing of mouse tumor models revealed selective expansion of this subset after ICIs treatment, which was validated in patients across multiple cancer types receiving ICIs therapy. Adoptive transfer significantly inhibited tumor growth and metastasis compared to conventional CD8+ T cells. Mechanistically, 4-1BB was identified as a key driver of this subset, and combined 4-1BB agonism with programmed death-ligand 1 (PD-L1) blockade produced enhanced antitumor effects. To facilitate translational application, we engineered an injectable sodium alginate/oxidized bacterial cellulose (SA/OBC) composite hydrogel platform for the sustained local delivery of these cells. SA/OBC hydrogel-mediated delivery improved tumor cell killing, increased intratumoral immune infiltration, prolonged survival, and supported durable tumor-protective responses upon rechallenge, while showing favorable biodegradability and biosafety. Collectively, this work integrates immune subset discovery, costimulatory programming, and SA/OBC hydrogel-based delivery to provide a precise and effective strategy for cancer immunotherapy.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/advs.79060",
+   "title": "Biologically Informed Deep Learning Framework Decoding Immune Cell Differentiation for Patient Representation",
+   "authors": [
+    "Xilong Zhao",
+    "Jiashuo Wu",
+    "Tingyu Shi",
+    "Bin Li",
+    "Jiajian Xue",
+    "Siyuan Li",
+    "Liang Cheng",
+    "Junwei Han"
+   ],
+   "journal": "Advanced Science",
+   "tier": "B",
+   "publication_date": "2026-12-20",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 2,
+   "url": "https://doi.org/10.1002/advs.79060",
+   "url_doi": "https://doi.org/10.1002/advs.79060",
+   "url_pubmed": null,
+   "abstract": "Immune cell differentiation is a key determinant of tumor microenvironment heterogeneity, yet how differentiation programs operate within and vary across tumor contexts remains incompletely understood. We introduce DICE (Decoding Immune CEll Differentiation), an interpretable sparse neural network framework that learns patient representations by decoding differentiation lineages of immune cells. It achieves this by constructing GODP (Gene Ontology- based specific cell Differentiation Process) learning modules. These modules are built from key GO terms curated from single‑cell data for each pairwise differentiation transition, and are then assembled into differentiation axes according to prior biological knowledge of immune cell development. DICE establishes eight differentiation axes spanning 18 major immune cell differentiation processes. DICE is benchmarked across multiple pan-cancer cohorts for tumor type classification, and its performance outperforms state-of-the-art deep learning approaches. Notably, the biological interpretability within DICE reveals cancer-specific immune differentiation lineages and resolves both GO-term and gene-level regulatory mechanisms within each differentiation process, revealing distinct functional roles across differentiation processes. Collectively, DICE offers a generalizable framework that decodes immune cell differentiation lineages into interpretable patient-level representations.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/advs.79405",
+   "title": "Photothermal Superhydrophobic TiN/Cu x O Composite Film With a Nanograss Structure for Efficient Anti‐Icing and De‐Icing",
+   "authors": [
+    "R. X. Dong",
+    "M. M. Xu",
+    "Y. B. Hu",
+    "Mengting Li",
+    "Shenghao Wang",
+    "L. B. Lu",
+    "C. R. Xiong",
+    "Feng Wen",
+    "Qiaoyuan Deng",
+    "H. Jiang"
+   ],
+   "journal": "Advanced Science",
+   "tier": "B",
+   "publication_date": "2026-12-20",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 4,
+   "url": "https://doi.org/10.1002/advs.79405",
+   "url_doi": "https://doi.org/10.1002/advs.79405",
+   "url_pubmed": null,
+   "abstract": "Improving the anti-icing and de-icing properties of equipment surfaces through surface modification is crucial for safety under extreme conditions. In this study, TiN/CuxO composite films with photothermal and superhydrophobic properties were fabricated on substrates by magnetron sputtering and wet oxidation. At low temperatures, the CuxO nanograss layer delays ice formation. Once ice forms, the underlying TiN layer converts incident light into thermal energy, melting the interfacial ice and enabling rapid ice detachment, thus achieving active de-icing. The films possess excellent hydrophobicity and self-cleaning properties. The contact angle of the TiN/CuxO-3 film is 158.06° and the sliding angle is 1.26°. Durability evaluation under different conditions and aging experiments in six regions at different latitudes indicated that the TiN/CuxO-3 film maintained good hydrophobic performance. The ice-adhesion strength on the TiN/CuxO-3-modified surface is only about one-twentieth that of the unmodified surface. The TiN/CuxO-3 film shows excellent photothermal conversion properties and good photothermal stability. Under near-infrared irradiation, ice that has accumulated on this film falls off after 12 s, demonstrating excellent de-icing capability. The TiN/CuxO composite films prepared in this study provide a reference for the design and preparation of anti-icing/de-icing films.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/advs.79361",
+   "title": "Higher Triplet State‐Involved Organic Sonosensitizers for High‐Accuracy Sonodynamic Therapy",
+   "authors": [
+    "Huajie Yu",
+    "Zhen Hu",
+    "Amjad Ali",
+    "Levani Skhirtladze",
+    "Glib Baryshnikov",
+    "Lili Feng",
+    "Hongwei Wu"
+   ],
+   "journal": "Advanced Science",
+   "tier": "B",
+   "publication_date": "2026-12-20",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 2,
+   "url": "https://doi.org/10.1002/advs.79361",
+   "url_doi": "https://doi.org/10.1002/advs.79361",
+   "url_pubmed": null,
+   "abstract": "Sonodynamic therapy (SDT) facilitates non-invasive and efficacious deep-tissue intervention via ultrasonic activation. For organic sonosensitization, triplet excitons play a crucial role as energy-transfer intermediates for oxygen sensitization and reactive oxygen species (ROS) generation. However, conventional organic systems often suffer from inefficient triplet-exciton utilization, primarily due to suboptimal exciton distribution. Herein, we report a higher triplet state channel-involved SDT platform designed to promote triplet-exciton population. Specifically, we synthesized a series of orthogonal donor-acceptor (D-A) cyanostilbene derivatives. The orthogonal D-A geometry modulates orbital distribution and excited-state coupling, enabling exciton access to higher triplet states. Photophysical analyses and theoretical calculations reveal that the hybridized LE/CT excited-state nature and reduced S1-Tn energy gaps facilitate efficient intersystem crossing to higher triplet states (T2/T3), thereby enhancing triplet-exciton accumulation. Meanwhile, a radiative singlet population is retained, allowing the compounds to exhibit near-infrared (NIR) emission. This structural regulation significantly enhances exciton utilization efficiency. Furthermore, pyridyl or benzothiazolyl moieties endow acid-responsiveness and lysosomal-targeting properties to these resulting nanoparticles. In vitro studies demonstrated a lysosomal colocalization coefficient of 0.90, while in vivo experiments achieved a tumor inhibition rate of 89%. Collectively, this higher triplet-channel-involved platform offers a rational molecular design strategy for next-generation sonodynamic theranostics.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/advs.79395",
+   "title": "HMGA2 Promotes Liver Cancer Progression by Facilitating RBM15‐Mediated m 6 A‐Dependent SOCS2 mRNA Degradation",
+   "authors": [
+    "Jia Song",
+    "Hang Qin",
+    "Wang Kang",
+    "Yuan Deng",
+    "Zhi‐Rui Jin",
+    "Xiao‐Wei Fu",
+    "Guo-Qing Fang",
+    "Wen Xue",
+    "Chun‐Qing Song"
+   ],
+   "journal": "Advanced Science",
+   "tier": "B",
+   "publication_date": "2026-12-20",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 5,
+   "url": "https://doi.org/10.1002/advs.79395",
+   "url_doi": "https://doi.org/10.1002/advs.79395",
+   "url_pubmed": null,
+   "abstract": "High-mobility group AT-hook 2 (HMGA2), a non-histone chromatin-binding protein, is implicated in tumor cell proliferation and malignant transformation across various cancers. In primary liver cancer (PLC), elevated HMGA2 expression correlates with aggressive clinicopathological features and poor patient survival, underscoring its oncogenic significance. However, the molecular mechanisms underlying HMGA2-driven hepatic tumorigenesis remain unclear. Using hydrodynamic tail vein injection, we identify HMGA2 as a critical oncogenic driver that synergizes with c-MYC to accelerate liver tumorigenesis in vivo. HMGA2 significantly represses suppressor of cytokine signaling 2 (SOCS2) expression at both mRNA and protein levels. Restoration of SOCS2 markedly attenuates HMGA2-mediated tumorigenicity in immunocompetent murine PLC and subcutaneous tumor models. Mechanistically, HMGA2 interacts with the RNA-binding motif protein 15 (RBM15) to promote site-specific N6-methyladenosine (m6A) modification near the 3' untranslated region of SOCS2 mRNA, leading to its post-transcriptional degradation and downregulation. Collectively, our results identify a novel HMGA2-RBM15-SOCS2 regulatory axis, in which HMGA2 facilitates RBM15-mediated m6A-dependent SOCS2 mRNA degradation, thereby promoting liver cancer progression. This axis represents a potential therapeutic target for PLC intervention.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1002/adma.76126",
+   "title": "Topology‐Based Lattice Engineering in DNA Nanomaterials",
+   "authors": [
+    "Andrew Horvath",
+    "Karol Woloszyn",
+    "Joanna Abi Rizk",
+    "Lara Perren",
+    "Mindy Wang",
+    "Joe Rueb",
+    "Mara Jaffe",
+    "Van A. B. Pham",
+    "Chengde Mao",
+    "Yoel P. Ohayon",
+    "James W. Canary",
+    "Nataša Jonoska",
+    "Simon Vecchioni",
+    "Ruojie Sha"
+   ],
+   "journal": "Advanced Materials",
+   "tier": "B",
+   "publication_date": "2026-12-20",
+   "date_precision": "day",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 3,
+   "url": "https://doi.org/10.1002/adma.76126",
+   "url_doi": "https://doi.org/10.1002/adma.76126",
+   "url_pubmed": null,
+   "abstract": "In this study, we establish the topological adaptability and structural resilience of the DNA tensegrity triangle, a foundational motif in structural DNA nanotechnology. Motivated by the Reidemeister moves, which consist of three local moves on knot or link diagrams, we systematically slide the strand termini relative to junction crossings to yield 47 unique biomolecular structures. For detailed crystallographic statistics and information, see Table S1A-I. With this method, we identify three major results: (1) a \"poke crossover\" between unlinked helices with interlocking nicks that increases lattice rigidity and resolution, alters lattice geometry, and provides a convenient metal cation binding site; (2) a new class of four-arm junction, the semi-junction, which is held together by a single rotatable bond and features globally relaxed torsional strain and novel crystal packing; and (3) a facile topological inversion between left- and right-handed tertiary structures enabled by the rotational freedom of the semi-junction, demonstrating how local flexibility at a single connection can reorganize global molecular chirality without disrupting the underlying architecture. Together, these findings reveal how controlled topological operations at the molecular level can tune local flexibility and stiffness at key sites to direct long-range lattice geometry, crystal packing, and emergent chiral organization. This work positions DNA-based architectures as an eminently programmable platform for the design of nanoscale devices with tunable structural and functional properties.",
    "abstract_source": "openalex",
    "summary_status": "pending",
    "summary": null,
@@ -2355,6 +3216,67 @@
    "source": "crossref"
   },
   {
+   "doi": "10.1016/j.biomaterials.2026.124861",
+   "title": "Engineering tumor vasculature permeability with 2D MoS2 nanosheets",
+   "authors": [
+    "Liya Tian",
+    "Zhangze Yang",
+    "Kuoran Xing",
+    "Nengyi Ni",
+    "Yinglu Chen",
+    "Banglin Li",
+    "Jinping Wang",
+    "Xiao Sun",
+    "David Tai Leong"
+   ],
+   "journal": "Biomaterials",
+   "tier": "C",
+   "publication_date": "2026-12-18",
+   "date_precision": "day",
+   "directions": [
+    "药物递送系统",
+    "肿瘤治疗"
+   ],
+   "relevance_score": 8,
+   "url": "https://doi.org/10.1016/j.biomaterials.2026.124861",
+   "url_doi": "https://doi.org/10.1016/j.biomaterials.2026.124861",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43222987/",
+   "abstract": "Nanomaterial-induced endothelial leakiness (NanoEL) can increase vascular endothelial permeability and facilitate the transport of nanomaterials and drugs across the vascular barrier, thereby improving drug delivery to tumors. However, whether two-dimensional (2D) nanomaterials can induce NanoEL and whether this effect can be further enhanced by external physical stimulation remain poorly understood. In this study, 2D MoS2 nanosheets were prepared by surfactant-assisted liquid exfoliation, and we demonstrated for the first time that MoS2 can induce NanoEL in vascular endothelial cells. More importantly, mild thermal treatment at 41°C further promoted endothelial junction disruption and increased endothelial permeability, resulting in a photothermally enhanced NanoEL effect (PT + NanoEL). This strategy promotes transendothelial drug transport while avoiding excessive thermal damage. In vitro experiments showed that MoS2-induced NanoEL significantly increased the transport of doxorubicin (Dox) across the endothelial barrier and its delivery to tumor cells, while mild photothermal stimulation further enhanced this process and improved therapeutic efficacy. In vivo studies further showed that PT + NanoEL + Dox produced stronger antitumor effects than PT + NanoEL or Dox alone, without obvious toxicity. In summary, this study demonstrates that MoS2 nanosheets can induce NanoEL and that mild photothermal stimulation further enhances vascular permeability and promotes the transport of chemotherapeutic drugs across the vascular barrier. This strategy provides a promising approach for effectively improving tumor drug delivery.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1016/j.ijpharm.2026.127809",
+   "title": "Nanomedicine strategies for modulating cancer-associated fibroblasts in anticancer therapy",
+   "authors": [
+    "Rou Xie",
+    "Xingmei Duan",
+    "Yuan Bian",
+    "Huile Gao",
+    "Jinqi Li",
+    "Fan Tong"
+   ],
+   "journal": "International Journal of Pharmaceutics",
+   "tier": "C",
+   "publication_date": "2026-12-18",
+   "date_precision": "approx",
+   "directions": [
+    "纳米药物",
+    "肿瘤治疗"
+   ],
+   "relevance_score": 16,
+   "url": "https://doi.org/10.1016/j.ijpharm.2026.127809",
+   "url_doi": "https://doi.org/10.1016/j.ijpharm.2026.127809",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43211703/",
+   "abstract": "Most stromal cells in solid tumors are cancer-associated fibroblasts (CAFs). CAFs come from several different cell lineages and vary widely in phenotype. They remodel the extracellular matrix (ECM) and release many signaling factors. In this way, they promote tumor growth, metastasis, and drug resistance, and create an immunosuppressive tumor microenvironment. Over the past decade, nanomedicine platforms that can selectively manipulate CAFs have opened new ways to improve cancer therapy. In this review, we first outline the biology of CAFs and the mechanisms by which they promote tumors. We then summarize recent CAF-targeted nanomedicine strategies, including direct ablation, inhibition/normalization, blockade of CAF-mediated effects, and reprogramming of CAFs. Finally, we discuss the remaining challenges in basic research and clinical translation and suggest future directions.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
    "doi": "10.1126/science.aee6948",
    "title": "Tyrosine halogenation converts α-defensins into potent immunomodulators",
    "authors": [
@@ -3460,6 +4382,67 @@
    "source": "crossref"
   },
   {
+   "doi": "10.1021/acs.molpharmaceut.6c01287",
+   "title": "Cannabinoid−Radioisotope Combination Therapy in Prostate Cancer: Mechanisms, Preclinical Evidence and Clinical Translation",
+   "authors": [
+    "S. P. Mathibela",
+    "Vinesh Jaichand Maharaj",
+    "Sipho Mdanda",
+    "Yahya Essop Choonara",
+    "Mike Machaba Sathekge"
+   ],
+   "journal": "Molecular Pharmaceutics",
+   "tier": "C",
+   "publication_date": "2026-12-17",
+   "date_precision": "day",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 6,
+   "url": "https://doi.org/10.1021/acs.molpharmaceut.6c01287",
+   "url_doi": "https://doi.org/10.1021/acs.molpharmaceut.6c01287",
+   "url_pubmed": null,
+   "abstract": "Prostate cancer remains a leading malignancy in men. Metastatic castration-resistant prostate cancer (mCRPC) presents a particular therapeutic challenge because resistance can develop to androgen receptor (AR) pathway inhibitors, taxane chemotherapy, and prostate- specific membrane antigen (PSMA)-targeted radioligand therapy despite initial clinical benefit. This highlights the need for mechanistically distinct and synergistic combination strategies that address tumour heterogeneity, an immunosuppressive microenvironment, and molecular plasticity. This review aims to define a scientific framework for combining cannabinoids with radioisotope-based therapy as a potential PSMA-independent therapeutic strategy in advanced prostate cancer. It integrates mechanistic and translational frameworks, preclinical cannabinoid pharmacology, pharmacokinetic constraints, nanocarrier co-delivery requirements, and translational barriers. Evidence from human specimens supports CB1 and CB2 receptor expression and associations with tumour grade, but does not establish a universal overexpression rate, durability under AR inhibitor pressure or tumour-selective radionuclide uptake. Cannabidiol (CBD) and Δ⁹-tetrahydrocannabinol (THC) exhibit complementary anticancer mechanisms, with CBD/THC interactions dependent on dose, ratio and tumour context. The proposed cannabinoid-radioisotope interaction converges on five radiosensitisation hypotheses: oxidative stress, PI3K/AKT-associated modulation of DNA damage repair, exposure-dependent cell-cycle redistribution, ceramide-autophagy interactions, and possible anti-VEGF-associated changes in tumour perfusion and oxygenation. Major limitations include potential pharmacokinetic mismatch between cannabinoid exposure and the prolonged dose-delivery kinetics of radionuclides such as 177Lu, poor aqueous solubility and stability, potential CYP-mediated drug interactions, and the absence of direct cannabinoid-radioisotope studies in the literature reviewed. Additionally, unresolved radiochemical, release-kinetic, tolerability, and regulatory challenges exist for radiolabelled cannabinoid nanoformulations. Overall, the literature supports CB receptor expression as a basis for investigating cannabinoid pharmacology and provides a mechanistically coherent, falsifiable rationale for nanocarrier-enabled cannabinoid-radioisotope co-delivery, but translation now depends on foundational in vitro and in vivo validation.",
+   "abstract_source": "openalex",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
+  },
+  {
+   "doi": "10.1016/j.ijpharm.2026.127795",
+   "title": "Development of an aqueous dispersion-coated colon-targeted tablet system for Sophora alopecuroides L. against ulcerative colitis: from pharmacological validation to translational formulation engineering",
+   "authors": [
+    "Zhitao Cai",
+    "Shuaijun Meng",
+    "Han Zeng",
+    "Yupeng Feng",
+    "Peifu Xiao",
+    "Qing Cai",
+    "Yu Zhang",
+    "Tian Yin",
+    "Haibing He",
+    "Yanjiao Wang",
+    "Jingxin Gou",
+    "Xing Tang"
+   ],
+   "journal": "International Journal of Pharmaceutics",
+   "tier": "C",
+   "publication_date": "2026-12-17",
+   "date_precision": "approx",
+   "directions": [
+    "药物递送系统"
+   ],
+   "relevance_score": 2,
+   "url": "https://doi.org/10.1016/j.ijpharm.2026.127795",
+   "url_doi": "https://doi.org/10.1016/j.ijpharm.2026.127795",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43205805/",
+   "abstract": "Ulcerative colitis (UC) requires long-term, site-specific treatment. Although the seeds of Sophora alopecuroides L. (SSAL) exhibit anti-inflammatory activity, their clinical application is hindered by gastric irritation, limited colonic availability, and manufacturing challenges. This study presents a translational \"mechanism-to-manufacturing\" strategy for developing an SSAL-based colon-targeted delivery system. First, network pharmacology and a DSS-induced UC rat model were used to investigate the potential mechanisms and therapeutic effects of SSAL and to provide a preliminary dose basis for subsequent formulation development. SSAL alleviated UC-associated inflammation, accompanied by reductions in IL-6 and TNF-α levels. All three tested dose levels (low, medium, and high) showed favorable pharmacological effects, providing preliminary pharmacological evidence to support subsequent formulation development. To address the poor processability of SSAL powder, jet milling conditions were screened, improving powder processability while increasing moisture sensitivity. Subsequent studies of compression behavior revealed that wet granulation yielded robust tablet cores with better tableting properties than direct compression. Finally, a Phloral™-based aqueous coating system was developed. The coated tablets maintained their macroscopic integrity in acidic and intestinal media and underwent rapid disintegration within 1 h under simulated colonic conditions. The coating also improved the moisture resistance of the tablet cores. Overall, this study establishes a pharmaceutical basis for the development of SSAL-based colon-targeted tablets and provides a reference for further formulation development.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
    "doi": "10.1038/d41586-026-04074-z",
    "title": "Old blood stem cells act young again after a course of a natural peptide",
    "authors": [
@@ -3577,7 +4560,9 @@
   {
    "doi": "10.1038/d41586-022-01670-7",
    "title": "Daily briefing: What’s holding back CRISPR?",
-   "authors": [],
+   "authors": [
+    "Flora Graham"
+   ],
    "journal": "Nature",
    "tier": "S",
    "publication_date": "2026-12-16",
@@ -5141,6 +6126,42 @@
    "summary_status": "pending",
    "summary": null,
    "source": "crossref"
+  },
+  {
+   "doi": "10.1016/j.biomaterials.2026.124850",
+   "title": "Progressive matrix stiffening of tyramine-modified silk fibroin hydrogels governs stage-specific pulmonary fibroblast activation",
+   "authors": [
+    "Mariah Lynn Arral",
+    "Maria G. Savvidou",
+    "Adam S. Mullis",
+    "Aria Z. Yang",
+    "Thomas Falcucci",
+    "Julie Leonard‐Duke",
+    "Pamela L. Graney",
+    "Edward Gordon",
+    "Sabrina Madiedo-Podvršan",
+    "Sanjana Gopalakrishnan",
+    "Jugal Kishore Sahoo",
+    "Jing-Jie Huang",
+    "Gordana Vunjak‐Novakovic",
+    "David Lee Kaplan"
+   ],
+   "journal": "Biomaterials",
+   "tier": "C",
+   "publication_date": "2026-12-16",
+   "date_precision": "day",
+   "directions": [
+    "肺部靶向"
+   ],
+   "relevance_score": 5,
+   "url": "https://doi.org/10.1016/j.biomaterials.2026.124850",
+   "url_doi": "https://doi.org/10.1016/j.biomaterials.2026.124850",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43222986/",
+   "abstract": "Fibrosis is a progressive and often fatal pathological process characterized by excessive extracellular matrix deposition, tissue stiffening, and irreversible organ dysfunction. Effective antifibrotic therapies remain limited by the lack of in vitro models that recapitulate the full spectrum of fibrotic disease progression. Here, we leverage tyramine-modified silk fibroin (SF-TA) hydrogels to investigate normal human lung fibroblasts (NHLFs) responses to progressively stiffening environments relevant to pulmonary fibrosis. Two hydrogel formulations with distinct stiffening profiles over 14 days were prepared: a gradual-stiffening 0% SF-TA formulation reaching ∼30 kPa, and a rapidly stiffening 50% SF-TA formulation reaching ∼60 kPa. NHLFs were cultured on both formulations, with and without TGFβ (5 ng/mL), for 14 days and assessed for viability, metabolic activity, cytokine and collagen secretion, cytoskeletal organization, mechanotransductive gene expression, and intracellular protein levels. The 0% SF-TA hydrogels drove sustained fibroblast growth and elevated secretion of IL-6, IL-8, and MCP-1, consistent with early inflammatory fibrosis. The 50% SF-TA hydrogels induced a metabolic plateau without senescence, suppressed inflammatory cytokine secretion, and, in the presence of TGFβ, led to significant upregulation of ACTA2 and CTGF, alongside α-SMA stress fiber incorporation, consistent with established myofibroblast persistence. Both conditions produced comparable secreted collagen output by day 14. Static substrates matched to Day 14 stiffness did not upregulate ACTA2 or CTGF, suggesting that stiffening history contributes to this response. Together, these findings establish dynamically stiffening SF-TA hydrogels as a tunable platform for investigating stage-dependent fibroblast activation and mechanobiological progression in fibrosis.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "openalex"
   },
   {
    "doi": "10.1038/d41586-026-04036-5",
@@ -22384,6 +23405,79 @@
    "source": "crossref"
   },
   {
+   "doi": "10.1016/j.jconrel.2026.115658",
+   "title": "Ionizable lipids with unsaturated spacers and branched tails vaccinate mice efficiently with low toxicity after intravenous administration",
+   "authors": [
+    "Srijani Sarkar",
+    "Rohit Sharma",
+    "Atip Lawanprasert",
+    "Wonyoung Jo",
+    "Sopida Pimcharoen",
+    "Nehal Singhal",
+    "Tammy Ng",
+    "Antonino Calio",
+    "Albert Liu",
+    "Shubham K. Agrawal",
+    "Lei S. Qi",
+    "Bingwei Lu",
+    "Kevin E. Healy",
+    "Niren Murthy"
+   ],
+   "journal": "Journal of Controlled Release",
+   "tier": "C",
+   "publication_date": "2026-12-01",
+   "date_precision": "month",
+   "directions": [
+    "纳米药物",
+    "肿瘤治疗"
+   ],
+   "relevance_score": 5,
+   "url": "https://doi.org/10.1016/j.jconrel.2026.115658",
+   "url_doi": "https://doi.org/10.1016/j.jconrel.2026.115658",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43223479/",
+   "abstract": "Lipid nanoparticles (LNPs) that transfect the spleen after intravenous administration have great potential to increase the efficacy of LNP-based vaccines; however, the systemic inflammatory response caused by intravenous administration of LNPs remains a major concern. In this report, we present a new class of highly efficient spleen-transfecting ionizable lipids (UB-lipids) that elicit significantly lower inflammatory responses than traditional ionizable lipids. The UB-lipids were identified from a screen of 19 novel ionizable lipids containing monoamine head groups, branched hydrophobic tails, and alkane/alkene/alkyne spacers between the head and tail parts of the lipid. Two lead formulations, UB12 and UB16, were identified that transfected the spleen with 40-fold greater efficiency than the liver and transfected 17% of splenic macrophages, which was 4-fold higher than LNPs prepared with the benchmark lipid Dlin-MC3-DMA (Dlin-LNPs). In addition, LNPs made with UB12 and UB16 lipids did not trigger cytokine release in lipopolysaccharide (LPS)-pretreated mice, whereas Dlin-LNPs caused a marked increase in cytokine production. Moreover, UB12- and UB16-LNPs were also well tolerated after chronic dosing. Finally, intravenous vaccination with OVA mRNA encapsulated in UB12- and UB16-LNPs provided significantly better antitumor protection against OVA-expressing tumors than Dlin-LNPs in mice. Collectively, these experiments establish UB-LNPs as promising carriers for intravenous mRNA vaccines due to their potent antitumor efficacy and attenuated systemic inflammatory responses.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1016/j.jconrel.2026.115652",
+   "title": "Ultrasonic-driven force-electric/gas nano-coupling activates mitochondrial remodeling/intercellular crosstalk for immunomodulatory bone regeneration",
+   "authors": [
+    "Kangqing Zuo",
+    "Linbo Zhang",
+    "Taixing Zhang",
+    "Pandong Lin",
+    "Yusheng Liu",
+    "Jing Li",
+    "Yanling Huang",
+    "Jichao Feng",
+    "Guiyong Xiao",
+    "Yupeng Lu",
+    "Dongsheng Zhang",
+    "Bing Han",
+    "Shengyun Huang",
+    "Ningbo Li"
+   ],
+   "journal": "Journal of Controlled Release",
+   "tier": "C",
+   "publication_date": "2026-12-01",
+   "date_precision": "month",
+   "directions": [
+    "纳米药物"
+   ],
+   "relevance_score": 3,
+   "url": "https://doi.org/10.1016/j.jconrel.2026.115652",
+   "url_doi": "https://doi.org/10.1016/j.jconrel.2026.115652",
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43223484/",
+   "abstract": "Natural bone regeneration requires the coordinated regulation of inflammatory, metabolic, and osteogenic processes, whereas many existing repair strategies provide predominantly static or single-mode stimulation. The integration of physical and gaseous cues at the intracellular level and their associated biological responses remains insufficiently understood. Here, we developed ultrafine LiNbO3-polydopamine-BNN6 (LPB) nanoparticles with an overall diameter of approximately 18 nm, integrating electromechanical activity with ultrasound-enhanced nitric oxide (NO) generation. Following cellular uptake, ultrasound-activated LPB induced detectable electrophysiological and NO-associated responses in bone marrow stromal cells (BMSCs), accompanied by changes in intracellular Ca2+ signaling, mitochondrial morphology, membrane potential, ATP levels, and oxygen consumption. These responses were associated with enhanced osteogenic gene and mineralized matrix formation, together with NO-cGMP-PKG- and PI3K-AKT-associated signaling. In RAW264.7 macrophages, US+LPB induced mitochondrial functional remodeling and modulated basal cells toward an M2-associated, pro-regenerative phenotype. Conditioned medium from US+LPB-treated macrophages further supported BMSCs osteogenic differentiation, indicating a potential osteogenesis-supportive paracrine effect. In a rat femoral condyle defect model, LPB delivered in Matrigel under repeated ultrasound treatment was associated with a reparative local immune-marker profile and enhanced new bone formation. Collectively, these findings support the potential of integrating ultrasound-responsive electromechanical and NO-generating functions within a single nanoplatform for combined osteogenic and immunomodulatory regulation.",
+   "abstract_source": "pubmed",
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
    "doi": "10.1016/j.jconrel.2026.115661",
    "title": "Targeting folate receptor 1 by drug-Fc conjugates to improve penetration and regress ovarian tumors",
    "authors": [
@@ -22400,12 +23494,12 @@
    "directions": [
     "肿瘤治疗"
    ],
-   "relevance_score": 3,
+   "relevance_score": 6,
    "url": "https://doi.org/10.1016/j.jconrel.2026.115661",
    "url_doi": "https://doi.org/10.1016/j.jconrel.2026.115661",
-   "url_pubmed": null,
-   "abstract": null,
-   "abstract_source": null,
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43223482/",
+   "abstract": "Mirvetuximab soravtansine (Elahere) is an approved first-in-class antibody-drug conjugate (ADC) that targets folate receptor 1 (FOLR1) and treats advanced ovarian cancer with platinum resistance. However, its efficacy is often limited by the substantial toxicity and poor tumor penetration. Here, we report DFC-P6, a drug-Fc conjugate that links FOLR1-selective ligands and the same payload DM4 to Fc proteins as a miniature ADC with superior penetrating ability. Same to Elahere, DFC-P6 exhibits potent activity across various FOLR1-positive ovarian cancer cell lines and xenograft models but has advantages such as lower side effects, deeper penetration and longer duration of effect in vivo. Importantly, we describe that serum folate control by diet or other management could alleviate binding-site barriers and improve DFC-P6 distribution in giant tumors, resulting in strong tumor regression without increasing doses. Our findings support growing evidences that drug-Fc conjugates are a promising modality in solid tumor oncology.",
+   "abstract_source": "pubmed",
    "summary_status": "pending",
    "summary": null,
    "source": "crossref"
@@ -22437,14 +23531,15 @@
    "directions": [
     "药物递送系统",
     "纳米药物",
-    "肿瘤治疗"
+    "肿瘤治疗",
+    "肺部靶向"
    ],
-   "relevance_score": 12,
+   "relevance_score": 17,
    "url": "https://doi.org/10.1016/j.jconrel.2026.115656",
    "url_doi": "https://doi.org/10.1016/j.jconrel.2026.115656",
-   "url_pubmed": null,
-   "abstract": null,
-   "abstract_source": null,
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43223481/",
+   "abstract": "The predominance of hydrophobic molecules in drug pipelines poses a fundamental delivery challenge in the aqueous physiological environment. Lipid droplets (LDs) are intracellular organelles involved in lipid storage and mobilization. Inspired by LDs, adiposome is generated as a biocompatible and structurally defined platform for hydrophobic drug delivery. Here, docetaxel (DTX) was selected as a model hydrophobic chemotherapeutic agent to evaluate the therapeutic versatility of adiposome. First, non-targeted DTX-loaded adiposomes (DTX-Ad) were constructed, exhibiting improved tolerability in mouse models while avoiding the Tween 80/ethanol solubilization system used in commercial DTX formulations. The cytotoxic mechanism and intracellular responses of DTX-Ad were comprehensively characterized. To further enhance delivery specificity, we exploited the modifiable phospholipid monolayer of adiposomes to construct lung-targeted DTX-Ad (Lung@DTX-Ad), B-cell maturation antigen (BCMA)-targeted DTX-Ad (BCMA@DTX-Ad), and liver-targeted DTX-Ad (Liver@DTX-Ad) through peptide anchoring, antibody conjugation, and apolipoprotein functionalization, respectively. These engineered adiposome formulations achieved precise drug delivery and enhanced therapeutic performance in mouse tumor models. Taken together, these results demonstrate adiposome as a promising and broadly applicable drug delivery platform, with considerable potential for clinical translation across diverse malignancies.",
+   "abstract_source": "pubmed",
    "summary_status": "pending",
    "summary": null,
    "source": "crossref"
@@ -22469,12 +23564,12 @@
    "directions": [
     "纳米药物"
    ],
-   "relevance_score": 9,
+   "relevance_score": 12,
    "url": "https://doi.org/10.1016/j.jconrel.2026.115660",
    "url_doi": "https://doi.org/10.1016/j.jconrel.2026.115660",
-   "url_pubmed": null,
-   "abstract": null,
-   "abstract_source": null,
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43223480/",
+   "abstract": "Cell membrane-based nanoparticles have gained increasing attention in the past decade due to their ability to mimic key cellular functions. However, it remains poorly understood how differences in membrane architecture and dynamics influence protein functionality in nanoparticles derived from the same source cell. In this study, we investigated the biophysical properties of three distinct biomimetic nanoparticles, namely cell membrane-coated polymeric nanoparticles, hybrid liposomes, and cell membrane vesicles, prepared from the same cellular membrane source, and evaluated their ability to neutralize in vitro a SARS-CoV-2-like pseudovirus. Physicochemical characterization confirmed the successful formation of all three nanoparticles. Isothermal titration calorimetry revealed formulation-dependent binding behaviors toward anti-ACE2 antibodies and the SARS-CoV-2 spike protein receptor-binding domain. To further elucidate the role of membrane organization, electron spin resonance was employed, revealing distinct lipid and protein dynamic profiles among the formulations. Notably, neutralization efficiency followed the ordering of lipid order across the three systems, the most ordered bilayer conferring the strongest inhibition, whereas the formulation assembled on a solid polymeric support failed to protect the cells despite presenting comparable amounts of surface-accessible ACE2. These results demonstrate that membrane dynamics are a governing design parameter for protein presentation and binding activity, even when nanoparticles originate from the same cellular membrane. Overall, this work provides a rational framework for the design of cell membrane-based nanoparticles as effective viral decoys.",
+   "abstract_source": "pubmed",
    "summary_status": "pending",
    "summary": null,
    "source": "crossref"
@@ -108512,6 +109607,32 @@
    "source": "crossref"
   },
   {
+   "doi": "10.1016/j.nantod.2026.103192",
+   "title": "Artificial intelligence-empowered surface-enhanced Raman scattering for cancer diagnosis and therapy: A comprehensive review",
+   "authors": [
+    "Fu Tan",
+    "Nan Kang",
+    "Yanlei Liu",
+    "Qian Zhang"
+   ],
+   "journal": "Nano Today",
+   "tier": "C",
+   "publication_date": "2026-09-22",
+   "date_precision": "approx",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 3,
+   "url": "https://doi.org/10.1016/j.nantod.2026.103192",
+   "url_doi": "https://doi.org/10.1016/j.nantod.2026.103192",
+   "url_pubmed": null,
+   "abstract": null,
+   "abstract_source": null,
+   "summary_status": "pending",
+   "summary": null,
+   "source": "crossref"
+  },
+  {
    "doi": "10.1016/j.ijpharm.2026.127453",
    "title": "Recent progress of hydrogel-based strategies for CNS drug delivery",
    "authors": [
@@ -108628,6 +109749,35 @@
     "model": "deepseek-v4-flash",
     "generated_at": "2026-09-26T00:24:11+00:00"
    },
+   "source": "crossref"
+  },
+  {
+   "doi": "10.1016/j.nantod.2026.103186",
+   "title": "Microenvironment-responsive multi-free radical generations towards immunogenic tumor cell ferroptosis",
+   "authors": [
+    "Bo Hu",
+    "Zhongming Jie",
+    "Qing Chen",
+    "Yi Yang",
+    "Rongmin Dun",
+    "Jianlin Shi",
+    "Bingyan Xiong"
+   ],
+   "journal": "Nano Today",
+   "tier": "C",
+   "publication_date": "2026-09-21",
+   "date_precision": "approx",
+   "directions": [
+    "肿瘤治疗"
+   ],
+   "relevance_score": 3,
+   "url": "https://doi.org/10.1016/j.nantod.2026.103186",
+   "url_doi": "https://doi.org/10.1016/j.nantod.2026.103186",
+   "url_pubmed": null,
+   "abstract": null,
+   "abstract_source": null,
+   "summary_status": "pending",
+   "summary": null,
    "source": "crossref"
   },
   {
